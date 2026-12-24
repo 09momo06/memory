@@ -1,0 +1,1 @@
+{"name": "ops_svd_cold", "n_sent": 13536, "BLEU4": 57.33, "ROUGE_L": 76.7, "chrF": 71.78, "num_recall": 0.8734, "n_num": 79, "name_recall": 0.9063, "n_name": 2989, "speaker_acc": 0.8596, "speaker_format": 0.0024, "speaker_missing": 0.0955, "speaker_swap": 0.0222, "speaker_other": 0.0202, "n_speaker_swap": 301}

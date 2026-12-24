@@ -1,0 +1,69 @@
+/home/lj/wtr/dmem/.conda/envs/dmem/lib/python3.10/site-packages/torch/nn/modules/transformer.py:385: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+no-restore error (Frobenius): {'merge_adj': 11.06, 'merge_fixed': 13.6, 'merge_global': 10.65, 'dct': 16.12, 'random': 24.85, 'select_fl': 24.92, 'svd': 8.93}
+all ops ok
+train merge_adj (325, 9, 16, 16) float32
+train merge_fixed (325, 9, 16, 16) float32
+train merge_global (325, 9, 16, 16) float32
+train dct (325, 9, 16, 16) float32
+train random (325, 9, 16, 16) float32
+train select_fl (325, 9, 16, 16) float32
+train svd (325, 9, 16, 16) float32
+valid merge_adj (56, 9, 16, 16) float32
+valid merge_fixed (56, 9, 16, 16) float32
+valid merge_global (56, 9, 16, 16) float32
+valid dct (56, 9, 16, 16) float32
+valid random (56, 9, 16, 16) float32
+valid select_fl (56, 9, 16, 16) float32
+valid svd (56, 9, 16, 16) float32
+test merge_adj (90, 9, 16, 16) float32
+test merge_fixed (90, 9, 16, 16) float32
+test merge_global (90, 9, 16, 16) float32
+test dct (90, 9, 16, 16) float32
+test random (90, 9, 16, 16) float32
+test select_fl (90, 9, 16, 16) float32
+test svd (90, 9, 16, 16) float32
+/home/lj/wtr/dmem/.conda/envs/dmem/lib/python3.10/site-packages/torch/nn/modules/transformer.py:385: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+saved best ckpt to ckpt/ops/smoke_ckpt_qney87/merge_adj.pt (step 0, val 0.0412, no-restore 0.0412, reduction -0.00%)
+/home/lj/wtr/dmem/.conda/envs/dmem/lib/python3.10/site-packages/torch/nn/modules/transformer.py:385: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+"consistency_err": 2.384185791015625e-07
+/home/lj/wtr/dmem/.conda/envs/dmem/lib/python3.10/site-packages/torch/nn/modules/transformer.py:385: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+saved best ckpt to ckpt/ops/smoke_ckpt_qney87/merge_fixed.pt (step 0, val 0.0563, no-restore 0.0563, reduction -0.00%)
+/home/lj/wtr/dmem/.conda/envs/dmem/lib/python3.10/site-packages/torch/nn/modules/transformer.py:385: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+"consistency_err": 0.0
+/home/lj/wtr/dmem/.conda/envs/dmem/lib/python3.10/site-packages/torch/nn/modules/transformer.py:385: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+saved best ckpt to ckpt/ops/smoke_ckpt_qney87/merge_global.pt (step 0, val 0.0412, no-restore 0.0412, reduction -0.00%)
+/home/lj/wtr/dmem/.conda/envs/dmem/lib/python3.10/site-packages/torch/nn/modules/transformer.py:385: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+"consistency_err": 2.384185791015625e-07
+/home/lj/wtr/dmem/.conda/envs/dmem/lib/python3.10/site-packages/torch/nn/modules/transformer.py:385: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+saved best ckpt to ckpt/ops/smoke_ckpt_qney87/dct.pt (step 0, val 0.0363, no-restore 0.0363, reduction -0.01%)
+/home/lj/wtr/dmem/.conda/envs/dmem/lib/python3.10/site-packages/torch/nn/modules/transformer.py:385: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+"consistency_err": 2.86102294921875e-06
+/home/lj/wtr/dmem/.conda/envs/dmem/lib/python3.10/site-packages/torch/nn/modules/transformer.py:385: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+saved best ckpt to ckpt/ops/smoke_ckpt_qney87/random.pt (step 0, val 0.7448, no-restore 0.7448, reduction -0.01%)
+/home/lj/wtr/dmem/.conda/envs/dmem/lib/python3.10/site-packages/torch/nn/modules/transformer.py:385: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+"consistency_err": 2.1457672119140625e-06
+/home/lj/wtr/dmem/.conda/envs/dmem/lib/python3.10/site-packages/torch/nn/modules/transformer.py:385: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+saved best ckpt to ckpt/ops/smoke_ckpt_qney87/select_fl.pt (step 0, val 0.5495, no-restore 0.5490, reduction -0.08%)
+/home/lj/wtr/dmem/.conda/envs/dmem/lib/python3.10/site-packages/torch/nn/modules/transformer.py:385: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+"consistency_err": 0.0
+/home/lj/wtr/dmem/.conda/envs/dmem/lib/python3.10/site-packages/torch/nn/modules/transformer.py:385: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+saved best ckpt to ckpt/ops/smoke_ckpt_qney87/svd.pt (step 0, val 0.0274, no-restore 0.0274, reduction -0.00%)
+/home/lj/wtr/dmem/.conda/envs/dmem/lib/python3.10/site-packages/torch/nn/modules/transformer.py:385: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+"consistency_err": 2.86102294921875e-06
+Fake smoke outputs (not experiment metrics): results/ops/smoke_results_3Ap0vf
+OPS SMOKE TEST PASSED

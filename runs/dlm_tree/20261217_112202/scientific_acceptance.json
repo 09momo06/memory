@@ -1,0 +1,178 @@
+{
+  "questions": {
+    "q1": false,
+    "q2": false,
+    "q3": false,
+    "q4": false,
+    "q5": true
+  },
+  "monotonic_f1": false,
+  "supplementary_order": [
+    {
+      "comparison": "4 vs 2",
+      "delta": -0.004079657990333385,
+      "passed": false
+    },
+    {
+      "comparison": "4 vs 3",
+      "delta": 0.0232662415671491,
+      "passed": true
+    },
+    {
+      "comparison": "5 vs 2",
+      "delta": 0.0017649171519250606,
+      "passed": true
+    },
+    {
+      "comparison": "5 vs 3",
+      "delta": 0.029110816709407544,
+      "passed": true
+    },
+    {
+      "comparison": "2 vs 0",
+      "delta": 0.019199914121837625,
+      "passed": true
+    },
+    {
+      "comparison": "3 vs 0",
+      "delta": -0.008145985435644858,
+      "passed": false
+    }
+  ],
+  "chitchat": [
+    {
+      "split": "msc_valid",
+      "n": 200,
+      "content_gate": 0.7540471344272869,
+      "social_gate": 0.18175489533396447,
+      "suppression_ratio": 4.148703302003324,
+      "cosine": 0.7437843203544616,
+      "mean_pool_cosine": 0.9767673707008362,
+      "cosine_delta": -0.23298305034637457
+    },
+    {
+      "split": "locomo",
+      "n": 200,
+      "content_gate": 0.7615183585478295,
+      "social_gate": 0.17920640741323218,
+      "suppression_ratio": 4.249392471731459,
+      "cosine": 0.7339070987701416,
+      "mean_pool_cosine": 0.9706590890884399,
+      "cosine_delta": -0.2367519903182983
+    }
+  ],
+  "paired": [
+    {
+      "compare": "4 vs 2",
+      "category": "1–4",
+      "delta": -0.0040796579903333895,
+      "ci_low": -0.009803349933775015,
+      "ci_high": 0.002951778548320796,
+      "verdict": "区间含零"
+    },
+    {
+      "compare": "4 vs 3",
+      "category": "1–4",
+      "delta": 0.023266241567149095,
+      "ci_low": 0.014857517797450127,
+      "ci_high": 0.03249220561059599,
+      "verdict": "增益"
+    },
+    {
+      "compare": "5 vs 4",
+      "category": "1–4",
+      "delta": 0.005844575142258448,
+      "ci_low": -0.00023605524829043055,
+      "ci_high": 0.011556451714109578,
+      "verdict": "区间含零"
+    },
+    {
+      "compare": "5 vs 4",
+      "category": 1,
+      "delta": 0.0020560486214166677,
+      "ci_low": -0.00797926762194399,
+      "ci_high": 0.01180976207700345,
+      "verdict": "区间含零"
+    },
+    {
+      "compare": "5 vs 4",
+      "category": 2,
+      "delta": 0.002734375,
+      "ci_low": -0.003819524082568807,
+      "ci_high": 0.010606239279588335,
+      "verdict": "区间含零"
+    },
+    {
+      "compare": "stream5 vs stream4",
+      "category": "1–4",
+      "delta": 0.004901156663873615,
+      "ci_low": 0.002588109366293523,
+      "ci_high": 0.007845202618463873,
+      "verdict": "增益"
+    },
+    {
+      "compare": "stream5 vs stream4",
+      "category": 1,
+      "delta": 0.005570328172847922,
+      "ci_low": 0.002479075254395909,
+      "ci_high": 0.009099906520314895,
+      "verdict": "增益"
+    },
+    {
+      "compare": "stream5 vs stream4",
+      "category": 2,
+      "delta": 0.004008260006901311,
+      "ci_low": -0.000930503991225755,
+      "ci_high": 0.010503373711901349,
+      "verdict": "区间含零"
+    },
+    {
+      "compare": "4 vs 0",
+      "category": "1–4",
+      "delta": 0.015120256131504244,
+      "ci_low": 0.005414191084105103,
+      "ci_high": 0.024997448023414404,
+      "verdict": "增益"
+    },
+    {
+      "compare": "5 vs 0",
+      "category": "1–4",
+      "delta": 0.02096483127376269,
+      "ci_low": 0.010416590958441014,
+      "ci_high": 0.03191860187566477,
+      "verdict": "增益"
+    },
+    {
+      "compare": "2 vs 0",
+      "category": "1–4",
+      "delta": 0.019199914121837632,
+      "ci_low": 0.009707067506122508,
+      "ci_high": 0.030345360196477218,
+      "verdict": "增益"
+    },
+    {
+      "compare": "3 vs 0",
+      "category": "1–4",
+      "delta": -0.008145985435644858,
+      "ci_low": -0.011182617307770872,
+      "ci_high": -0.0060171191775301005,
+      "verdict": "下降"
+    },
+    {
+      "compare": "5 vs 3",
+      "category": "1–4",
+      "delta": 0.029110816709407544,
+      "ci_low": 0.019109176518452443,
+      "ci_high": 0.0402883988671331,
+      "verdict": "增益"
+    },
+    {
+      "compare": "5 vs 2",
+      "category": "1–4",
+      "delta": 0.001764917151925061,
+      "ci_low": -0.008304606450997927,
+      "ci_high": 0.012682174943719144,
+      "verdict": "区间含零"
+    }
+  ]
+}

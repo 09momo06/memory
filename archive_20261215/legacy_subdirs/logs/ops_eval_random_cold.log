@@ -1,0 +1,3 @@
+/home/lj/wtr/dmem/.conda/envs/dmem/lib/python3.10/site-packages/torch/nn/modules/transformer.py:385: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+{"op": "random", "mode": "cold", "n_blocks": 846, "x_K": [0.7435, 0.8637], "traj": [[0.7501, 0.8696], [0.7642, 0.8873], [0.773, 0.9073], [0.78, 0.9188], [0.7946, 0.9133], [0.8223, 0.9338], [0.8306, 0.9402], [0.8461, 0.947]], "consistency_err": 3.814697265625e-06, "cos": 0.8461, "top1": 0.947}

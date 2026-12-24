@@ -1,0 +1,75 @@
+{
+  "passed": true,
+  "operators": {
+    "merge_adj": {
+      "best_step": 4500,
+      "best_val": 0.33242082595825195,
+      "no_restore_val": 0.3429650664329529,
+      "log_entries": 31,
+      "completed_steps": 15000,
+      "bs": 256,
+      "lr": 0.0003,
+      "final_line": "saved best ckpt to ckpt/ops/merge_adj.pt (step 4500, val 0.3324, no-restore 0.3430, reduction 3.07%)"
+    },
+    "merge_fixed": {
+      "best_step": 3500,
+      "best_val": 0.3762615919113159,
+      "no_restore_val": 0.3947923183441162,
+      "log_entries": 31,
+      "completed_steps": 15000,
+      "bs": 256,
+      "lr": 0.0003,
+      "final_line": "saved best ckpt to ckpt/ops/merge_fixed.pt (step 3500, val 0.3763, no-restore 0.3948, reduction 4.69%)"
+    },
+    "merge_global": {
+      "best_step": 5500,
+      "best_val": 0.2799392342567444,
+      "no_restore_val": 0.2916209101676941,
+      "log_entries": 31,
+      "completed_steps": 15000,
+      "bs": 256,
+      "lr": 0.0003,
+      "final_line": "saved best ckpt to ckpt/ops/merge_global.pt (step 5500, val 0.2799, no-restore 0.2916, reduction 4.01%)"
+    },
+    "dct": {
+      "best_step": 14999,
+      "best_val": 0.23870185017585754,
+      "no_restore_val": 0.38830041885375977,
+      "log_entries": 31,
+      "completed_steps": 15000,
+      "bs": 256,
+      "lr": 0.0003,
+      "final_line": "saved best ckpt to ckpt/ops/dct.pt (step 14999, val 0.2387, no-restore 0.3883, reduction 38.53%)"
+    },
+    "random": {
+      "best_step": 14999,
+      "best_val": 0.25080329179763794,
+      "no_restore_val": 0.5132299065589905,
+      "log_entries": 31,
+      "completed_steps": 15000,
+      "bs": 256,
+      "lr": 0.0003,
+      "final_line": "saved best ckpt to ckpt/ops/random.pt (step 14999, val 0.2508, no-restore 0.5132, reduction 51.13%)"
+    },
+    "select_fl": {
+      "best_step": 4000,
+      "best_val": 0.4128478765487671,
+      "no_restore_val": 0.5641461610794067,
+      "log_entries": 31,
+      "completed_steps": 15000,
+      "bs": 256,
+      "lr": 0.0003,
+      "final_line": "saved best ckpt to ckpt/ops/select_fl.pt (step 4000, val 0.4128, no-restore 0.5641, reduction 26.82%)"
+    },
+    "svd": {
+      "best_step": 14999,
+      "best_val": 0.1387839913368225,
+      "no_restore_val": 0.2245090901851654,
+      "log_entries": 31,
+      "completed_steps": 15000,
+      "bs": 256,
+      "lr": 0.0003,
+      "final_line": "saved best ckpt to ckpt/ops/svd.pt (step 14999, val 0.1388, no-restore 0.2245, reduction 38.18%)"
+    }
+  }
+}

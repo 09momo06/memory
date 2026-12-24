@@ -1,0 +1,15 @@
+5.3 preflight passed
+Starting decode_none_sim at 2026-11-17 11:38:51
+Completed decode_none_sim
+Starting decode_main_cold at 2026-11-17 11:44:34
+Completed decode_main_cold
+Starting decode_tree_main_m1 at 2026-11-17 11:50:36
+Completed decode_tree_main_m1
+Starting decode_tree_main_m4 at 2026-11-17 11:52:07
+Completed decode_tree_main_m4
+Preserved earlier ceiling outputs: /mnt/disk2/lj/dmem/results/backups/ceiling_before_entity_alignment_20261117_115345
+Starting decode_ceiling_entity_alignment at 2026-11-17 11:53:45
+Completed decode_ceiling_entity_alignment
+Starting plot at 2026-11-17 11:59:18
+Completed plot
+Decode and plotting commands completed. Detailed result audit and required summary pending.

@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "timestamp": "2026-11-18T16:07:26.884680+08:00",
+  "required_artifact_count": 80,
+  "all_required_artifacts_present": true,
+  "unit_test_passed": true,
+  "smoke_test_passed": true,
+  "baseline_exact_match_passed": true,
+  "all_consistency_errors_below_1e_3": true,
+  "uniform_training": {
+    "steps": 15000,
+    "bs": 256,
+    "lr": 0.0003
+  },
+  "seven_cold_text_decodes_complete": true,
+  "optional_none_text_decodes_run": false,
+  "figure_visual_review_passed": true,
+  "main_artifacts_sha256_unchanged": true,
+  "source_sha256": {
+    "ops.py": "1a5e1623b8fd88a8625b3c671dff05e2d7ed2e72fb05bc52c1805cb0fdeb0e5b",
+    "ops_model.py": "52cc68660b7d9cf5a3b448a77075b8c9d17bb04513d54cdd50c1a25d2e229fdc",
+    "train_ops.py": "42bc7ecf5ecf728878f1e55a16db49b2194018bb7dbb20acf3d0b8272783d699",
+    "eval_ops.py": "51276f1ae4cb4266a5327f83ce184904fb9f9125efceb81a3bab7359037990f1",
+    "make_ops.py": "a0159065dc5f4eb1b51670e28c5f3dd974199c270e461e0411036fa1453e9a25",
+    "smoke_ops.sh": "e2de382e1ee9cb6ece1675ba488a4d8826f3810cc29aa3dab9463d7c60a71b62"
+  }
+}

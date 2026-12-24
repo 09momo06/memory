@@ -1,0 +1,1005 @@
+qa_id,conv,method,prediction,f1,em
+c01_q003,1,diffusion,They both get it.,0.13333333333333333,0.0
+c03_q014,3,diffusion,Joanna,0.0,0.0
+c03_q014,3,pca,Joanna's nickname is Joanna.,0.0,0.0
+c03_q014,3,direct,Joanna's nickname is Joanna.,0.0,0.0
+c03_q014,3,stream,"Nate uses the nickname ""Joanna"" for Joanna.",0.0,0.0
+c03_q014,3,flat,"Nate uses the nickname ""Joanna"" for Joanna.",0.0,0.0
+c01_q003,1,pca,support,0.0,0.0
+c03_q122,3,stream,"Nate went out with Joanna on 25 May, 2022.",0.0,0.0
+c01_q003,1,flat,support,0.0,0.0
+c03_q195,3,diffusion,go over to Joanna's place,0.4,0.0
+c07_q011,7,flat,No,0.0,0.0
+c03_q122,3,pca,Nate went to see Joanna at the hospital.,0.0,0.0
+c03_q122,3,direct,Nate went to see Joanna at the hospital.,0.0,0.0
+c09_q017,9,stream,"15 September, 2023",0.2222222222222222,0.0
+c03_q195,3,direct,go over to Joanna's place,0.4,0.0
+c03_q195,3,stream,See her later,0.0,0.0
+c07_q011,7,stream,No,0.0,0.0
+c01_q003,1,direct,support,0.0,0.0
+c07_q011,7,pca,No,0.0,0.0
+c07_q011,7,direct,No,0.0,0.0
+c07_q011,7,diffusion,No,0.0,0.0
+c03_q109,3,flat,She auditioned for a reality TV show.,0.0,0.0
+c03_q195,3,pca,go over to Joanna's place,0.4,0.0
+c09_q017,9,direct,"21 June, 2023",0.6666666666666666,0.0
+c03_q109,3,pca,"To be honest, I don't have enough information in my memory to answer this question accurately. The conversation doesn't provide",0.0,0.0
+c03_q109,3,direct,"To be honest, I don't have enough information in my memory to answer this question accurately. The conversation doesn't provide",0.0,0.0
+c03_q195,3,flat,go over to Joanna's place,0.4,0.0
+c03_q109,3,diffusion,The last game tournament,0.0,0.0
+c03_q122,3,diffusion,Nate went to see Joanna at the hospital.,0.0,0.0
+c00_q106,0,flat,New shoes that Melanie got were for running.,0.2222222222222222,0.0
+c00_q011,0,flat,New York,0.0,0.0
+c06_q027,6,diffusion,James is joining various classes.,0.2,0.0
+c07_q137,7,direct,"Anna was part of a group activity called ""The Great Escape"" at the zoo.",0.15384615384615385,0.0
+c00_q106,0,stream,New shoes that Melanie got were for running.,0.2222222222222222,0.0
+c03_q122,3,flat,Nate went to see Joanna at the hospital.,0.0,0.0
+c04_q069,4,pca,Next month,0.0,0.0
+c04_q069,4,direct,Next month,0.0,0.0
+c06_q006,6,direct,No,0.0,0.0
+c07_q121,7,stream,"It is not clear what Jolene asked Deb to help with on 13 March, 2023",0.0,0.0
+c02_q059,2,diffusion,"22 July, 2023",0.0,0.0
+c06_q006,6,stream,No,0.0,0.0
+c01_q003,1,stream,support,0.0,0.0
+c04_q069,4,diffusion,Next month,0.0,0.0
+c06_q006,6,pca,No,0.0,0.0
+c06_q006,6,diffusion,No,0.0,0.0
+c09_q017,9,pca,"15 October, 2023",0.2222222222222222,0.0
+c00_q011,0,stream,New York,0.0,0.0
+c03_q025,3,diffusion,"5 November, 2022",0.2857142857142857,0.0
+c09_q050,9,pca,"2:17 pm on 23 October, 2023",0.36363636363636365,0.0
+c09_q050,9,direct,"2:17 pm on 23 October, 2023",0.36363636363636365,0.0
+c06_q011,6,pca,Feeling the tug of emotion lately.,0.0,0.0
+c06_q011,6,direct,Feeling the tug of emotion lately.,0.0,0.0
+c00_q011,0,pca,New York,0.0,0.0
+c00_q011,0,direct,New York,0.0,0.0
+c05_q051,5,flat,Dogs are doing better already.,0.0,0.0
+c00_q011,0,diffusion,New York,0.0,0.0
+c06_q057,6,flat,"20 September, 2022",0.3333333333333333,0.0
+c06_q057,6,pca,"20 September, 2022",0.3333333333333333,0.0
+c06_q057,6,direct,"20 September, 2022",0.3333333333333333,0.0
+c03_q020,3,stream,"5 September, 2022",0.4,0.0
+c03_q087,3,stream,Delaware,0.0,0.0
+c06_q006,6,flat,No,0.0,0.0
+c06_q057,6,stream,"20 September, 2022",0.3333333333333333,0.0
+c06_q057,6,diffusion,"20 April, 2022",0.3333333333333333,0.0
+c06_q087,6,flat,cheese pizza,0.0,0.0
+c06_q087,6,pca,cheese pizza,0.0,0.0
+c06_q087,6,direct,cheese pizza,0.0,0.0
+c04_q069,4,stream,Next month.,0.0,0.0
+c02_q059,2,stream,"11 August, 2023",0.0,0.0
+c07_q137,7,flat,Anna's group activity was taking them to a museum.,0.2,0.0
+c02_q013,2,pca,"12 June, 2023",0.25,0.0
+c02_q013,2,direct,"12 June, 2023",0.25,0.0
+c03_q025,3,pca,"3:56 pm on 4 November, 2022",0.2,0.0
+c03_q025,3,direct,"3:56 pm on 4 November, 2022",0.2,0.0
+c03_q025,3,stream,"3:56 pm on 4 November, 2022",0.2,0.0
+c00_q116,0,direct,Painting's great for expressing herself.,0.0,0.0
+c03_q087,3,flat,Delaware,0.0,0.0
+c03_q087,3,pca,Delaware,0.0,0.0
+c03_q087,3,direct,Delaware,0.0,0.0
+c07_q072,7,pca,"27 January, 2023",0.0,0.0
+c00_q106,0,pca,new shoes,0.0,0.0
+c09_q003,9,pca,classic rock,0.0,0.0
+c09_q003,9,direct,classic rock,0.0,0.0
+c09_q003,9,stream,classic rock,0.0,0.0
+c02_q087,2,diffusion,England,0.0,0.0
+c07_q137,7,pca,Anna was taken to a place where she could be closer to Deborah.,0.0,0.0
+c01_q012,1,flat,last week,0.0,0.0
+c02_q059,2,pca,12 July 2023,0.0,0.0
+c07_q089,7,pca,"Her snakes are named ""Tiger"" and ""Kangaroo"".",0.0,0.0
+c07_q089,7,direct,"Her snakes are named ""Tiger"" and ""Kangaroo"".",0.0,0.0
+c09_q003,9,flat,Tons of talented musicians and cool places to play,0.0,0.0
+c09_q003,9,diffusion,Tons of talented musicians and cool places to play,0.0,0.0
+c06_q027,6,flat,soccer classes,0.2857142857142857,0.0
+c07_q089,7,diffusion,Tiger snake and boa constrictor,0.0,0.0
+c02_q123,2,direct,Make some real change,0.0,0.0
+c09_q137,9,flat,"23 October, 2023",0.0,0.0
+c09_q137,9,pca,"23 October, 2023",0.0,0.0
+c09_q137,9,direct,"23 October, 2023",0.0,0.0
+c09_q137,9,diffusion,"23 October, 2023",0.0,0.0
+c09_q137,9,stream,"23 October, 2023",0.0,0.0
+c00_q106,0,direct,new shoes,0.0,0.0
+c02_q043,2,pca,last week,0.2857142857142857,0.0
+c02_q043,2,direct,last week,0.2857142857142857,0.0
+c07_q101,7,pca,"July 9, 2023",0.0,0.0
+c07_q101,7,direct,"July 9, 2023",0.0,0.0
+c07_q101,7,diffusion,"July 9, 2023",0.0,0.0
+c07_q137,7,diffusion,Anna started with Deborah's group activity of playing music together.,0.16666666666666666,0.0
+c06_q013,6,direct,Last year,0.0,0.0
+c07_q089,7,stream,Seraphim and Taurus,0.4,0.0
+c06_q027,6,direct,James has joined video game-making classes.,0.18181818181818182,0.0
+c07_q014,7,flat,Deborah's mother had many hobbies including cooking and gardening.,0.15384615384615385,0.0
+c07_q014,7,diffusion,Jolene had no information about Deborah's mother's hobbies.,0.0,0.0
+c07_q087,7,pca,"Australia, Canada, Australia, United States",0.0,0.0
+c07_q087,7,direct,"Australia, Canada, Australia, United States",0.0,0.0
+c00_q077,0,diffusion,No,0.25,0.0
+c00_q106,0,diffusion,new shoes,0.0,0.0
+c02_q043,2,diffusion,last week,0.2857142857142857,0.0
+c03_q119,3,flat,Chill,0.0,0.0
+c03_q121,3,stream,Nate's friend,0.0,0.0
+c06_q113,6,direct,Samantha's,0.0,0.0
+c00_q061,0,pca,"Melanie has seen many different types of music, including rock, pop, jazz, classical, and folk.",0.0,0.0
+c00_q061,0,direct,"Melanie has seen many different types of music, including rock, pop, jazz, classical, and folk.",0.0,0.0
+c00_q061,0,diffusion,"Melanie has seen many different types of music, including rock, pop, jazz, classical, and folk.",0.0,0.0
+c02_q059,2,direct,"12 June, 2023",0.0,0.0
+c05_q035,5,flat,German Shepherds,0.0,0.0
+c07_q087,7,flat,"Australia, Australia",0.0,0.0
+c07_q087,7,diffusion,"Australia, Australia",0.0,0.0
+c07_q087,7,stream,"Australia, Australia",0.0,0.0
+c00_q127,0,flat,time changing our lives,0.0,0.0
+c03_q109,3,stream,"To be honest, I don't have enough information to know what Joanna's audition was for. The conversation doesn't mention",0.0,0.0
+c02_q123,2,pca,Make some real change,0.0,0.0
+c03_q025,3,flat,"5:44 pm on 3 June, 2022",0.2,0.0
+c07_q164,7,pca,8,0.5,0.0
+c07_q164,7,direct,8,0.5,0.0
+c07_q164,7,diffusion,8,0.5,0.0
+c07_q164,7,stream,8,0.5,0.0
+c09_q050,9,diffusion,"2 November, 2023",0.25,0.0
+c09_q050,9,stream,"2 November, 2023",0.25,0.0
+c02_q013,2,diffusion,"17 July, 2023",0.25,0.0
+c02_q013,2,stream,"17 July, 2023",0.25,0.0
+c02_q087,2,stream,England,0.0,0.0
+c07_q014,7,stream,Deborah's mother enjoyed reading and gardening.,0.2,0.0
+c01_q070,1,stream,business plans,0.0,0.0
+c02_q087,2,pca,England,0.0,0.0
+c02_q087,2,direct,England,0.0,0.0
+c07_q072,7,stream,2023-08-01,0.0,0.0
+c09_q017,9,flat,"23 October, 2023",0.2222222222222222,0.0
+c09_q017,9,diffusion,"23 October, 2023",0.2222222222222222,0.0
+c03_q119,3,stream,relaxing,0.0,0.0
+c09_q080,9,diffusion,Put in lots of effort.,0.0,0.0
+c06_q011,6,stream,He was excited.,0.0,0.0
+c07_q029,7,diffusion,"17 September, 2023",0.25,0.0
+c05_q035,5,diffusion,German Shepherds,0.0,0.0
+c07_q072,7,direct,"9:49 am on 27 January, 2023",0.0,0.0
+c07_q089,7,flat,Her snakes are named Snake and Snail.,0.0,0.0
+c07_q101,7,flat,"July 9, 2023",0.0,0.0
+c07_q101,7,stream,"July 9, 2023",0.0,0.0
+c00_q138,0,pca,"Melanie shared a painting with Caroline on October 13, 2023.",0.375,0.0
+c00_q138,0,direct,"Melanie shared a painting with Caroline on October 13, 2023.",0.375,0.0
+c03_q020,3,pca,"5 September, 2022",0.4,0.0
+c09_q129,9,pca,Performing and connecting with the crowd,1.0,1.0
+c09_q129,9,direct,Performing and connecting with the crowd,1.0,1.0
+c09_q133,9,diffusion,To fix his car project,0.0,0.0
+c00_q116,0,flat,It inspired her to make some art.,0.11764705882352941,0.0
+c00_q116,0,diffusion,It inspired her to make some art.,0.11764705882352941,0.0
+c03_q060,3,flat,Xbox Series X/S,0.0,0.0
+c03_q060,3,direct,Xbox Series X/S,0.0,0.0
+c04_q056,4,pca,Recently,0.0,0.0
+c04_q056,4,direct,Recently,0.0,0.0
+c04_q056,4,stream,Recently,0.0,0.0
+c05_q116,5,flat,The autumn colors are so beautiful!,0.5714285714285714,0.0
+c06_q027,6,pca,James has joined various programming classes.,0.18181818181818182,0.0
+c06_q027,6,stream,James has joined various programming classes.,0.18181818181818182,0.0
+c07_q014,7,pca,reading and writing,0.2857142857142857,0.0
+c07_q014,7,direct,reading and writing,0.2857142857142857,0.0
+c07_q029,7,pca,"17 September, 2023",0.25,0.0
+c07_q029,7,direct,"17 September, 2023",0.25,0.0
+c07_q121,7,flat,Took her out for dinner.,0.0,0.0
+c01_q038,1,stream,Last Friday,0.0,0.0
+c06_q113,6,diffusion,Samantha's,0.0,0.0
+c08_q104,8,pca,Salad,0.0,0.0
+c08_q104,8,direct,Salad,0.0,0.0
+c08_q104,8,diffusion,Salad,0.0,0.0
+c03_q020,3,direct,"22 August, 2022",0.4,0.0
+c03_q020,3,diffusion,"22 August, 2022",0.4,0.0
+c06_q087,6,diffusion,Hawaiian pizza,0.6666666666666666,0.0
+c06_q087,6,stream,Hawaiian pizza,0.6666666666666666,0.0
+c00_q077,0,stream,No,0.25,0.0
+c02_q057,2,direct,organizations or services,0.0,0.0
+c06_q013,6,flat,Last year,0.0,0.0
+c06_q013,6,pca,Last year,0.0,0.0
+c06_q013,6,diffusion,Last year,0.0,0.0
+c06_q013,6,stream,Last year,0.0,0.0
+c09_q041,9,flat,Dave,0.0,0.0
+c01_q062,1,flat,Gina stays confident by hanging in there and staying hopeful throughout the process.,0.13793103448275862,0.0
+c00_q116,0,pca,Painting's great for expressing herself.,0.0,0.0
+c00_q116,0,stream,Painting's great for expressing herself.,0.0,0.0
+c03_q119,3,pca,relaxing,0.0,0.0
+c03_q119,3,direct,relaxing,0.0,0.0
+c03_q119,3,diffusion,Chill,0.0,0.0
+c05_q035,5,direct,German Shepherds,0.0,0.0
+c01_q039,1,stream,Contemporary,1.0,1.0
+c02_q057,2,diffusion,participating,0.0,0.0
+c07_q121,7,diffusion,"To find out what Jolene asked Deborah for on 13 March, 2023, I'll",0.0,0.0
+c07_q072,7,flat,"7:03 pm on 1 February, 2023",0.0,0.0
+c07_q164,7,flat,8 years old,1.0,1.0
+c04_q069,4,flat,Next month,0.0,0.0
+c06_q113,6,flat,Samantha's phone number.,0.0,0.0
+c08_q103,8,direct,salad,0.0,0.0
+c04_q081,4,diffusion,five years ago,0.8,0.0
+c07_q072,7,diffusion,"9:49 am on 27 January, 2023",0.0,0.0
+c08_q103,8,pca,salad,0.0,0.0
+c01_q039,1,flat,The dance she practices is hip-hop.,0.0,0.0
+c06_q026,6,flat,"Turkey, Mexico, Italy",0.75,0.0
+c06_q026,6,pca,"Turkey, Mexico, Italy",0.75,0.0
+c06_q026,6,direct,"Turkey, Mexico, Italy",0.75,0.0
+c06_q026,6,stream,"Turkey, Mexico, Italy",0.75,0.0
+c03_q107,3,flat,Pets really seem to do that to everyone don't they!,0.0,0.0
+c03_q107,3,pca,Pets really seem to do that to everyone don't they!,0.0,0.0
+c03_q107,3,diffusion,Pets really seem to do that to everyone don't they!,0.0,0.0
+c09_q050,9,flat,"2 November, 2023",0.25,0.0
+c00_q104,0,flat,"The book that Caroline recommended to Melanie is ""Charlotte's Web"" by E.B. White.",0.0,0.0
+c01_q060,1,diffusion,fun and exhausting,0.0,0.0
+c02_q123,2,diffusion,To be with her friends,0.36363636363636365,0.0
+c03_q087,3,diffusion,Delaware,0.0,0.0
+c06_q088,6,pca,A lot has happened during this time.,0.0,0.0
+c02_q087,2,flat,England,0.0,0.0
+c08_q103,8,stream,"Evan requested a healthy recipe from Sam on 19 August, 2023.",0.0,0.0
+c01_q062,1,pca,Gina stays confident by focusing on growing her customer base and confidence in her business.,0.3125,0.0
+c01_q062,1,direct,Gina stays confident by focusing on growing her customer base and confidence in her business.,0.3125,0.0
+c03_q121,3,pca,Nate's friend from another tournament invited him to join her on the trails sometime.,0.0,0.0
+c03_q121,3,direct,Nate's friend from another tournament invited him to join her on the trails sometime.,0.0,0.0
+c04_q056,4,flat,Recently,0.0,0.0
+c04_q056,4,diffusion,Recently,0.0,0.0
+c05_q035,5,pca,German Shepherds,0.0,0.0
+c05_q035,5,stream,German Shepherds,0.0,0.0
+c00_q138,0,stream,"Melanie shared a painting with Caroline on October 13, 2023.",0.375,0.0
+c07_q137,7,stream,"Anna started with Deborah's ""group activity"" of singing karaoke.",0.18181818181818182,0.0
+c01_q060,1,stream,fun and exhausting,0.0,0.0
+c02_q013,2,flat,Last week,0.2857142857142857,0.0
+c02_q022,2,stream,"3 August, 2023",0.4,0.0
+c02_q043,2,stream,last week,0.2857142857142857,0.0
+c01_q062,1,stream,Gina stays confident by hanging in there and being brave enough to take risks in starting a business.,0.11764705882352941,0.0
+c04_q081,4,flat,five years ago,0.8,0.0
+c05_q116,5,stream,The autumn colors are so beautiful!,0.5714285714285714,0.0
+c00_q077,0,flat,"No, she would not go on another roadtrip soon.",0.125,0.0
+c00_q077,0,direct,"No, she would not go on another roadtrip soon.",0.125,0.0
+c00_q118,0,stream,The kids had such a blast.,0.0,0.0
+c00_q127,0,diffusion,Volunteering and making a difference,0.0,0.0
+c02_q043,2,flat,last week,0.2857142857142857,0.0
+c02_q123,2,stream,"To be more specific, Maria planned to attend a concert in London.",0.0,0.0
+c04_q164,4,flat,Spanish,1.0,1.0
+c04_q164,4,pca,Spanish,1.0,1.0
+c04_q164,4,direct,Spanish,1.0,1.0
+c04_q164,4,stream,Spanish,1.0,1.0
+c06_q088,6,diffusion,A lot has happened during this time.,0.0,0.0
+c07_q121,7,pca,"To clarify, there is insufficient information provided for this question. The conversation does not mention any event or situation related to ",0.0,0.0
+c07_q121,7,direct,"To clarify, there is insufficient information provided for this question. The conversation does not mention any event or situation related to ",0.0,0.0
+c09_q129,9,diffusion,Performing and connecting with the crowd,1.0,1.0
+c09_q129,9,stream,performing and connecting with the crowd,1.0,1.0
+c03_q060,3,pca,Xbox Series X/S,0.0,0.0
+c03_q060,3,diffusion,Xbox Series X/S,0.0,0.0
+c07_q050,7,flat,2023,0.0,0.0
+c00_q077,0,pca,"No, she hasn't mentioned any plans for another roadtrip yet.",0.11764705882352941,0.0
+c04_q081,4,stream,five years ago,0.8,0.0
+c06_q011,6,flat,Challenging,0.0,0.0
+c08_q005,8,diffusion,Canada,1.0,1.0
+c09_q121,9,stream,The car in the picture.,0.0,0.0
+c05_q051,5,pca,She bought and made a website to help find a place that allowed dogs.,0.0,0.0
+c00_q076,0,stream,10/13/10,0.0,0.0
+c06_q049,6,pca,new gaming equipment,0.2222222222222222,0.0
+c06_q088,6,direct,A party,0.0,0.0
+c08_q104,8,stream,Grilled chicken and veggie stir-fry,0.18181818181818182,0.0
+c05_q116,5,pca,The autumn colors are so beautiful!,0.5714285714285714,0.0
+c05_q116,5,direct,The autumn colors are so beautiful!,0.5714285714285714,0.0
+c06_q026,6,diffusion,"Italy, Turkey, and Mexico",0.6666666666666666,0.0
+c06_q072,6,pca,Drums,1.0,1.0
+c06_q072,6,diffusion,Drums,1.0,1.0
+c07_q029,7,flat,Last Wednesday,0.2857142857142857,0.0
+c00_q061,0,flat,"Melanie has seen many different types of music, including:
+
+- Artists like The Beatles, Bob Dylan, and Coldplay",0.0,0.0
+c01_q039,1,pca,Contemporary dance,0.6666666666666666,0.0
+c03_q121,3,diffusion,Nate's friends and teammates from other tournaments.,0.0,0.0
+c09_q041,9,pca,Dave,0.0,0.0
+c09_q041,9,direct,Dave,0.0,0.0
+c05_q031,5,flat,Has Andrew taken care of two dogs.,0.0,0.0
+c05_q031,5,pca,Has Andrew taken care of two dogs.,0.0,0.0
+c05_q031,5,direct,Has Andrew taken care of two dogs.,0.0,0.0
+c06_q107,6,pca,recently left his IT job after 3 years,0.10526315789473684,0.0
+c06_q107,6,direct,recently left his IT job after 3 years,0.10526315789473684,0.0
+c06_q107,6,diffusion,recently left his IT job after 3 years,0.10526315789473684,0.0
+c06_q107,6,stream,recently left his IT job after 3 years,0.10526315789473684,0.0
+c02_q022,2,diffusion,"18 April, 2023",0.4,0.0
+c02_q123,2,flat,To be with her family,0.18181818181818182,0.0
+c00_q138,0,flat,oil and watercolors,0.0,0.0
+c00_q076,0,flat,10/13/2023,0.0,0.0
+c01_q062,1,diffusion,"Stay passionate, focused and resilient.",0.09090909090909091,0.0
+c06_q113,6,pca,Samantha's,0.0,0.0
+c06_q113,6,stream,Samantha's,0.0,0.0
+c09_q021,9,stream,Yes,0.25,0.0
+c09_q110,9,stream,They are booking a flight ticket to Boston.,0.0,0.0
+c02_q022,2,flat,last month,0.0,0.0
+c02_q022,2,pca,last month,0.0,0.0
+c02_q022,2,direct,last month,0.0,0.0
+c02_q063,2,direct,7,0.0,0.0
+c02_q063,2,stream,7,0.0,0.0
+c02_q119,2,diffusion,once a week,0.6666666666666666,0.0
+c04_q174,4,stream,Charity event,0.0,0.0
+c07_q106,7,stream,Have you had a favorite book lately?,0.0,0.0
+c09_q006,9,pca,classic cars,0.8,0.0
+c05_q039,5,flat,friends,0.0,0.0
+c08_q149,8,stream,Evan suggested Sam seek medical advice.,0.0,0.0
+c00_q138,0,diffusion,"The painting that Caroline shared with Melanie on October 13, 2023 was ""The Woman.""",0.3157894736842105,0.0
+c00_q061,0,stream,"""Summer Sounds""- The playing an awesome pop song that got everyone dancing and singing.",0.25,0.0
+c00_q076,0,pca,"20 October, 2023",0.6666666666666666,0.0
+c00_q076,0,direct,"20 October, 2023",0.6666666666666666,0.0
+c05_q078,5,pca,A hike in the mountains.,0.5714285714285714,0.0
+c05_q078,5,direct,A hike in the mountains.,0.5714285714285714,0.0
+c06_q088,6,stream,A seminar,0.0,0.0
+c08_q086,8,diffusion,Try new things can be difficult.,0.2857142857142857,0.0
+c08_q149,8,pca,Evan suggested Sam seek medical advice.,0.0,0.0
+c08_q149,8,direct,Evan suggested Sam seek medical advice.,0.0,0.0
+c02_q133,2,flat,He got involved with an event.,0.0,0.0
+c05_q078,5,flat,A hike in the mountains.,0.5714285714285714,0.0
+c07_q182,7,pca,Yoga on the beach provides stress relief.,0.0,0.0
+c01_q039,1,diffusion,Contemporary dance,0.6666666666666666,0.0
+c01_q055,1,flat,freedom,0.2857142857142857,0.0
+c09_q006,9,stream,Classic cars,0.8,0.0
+c02_q063,2,flat,7,0.0,0.0
+c03_q121,3,flat,Nate's friend and teammate from another tournament.,0.0,0.0
+c02_q036,2,flat,live music event,0.75,0.0
+c02_q036,2,diffusion,live music event,0.75,0.0
+c07_q050,7,direct,2023,0.0,0.0
+c07_q050,7,diffusion,2023,0.0,0.0
+c01_q039,1,direct,Contemporary dance,0.6666666666666666,0.0
+c06_q049,6,stream,new gaming desk,0.4444444444444444,0.0
+c07_q050,7,stream,2023,0.0,0.0
+c07_q106,7,flat,"The book that Jolene mentioned on 4 February, 2023 was ""The Great Gatsby""",0.0,0.0
+c00_q089,0,flat,"That's great news, Caroline! Adoption sounds awesome.",0.21052631578947367,0.0
+c03_q080,3,diffusion,2,0.0,0.0
+c08_q104,8,flat,Salad,0.0,0.0
+c09_q006,9,flat,classic cars,0.8,0.0
+c00_q104,0,diffusion,"""Charlotte's Web""",0.0,0.0
+c01_q060,1,flat,express himself and find his happy place,0.25,0.0
+c03_q107,3,direct,Pets really seem to do that to everyone don't they!,0.0,0.0
+c03_q107,3,stream,Pets really seem to do that to everyone don't they!,0.0,0.0
+c07_q106,7,diffusion,Have you had a favorite book lately?,0.0,0.0
+c05_q121,5,stream,Took Toby and the new environment.,0.0,0.0
+c08_q103,8,flat,tasty and easy roasted veg recipe,0.0,0.0
+c09_q041,9,diffusion,Dave,0.0,0.0
+c09_q110,9,pca,"To visit Boston, Calvin is booking a flight ticket.",0.0,0.0
+c09_q110,9,direct,"To visit Boston, Calvin is booking a flight ticket.",0.0,0.0
+c09_q129,9,flat,The tour is performed and connects with the crowd.,0.5,0.0
+c03_q192,3,flat,near Fort Wayne,0.0,0.0
+c09_q021,9,diffusion,Yes,0.25,0.0
+c09_q080,9,flat,Working with new talent brings new ideas to this.,0.0,0.0
+c05_q095,5,flat,delicate petals,0.0,0.0
+c06_q072,6,flat,Drums,1.0,1.0
+c06_q072,6,stream,Drums,1.0,1.0
+c09_q006,9,diffusion,classic cars,0.8,0.0
+c09_q121,9,flat,A classic car,0.0,0.0
+c01_q012,1,stream,"1:25 pm on 9 July, 2023",0.25,0.0
+c06_q072,6,direct,drums,1.0,1.0
+c06_q084,6,direct,Deadlines,0.0,0.0
+c06_q084,6,diffusion,Deadlines,0.0,0.0
+c07_q029,7,stream,Last Wednesday,0.2857142857142857,0.0
+c07_q106,7,direct,Life's been a rollercoaster lately.,0.0,0.0
+c05_q116,5,diffusion,The autumn colors are so beautiful!,0.5714285714285714,0.0
+c06_q011,6,diffusion,happy,0.0,0.0
+c09_q006,9,direct,Classic cars,0.8,0.0
+c09_q080,9,pca,"Pay it forward, ya know?",0.0,0.0
+c09_q110,9,flat,They plan to visit Boston soon.,0.0,0.0
+c04_q080,4,pca,Seattle,1.0,1.0
+c05_q078,5,diffusion,A hike with their friend.,0.0,0.0
+c00_q076,0,diffusion,"13 September, 2023",0.3333333333333333,0.0
+c04_q081,4,pca,five years ago,0.8,0.0
+c04_q081,4,direct,five years ago,0.8,0.0
+c07_q050,7,pca,2023,0.0,0.0
+c01_q035,1,flat,"16 June, 2023",0.4,0.0
+c05_q103,5,diffusion,A charity,0.0,0.0
+c06_q064,6,diffusion,2 months,0.4,0.0
+c07_q182,7,flat,Yoga on the beach helps Deborah relieve stress.,0.0,0.0
+c09_q021,9,pca,Yes,0.25,0.0
+c09_q021,9,direct,Yes,0.25,0.0
+c06_q084,6,pca,personal and professional,0.0,0.0
+c08_q005,8,flat,Australia,0.0,0.0
+c01_q035,1,stream,"9:38 pm on 16 June, 2023",0.25,0.0
+c02_q036,2,pca,live music event,0.75,0.0
+c02_q036,2,direct,live music event,0.75,0.0
+c02_q036,2,stream,live music event,0.75,0.0
+c05_q087,5,direct,two hours,1.0,1.0
+c06_q049,6,direct,new gaming desk,0.4444444444444444,0.0
+c00_q127,0,direct,time changing our lives,0.0,0.0
+c01_q060,1,pca,express himself and find his happy place,0.25,0.0
+c01_q060,1,direct,express himself and find his happy place,0.25,0.0
+c05_q036,5,pca,"pastries, chicken, garlic, lemon, herbs",0.15384615384615385,0.0
+c05_q036,5,direct,"pastries, chicken, garlic, lemon, herbs",0.15384615384615385,0.0
+c05_q036,5,stream,"pastries, chicken, garlic, lemon, herbs",0.15384615384615385,0.0
+c00_q104,0,stream,"""Charlotte's Web""",0.0,0.0
+c08_q086,8,flat,"Keep trying new things, Sam, and you might find your own version of love in the most unexpected places.",0.3076923076923077,0.0
+c05_q031,5,stream,has taken care of his dogs,0.0,0.0
+c05_q051,5,stream,She bought and made a new puppy.,0.0,0.0
+c03_q145,3,pca,personal experiences and feelings,0.0,0.0
+c03_q145,3,direct,personal experiences and feelings,0.0,0.0
+c03_q145,3,stream,personal experiences and feelings,0.0,0.0
+c06_q049,6,flat,new gaming equipment,0.2222222222222222,0.0
+c09_q110,9,diffusion,They are booking a flight ticket to Boston.,0.0,0.0
+c09_q121,9,pca,A classic car,0.0,0.0
+c09_q121,9,direct,A classic car,0.0,0.0
+c09_q141,9,diffusion,Tokyo,0.0,0.0
+c05_q087,5,stream,two hours,1.0,1.0
+c05_q121,5,direct,Andrew plans to name his dog Buddy after his friend Scout.,0.125,0.0
+c05_q121,5,diffusion,Andrew plans to name his dog Buddy after his friend Scout.,0.125,0.0
+c06_q107,6,flat,recently left his IT job after 3 years,0.10526315789473684,0.0
+c07_q106,7,pca,Life's been a rollercoaster lately,0.0,0.0
+c07_q182,7,diffusion,Yoga on the beach provides Deborah with help and inspiration.,0.0,0.0
+c00_q027,0,flat,"Yes, Caroline would likely pursue writing as a career option.",0.1,0.0
+c03_q192,3,stream,near Fort Wayne,0.0,0.0
+c06_q049,6,diffusion,new gaming equipment,0.2222222222222222,0.0
+c03_q191,3,stream,Create gaming content for YouTube.,0.0,0.0
+c04_q018,4,flat,"Tim has read books by several authors including J.K. Rowling, Stephenie Meyer, and James Patterson.",0.21428571428571427,0.0
+c05_q031,5,diffusion,has taken care of them,0.0,0.0
+c08_q005,8,pca,Canada,1.0,1.0
+c08_q005,8,direct,Canada,1.0,1.0
+c02_q044,2,diffusion,Community work,0.3333333333333333,0.0
+c01_q070,1,pca,opening night,0.0,0.0
+c01_q070,1,direct,opening night,0.0,0.0
+c08_q086,8,pca,"Try new things, Evan.",0.3333333333333333,0.0
+c02_q119,2,stream,once a week,0.6666666666666666,0.0
+c06_q088,6,flat,Charity,0.0,0.0
+c01_q004,1,stream,To be with friends,0.10526315789473684,0.0
+c01_q038,1,flat,Friday,0.0,0.0
+c01_q038,1,pca,Friday,0.0,0.0
+c01_q038,1,direct,Friday,0.0,0.0
+c03_q017,3,flat,"The movie Joanna watched on 1 May, 2022 was ""The Shawshank Redemption"".",0.0,0.0
+c05_q036,5,diffusion,"Pastries, chicken, garlic, lemon, herbs, comfort meals",0.13333333333333333,0.0
+c06_q084,6,flat,Deadlines,0.0,0.0
+c06_q084,6,stream,Deadlines,0.0,0.0
+c01_q012,1,pca,last week,0.0,0.0
+c01_q012,1,direct,last week,0.0,0.0
+c04_q164,4,diffusion,French,0.0,0.0
+c05_q039,5,stream,socializing with the other pups and getting lots of exercise,0.0,0.0
+c09_q021,9,flat,Yes,0.25,0.0
+c09_q080,9,stream,"To make his dreams come true, Calvin plans to work hard and stay focused.",0.09523809523809523,0.0
+c09_q133,9,stream,To fix cars,0.0,0.0
+c02_q063,2,diffusion,5,0.0,0.0
+c08_q086,8,stream,Try new things can be difficult.,0.2857142857142857,0.0
+c04_q003,4,flat,Tim would likely enjoy reading books by C. S. Lewis.,0.16666666666666666,0.0
+c05_q051,5,direct,She bought and made a website to help find a place for dogs. She also learned how to better take care of her,0.0,0.0
+c05_q051,5,diffusion,She bought and made a website to help find a place for dogs. She also learned how to better take care of her,0.0,0.0
+c05_q099,5,flat,She took them to the dog park.,0.6,0.0
+c04_q018,4,pca,"Tim has read books by authors such as J.K. Rowling, Stephenie Meyer, and James Patterson.",0.21428571428571427,0.0
+c04_q018,4,diffusion,"Tim has read books by authors such as J.K. Rowling, Stephenie Meyer, and James Patterson.",0.21428571428571427,0.0
+c05_q121,5,pca,"Take Scout, Toby, and Buddy to a nearby park.",0.6153846153846154,0.0
+c00_q104,0,direct,"""Charlotte's Web""",0.0,0.0
+c01_q012,1,diffusion,last week,0.0,0.0
+c05_q036,5,flat,"It's a tasty dish that's easy to make and loaded with healthy stuff like chicken, garlic, lemon, and herbs",0.07692307692307693,0.0
+c00_q104,0,pca,"""Charlotte's Web""",0.0,0.0
+c01_q038,1,diffusion,Friday,0.0,0.0
+c02_q103,2,flat,Dogs,0.0,0.0
+c04_q080,4,flat,Seattle,1.0,1.0
+c04_q174,4,direct,Charity event,0.0,0.0
+c05_q012,5,pca,Going to try to do more outdoor activities like this every week!,0.0,0.0
+c05_q012,5,direct,Going to try to do more outdoor activities like this every week!,0.0,0.0
+c05_q012,5,stream,Going to try to do more outdoor activities like this every week!,0.0,0.0
+c06_q064,6,flat,1 month,0.0,0.0
+c07_q049,7,pca,Last Friday,0.0,0.0
+c07_q049,7,direct,Last Friday,0.0,0.0
+c07_q049,7,stream,Last Friday,0.0,0.0
+c03_q080,3,flat,four,0.0,0.0
+c02_q059,2,flat,"11 August, 2023",0.0,0.0
+c02_q119,2,pca,once a week,0.6666666666666666,0.0
+c02_q119,2,direct,once a week,0.6666666666666666,0.0
+c07_q081,7,flat,"3:09 pm on 15 September, 2023",0.2222222222222222,0.0
+c07_q081,7,pca,"3:09 pm on 15 September, 2023",0.2222222222222222,0.0
+c07_q081,7,direct,"3:09 pm on 15 September, 2023",0.2222222222222222,0.0
+c00_q027,0,diffusion,Yes,0.0,0.0
+c01_q045,1,stream,Jon is still following his passion for dance.,0.0,0.0
+c02_q044,2,flat,Community work,0.3333333333333333,0.0
+c05_q039,5,pca,dogs,0.0,0.0
+c05_q039,5,direct,dogs,0.0,0.0
+c05_q099,5,pca,She took them to the dog park.,0.6,0.0
+c06_q041,6,direct,"Yesterday, when we were at the theater.",0.0,0.0
+c06_q041,6,diffusion,"Yesterday, when we were at the theater.",0.0,0.0
+c06_q041,6,stream,"Yesterday, when we were at the theater.",0.0,0.0
+c00_q089,0,pca,"That's great news, Caroline!",0.125,0.0
+c00_q089,0,direct,"That's great news, Caroline!",0.125,0.0
+c01_q070,1,flat,Opening night,0.0,0.0
+c03_q145,3,flat,"Quotes, photos, and little keepsakes",0.0,0.0
+c08_q086,8,direct,Take things one step at a time.,0.14285714285714285,0.0
+c02_q044,2,pca,community work,0.3333333333333333,0.0
+c02_q044,2,direct,community work,0.3333333333333333,0.0
+c04_q018,4,direct,"By the way, what book are you currently reading?",0.0,0.0
+c04_q018,4,stream,"By the way, what book are you currently reading?",0.0,0.0
+c05_q039,5,diffusion,dogs,0.0,0.0
+c05_q054,5,flat,running around,0.14285714285714285,0.0
+c05_q099,5,diffusion,took them to the dog park,0.6666666666666666,0.0
+c01_q070,1,diffusion,Opening night,0.0,0.0
+c07_q081,7,diffusion,"15 September, 2023",0.3333333333333333,0.0
+c07_q081,7,stream,"15 September, 2023",0.3333333333333333,0.0
+c00_q140,0,diffusion,"The posters at the poetry reading said ""Transgender people share their stories through poetry.""",0.0,0.0
+c02_q057,2,pca,cause,0.0,0.0
+c02_q063,2,pca,5,0.0,0.0
+c01_q045,1,diffusion,Jon is still following his passion for dance.,0.0,0.0
+c08_q005,8,stream,Canada,1.0,1.0
+c00_q013,0,flat,career options,0.0,0.0
+c01_q030,1,pca,"Let's see what we can deduce:
+
+1. Jon mentioned he was ""still searching"" for a place to open",0.0,0.0
+c04_q003,4,pca,Tim would probably enjoy reading books by C. S. Lewis.,0.16666666666666666,0.0
+c04_q003,4,direct,Tim would probably enjoy reading books by C. S. Lewis.,0.16666666666666666,0.0
+c02_q109,2,flat,It's a great way to switch off and focus on your body.,0.14285714285714285,0.0
+c01_q035,1,pca,"1:25 pm on 9 July, 2023",0.5,0.0
+c01_q035,1,direct,"1:25 pm on 9 July, 2023",0.5,0.0
+c01_q035,1,diffusion,"1:25 pm on 9 July, 2023",0.5,0.0
+c07_q152,7,pca,It happened at yoga in the park.,0.13333333333333333,0.0
+c07_q152,7,direct,It happened at yoga in the park.,0.13333333333333333,0.0
+c07_q187,7,pca,"chocolate and soft, buttery",0.2857142857142857,0.0
+c07_q187,7,direct,"chocolate and soft, buttery",0.2857142857142857,0.0
+c07_q187,7,stream,"chocolate and soft, buttery",0.2857142857142857,0.0
+c08_q149,8,flat,Evan suggested Sam seek medical advice.,0.0,0.0
+c09_q073,9,stream,"The music festival was at Calvin's hometown, where he grew up.",0.0,0.0
+c00_q107,0,diffusion,For walking or running,0.0,0.0
+c04_q080,4,direct,Seattle,1.0,1.0
+c06_q064,6,direct,1 month,0.0,0.0
+c08_q148,8,flat,Biking,0.0,0.0
+c04_q161,4,pca,Challenges,0.0,0.0
+c04_q161,4,direct,Challenges,0.0,0.0
+c00_q089,0,stream,"That's great news, Caroline!",0.125,0.0
+c01_q055,1,pca,freedom,0.2857142857142857,0.0
+c01_q055,1,direct,freedom,0.2857142857142857,0.0
+c01_q055,1,diffusion,freedom,0.2857142857142857,0.0
+c09_q121,9,diffusion,It's a classic car.,0.0,0.0
+c09_q133,9,flat,Growing up working on cars with his dad gave him a sense of fulfillment.,0.1111111111111111,0.0
+c09_q073,9,pca,The music festival was in August 2023.,0.0,0.0
+c09_q073,9,direct,The music festival was in August 2023.,0.0,0.0
+c00_q118,0,diffusion,"They explored nature, roasted marshmallows around the campfire, and went on a hike.",0.0,0.0
+c00_q140,0,pca,It was a transgender poetry reading where transgender people shared their stories through poetry.,0.0,0.0
+c00_q140,0,direct,transgender people shared their stories through poetry.,0.0,0.0
+c01_q055,1,stream,freedom,0.2857142857142857,0.0
+c02_q119,2,flat,once a week,0.6666666666666666,0.0
+c03_q060,3,stream,Xbox Series X/S,0.0,0.0
+c09_q013,9,stream,"Yes, he would likely enjoy performing at the Hollywood Bowl.",0.3,0.0
+c04_q003,4,stream,C. S. Lewis,0.4,0.0
+c04_q080,4,stream,Seattle,1.0,1.0
+c08_q034,8,direct,A soccer accident.,0.2,0.0
+c08_q034,8,diffusion,A soccer accident.,0.2,0.0
+c08_q034,8,stream,A soccer accident.,0.2,0.0
+c09_q141,9,flat,Tokyo,0.0,0.0
+c09_q141,9,pca,Tokyo,0.0,0.0
+c09_q141,9,direct,Tokyo,0.0,0.0
+c03_q080,3,stream,four,0.0,0.0
+c03_q192,3,pca,Whispering Falls,0.0,0.0
+c03_q192,3,direct,Whispering Falls,0.0,0.0
+c03_q192,3,diffusion,Whispering Falls,0.0,0.0
+c04_q134,4,pca,"""The Wheel of Time""",0.0,0.0
+c05_q087,5,pca,two hours,1.0,1.0
+c07_q080,7,flat,"Yes, she has tried surfing.",0.0,0.0
+c07_q080,7,pca,"Yes, she has tried surfing.",0.0,0.0
+c07_q080,7,direct,"Yes, she has tried surfing.",0.0,0.0
+c07_q080,7,diffusion,"Yes, she has tried surfing.",0.0,0.0
+c07_q080,7,stream,"Yes, she has tried surfing.",0.0,0.0
+c09_q013,9,pca,"Yes, he would enjoy performing at the Hollywood Bowl.",0.3157894736842105,0.0
+c09_q013,9,direct,"Yes, he would enjoy performing at the Hollywood Bowl.",0.3157894736842105,0.0
+c09_q013,9,diffusion,"Yes, he would enjoy performing at the Hollywood Bowl.",0.3157894736842105,0.0
+c00_q111,0,flat,Art projects,0.0,0.0
+c00_q111,0,pca,Art projects,0.0,0.0
+c00_q111,0,direct,Art projects,0.0,0.0
+c00_q111,0,diffusion,Art projects,0.0,0.0
+c00_q111,0,stream,Art projects,0.0,0.0
+c01_q004,1,pca,To teach others the joy of dancing.,0.09523809523809523,0.0
+c01_q004,1,direct,To teach others the joy of dancing.,0.09523809523809523,0.0
+c00_q118,0,flat,They explored the forest and hiked.,0.0,0.0
+c01_q014,1,diffusion,"19 June, 2023",0.4,0.0
+c07_q152,7,diffusion,It happened at yoga in the park.,0.13333333333333333,0.0
+c07_q152,7,stream,It happened at yoga in the park.,0.13333333333333333,0.0
+c08_q154,8,flat,"By the way, I had to apologize to my partner for that drunken night, it was pretty embarrassing.",0.3,0.0
+c08_q154,8,diffusion,"By the way, I had to apologize to my partner for that drunken night, it was pretty embarrassing.",0.3,0.0
+c02_q075,2,flat,Jean went through a lot before meeting Maria.,0.0,0.0
+c08_q048,8,flat,Sam adopted a healthier diet and yoga routine.,0.15384615384615385,0.0
+c08_q048,8,diffusion,Sam adopted a healthier diet and yoga routine.,0.15384615384615385,0.0
+c03_q145,3,diffusion,online blog post,0.36363636363636365,0.0
+c04_q161,4,diffusion,supporting causes he believes in,0.16666666666666666,0.0
+c05_q078,5,stream,The hike took them two hours and it was stunning!,0.15384615384615385,0.0
+c09_q041,9,stream,Dave,0.0,0.0
+c09_q080,9,direct,"Freestyling and talking about getting famous, it's crazy how life has changed.",0.10526315789473684,0.0
+c05_q030,5,stream,next month,0.0,0.0
+c07_q187,7,flat,"chocolate and soft, buttery",0.2857142857142857,0.0
+c05_q054,5,pca,running around,0.14285714285714285,0.0
+c05_q054,5,direct,running around,0.14285714285714285,0.0
+c05_q054,5,stream,running around,0.14285714285714285,0.0
+c07_q049,7,diffusion,4 months,0.0,0.0
+c07_q152,7,flat,special meaning to Deborah,0.15384615384615385,0.0
+c09_q125,9,pca,Tokyo,0.0,0.0
+c09_q125,9,direct,Tokyo,0.0,0.0
+c01_q056,1,flat,Jon and Gina compared their entrepreneurial journeys to learning how to be successful entrepreneurs.,0.1,0.0
+c02_q057,2,stream,suffering from it,0.0,0.0
+c03_q080,3,pca,four,0.0,0.0
+c03_q080,3,direct,four,0.0,0.0
+c05_q087,5,diffusion,two days,0.5,0.0
+c07_q083,7,pca,workshops and events,0.2857142857142857,0.0
+c08_q134,8,diffusion,Family reunion,0.8,0.0
+c02_q098,2,stream,a pic from last Friday with some veterans who are really excited about this,0.0,0.0
+c04_q174,4,flat,Charity event,0.0,0.0
+c05_q095,5,pca,"daily brushing, regular baths, nail trims, and lots of love is what helps them stay healthy and happy.",0.0,0.0
+c05_q095,5,direct,"daily brushing, regular baths, nail trims, and lots of love is what helps them stay healthy and happy.",0.0,0.0
+c09_q133,9,pca,To fix cars,0.0,0.0
+c09_q133,9,direct,To fix cars,0.0,0.0
+c09_q141,9,stream,Tokyo,0.0,0.0
+c06_q094,6,flat,Coding games,0.0,0.0
+c08_q015,8,flat,Sugary drinks and snacks,0.0,0.0
+c08_q015,8,pca,Sugary drinks and snacks,0.0,0.0
+c08_q015,8,direct,Sugary drinks and snacks,0.0,0.0
+c08_q015,8,stream,Sugary drinks and snacks,0.0,0.0
+c06_q019,6,diffusion,No,0.0,0.0
+c00_q089,0,diffusion,"That's great, Caroline! Loving the inclusivity and support.",0.21052631578947367,0.0
+c04_q003,4,diffusion,Tim would likely enjoy reading books by C. S. Lewis.,0.16666666666666666,0.0
+c07_q187,7,diffusion,"chocolate and soft, buttery",0.2857142857142857,0.0
+c08_q021,8,pca,"It is described as ""awesome"" and ""unbelievable"".",0.09302325581395349,0.0
+c08_q021,8,diffusion,It was like something out of a movie.,0.23255813953488372,0.0
+c01_q004,1,diffusion,To teach others the joy of dancing,0.09523809523809523,0.0
+c04_q174,4,diffusion,Charity event,0.0,0.0
+c06_q064,6,pca,1 month,0.0,0.0
+c06_q064,6,stream,1 month,0.0,0.0
+c08_q021,8,direct,"It is described as ""awesome"" and ""unbelievable"".",0.09302325581395349,0.0
+c08_q093,8,flat,"""The Great Gatsby""",1.0,1.0
+c08_q093,8,pca,"""The Great Gatsby""",1.0,1.0
+c08_q093,8,direct,"""The Great Gatsby""",1.0,1.0
+c08_q093,8,diffusion,"""The Great Gatsby""",1.0,1.0
+c08_q093,8,stream,"""The Great Gatsby""",1.0,1.0
+c08_q149,8,diffusion,Get some advice.,0.0,0.0
+c05_q095,5,diffusion,"daily brushing, regular baths, nail trims, and lots of love is what helps them stay healthy and happy.",0.0,0.0
+c08_q021,8,flat,It's like something out of a movie.,0.23809523809523808,0.0
+c08_q015,8,diffusion,Sugary drinks and snacks,0.0,0.0
+c08_q039,8,stream,3,0.0,0.0
+c03_q020,3,flat,"3:00 pm on 25 May, 2022",0.5,0.0
+c00_q018,0,flat,the forest,0.5,0.0
+c00_q018,0,pca,the forest,0.5,0.0
+c00_q018,0,direct,the forest,0.5,0.0
+c00_q018,0,diffusion,the forest,0.5,0.0
+c00_q018,0,stream,the forest,0.5,0.0
+c01_q045,1,flat,Jon is very passionate about dancing and finds it fulfilling to participate in dance festivals.,0.0,0.0
+c01_q045,1,direct,Jon is very passionate about dancing and finds it fulfilling to participate in dance festivals.,0.0,0.0
+c05_q086,5,flat,"Yesterday took my pups to the park, it was awesome!",0.0,0.0
+c01_q048,1,diffusion,A cool new fashion piece for her store.,0.0,0.0
+c04_q134,4,direct,The Wheel of Time,0.0,0.0
+c04_q134,4,stream,The Wheel of Time,0.0,0.0
+c08_q135,8,pca,"""Bring it on Home""",1.0,1.0
+c08_q135,8,flat,Bring it on Home,1.0,1.0
+c08_q135,8,direct,Bring it on Home,1.0,1.0
+c09_q013,9,flat,Yes,0.16666666666666666,0.0
+c06_q041,6,flat,"Yesterday, when we were at the theater",0.0,0.0
+c06_q041,6,pca,"Yesterday, when we were at the theater",0.0,0.0
+c08_q145,8,pca,"The salad idea from a restaurant was a smart move, Evan!",0.0,0.0
+c01_q014,1,stream,"19 June, 2023",0.4,0.0
+c04_q080,4,diffusion,Seattle,1.0,1.0
+c04_q134,4,diffusion,"""The Wheel of Time"".",0.0,0.0
+c02_q133,2,pca,Went to work,0.0,0.0
+c02_q133,2,direct,Went to work,0.0,0.0
+c03_q191,3,pca,Make sure you watch other peoples videos first so you get a handle on what your audience likes!,0.5384615384615384,0.0
+c03_q191,3,direct,Create gaming content for YouTube.,0.0,0.0
+c05_q012,5,diffusion,Exploring new trails,0.0,0.0
+c02_q089,2,diffusion,"Since they chatted last, he's been blogging about politics and the government.",0.1,0.0
+c03_q017,3,pca,"The movie Joanna watched on 1 May, 2022 was ""The Shawshank Redemption"".",0.0,0.0
+c03_q017,3,direct,"The movie Joanna watched on 1 May, 2022 was ""The Shawshank Redemption"".",0.0,0.0
+c05_q012,5,flat,"Work's been tough and stressful, so his outdoor activities have taken a backseat.",0.0,0.0
+c07_q182,7,direct,"It provides various activities such as yoga, meditation, and self-reflection.",0.0,0.0
+c00_q013,0,diffusion,career options,0.0,0.0
+c04_q161,4,stream,Supporting causes he believes in.,0.16666666666666666,0.0
+c06_q094,6,direct,Coding,0.0,0.0
+c06_q094,6,stream,Coding,0.0,0.0
+c03_q191,3,diffusion,Create gaming content for YouTube.,0.0,0.0
+c07_q172,7,flat,Detroit,0.0,0.0
+c02_q133,2,stream,He was such an important part of our family for 10 years and it's so hard to think he's not,0.0,0.0
+c04_q135,4,flat,It really helps him stay motivated during tough studying.,0.0,0.0
+c04_q135,4,stream,It really helps him stay motivated during tough studying.,0.0,0.0
+c08_q039,8,pca,6,0.0,0.0
+c08_q039,8,direct,6,0.0,0.0
+c02_q126,2,flat,met some amazing people,0.0,0.0
+c02_q126,2,pca,met some amazing people,0.0,0.0
+c05_q121,5,flat,"Take Scout, Toby, and Buddy to a nearby park.",0.6153846153846154,0.0
+c07_q083,7,stream,Workshops and events,0.2857142857142857,0.0
+c08_q154,8,stream,It was pretty embarrassing.,0.0,0.0
+c01_q045,1,pca,He enjoys dancing and expressing himself through dance.,0.0,0.0
+c04_q135,4,pca,By putting in his best effort.,0.0,0.0
+c04_q135,4,direct,By putting in his best effort.,0.0,0.0
+c04_q135,4,diffusion,By putting in his best effort.,0.0,0.0
+c05_q099,5,direct,took them to the dog park,0.6666666666666666,0.0
+c05_q099,5,stream,took them to the dog park,0.6666666666666666,0.0
+c00_q107,0,flat,It's her job.,0.2222222222222222,0.0
+c01_q004,1,flat,To teach others the joy of dancing.,0.09523809523809523,0.0
+c02_q109,2,pca,It's great.,0.0,0.0
+c02_q109,2,direct,It's great.,0.0,0.0
+c02_q109,2,stream,It's great.,0.0,0.0
+c05_q086,5,stream,once a week,0.5,0.0
+c05_q091,5,flat,She took them for a swim.,0.4,0.0
+c08_q091,8,pca,It turned out really flavorful!,0.0,0.0
+c08_q091,8,direct,It turned out really flavorful!,0.0,0.0
+c08_q091,8,stream,It turned out really flavorful!,0.0,0.0
+c08_q135,8,stream,Bring it on Home,1.0,1.0
+c09_q032,9,pca,neighbor's garage,0.0,0.0
+c09_q032,9,direct,neighbor's garage,0.0,0.0
+c09_q032,9,diffusion,neighbor's garage,0.0,0.0
+c01_q027,1,pca,"Yes, Jon and Gina both participated in dance competitions.",0.2,0.0
+c01_q027,1,direct,"Yes, Jon and Gina both participated in dance competitions.",0.2,0.0
+c02_q057,2,flat,cause,0.0,0.0
+c03_q156,3,flat,Chocolate and mixed berry flavors,0.25,0.0
+c03_q156,3,diffusion,Chocolate and mixed berry flavors,0.25,0.0
+c05_q103,5,pca,a cause that's close to her heart,0.0,0.0
+c05_q103,5,direct,a cause that's close to her heart,0.0,0.0
+c02_q126,2,stream,some amazing people,0.0,0.0
+c07_q182,7,stream,It provides a peaceful spot to do some yoga and reflect.,0.16666666666666666,0.0
+c08_q103,8,diffusion,Tasty and easy roasted veg recipe,0.0,0.0
+c00_q107,0,stream,To destress and clear her mind,1.0,1.0
+c00_q140,0,stream,It was a transgender poetry reading where transgender people shared their stories through poetry.,0.0,0.0
+c01_q056,1,pca,Jon and Gina compared their entrepreneurial journeys to finding investors.,0.125,0.0
+c01_q056,1,direct,Jon and Gina compared their entrepreneurial journeys to finding investors.,0.125,0.0
+c02_q109,2,diffusion,It's great.,0.0,0.0
+c04_q015,4,flat,Anthony is John's friend.,0.4,0.0
+c05_q103,5,stream,a cause that's close to her heart,0.0,0.0
+c00_q027,0,stream,No,0.16666666666666666,0.0
+c01_q043,1,direct,freedom,0.0,0.0
+c02_q133,2,diffusion,Went to work.,0.0,0.0
+c04_q015,4,pca,Anthony is John's friend.,0.4,0.0
+c04_q015,4,direct,Anthony is John's friend.,0.4,0.0
+c04_q015,4,diffusion,Anthony is John's friend.,0.4,0.0
+c08_q148,8,stream,"Hiking, biking",0.0,0.0
+c02_q126,2,direct,helping out veterans and their families,0.0,0.0
+c09_q054,9,flat,Having supportive people is key for him to grow as an artist.,0.06896551724137931,0.0
+c01_q027,1,stream,"Yes, Jon and Gina both participated in dance competitions.",0.2,0.0
+c01_q043,1,flat,freedom,0.0,0.0
+c04_q161,4,flat,he eventually becomes king,0.0,0.0
+c02_q098,2,flat,a good cause - to help out veterans and their families,0.26666666666666666,0.0
+c04_q108,4,stream,give something back,0.0,0.0
+c05_q030,5,flat,next month,0.0,0.0
+c05_q030,5,pca,next month,0.0,0.0
+c05_q030,5,direct,next month,0.0,0.0
+c05_q112,5,flat,The cuisine Andrew tried at a new spot in town is Italian.,0.0,0.0
+c09_q073,9,flat,The music festival was held in August 2023.,0.0,0.0
+c00_q013,0,pca,career options,0.0,0.0
+c00_q013,0,direct,career options,0.0,0.0
+c00_q027,0,pca,Yes,0.0,0.0
+c02_q044,2,stream,community work,0.3333333333333333,0.0
+c01_q048,1,flat,A fashion piece,0.0,0.0
+c05_q086,5,direct,once a week,0.5,0.0
+c00_q118,0,pca,"They explored nature, roasted marshmallows around the campfire, and even went on a hike.",0.0,0.0
+c00_q118,0,direct,"They explored nature, roasted marshmallows around the campfire, and even went on a hike.",0.0,0.0
+c01_q010,1,pca,"9:32 am on 8 February, 2023",0.5,0.0
+c01_q010,1,direct,"9:32 am on 8 February, 2023",0.5,0.0
+c01_q010,1,diffusion,"10 February, 2023",0.8,0.0
+c01_q014,1,pca,"19 June, 2023",0.4,0.0
+c01_q014,1,direct,"19 June, 2023",0.4,0.0
+c03_q044,3,flat,Friday,0.0,0.0
+c04_q122,4,diffusion,Being a role model for these young athletes is so fulfilling.,0.0,0.0
+c05_q103,5,flat,a cause that's close to her heart,0.0,0.0
+c04_q088,4,flat,Being around people who share the same love for basketball creates a special kind of bond.,0.09523809523809523,0.0
+c08_q034,8,pca,A soccer accident.,0.2,0.0
+c08_q091,8,diffusion,Working to motivate others to make better choices,0.0,0.0
+c08_q145,8,direct,"The salad idea from a restaurant was a smart move, Evan!",0.0,0.0
+c09_q125,9,stream,Tokyo,0.0,0.0
+c01_q056,1,stream,finding investors can be tough,0.0,0.0
+c00_q107,0,pca,It's really rewarding.,0.0,0.0
+c00_q107,0,direct,It's really rewarding.,0.0,0.0
+c02_q103,2,pca,Dogs,0.0,0.0
+c02_q103,2,diffusion,Dogs,0.0,0.0
+c05_q086,5,diffusion,twice a week,1.0,1.0
+c01_q010,1,stream,"8 February, 2023",0.8,0.0
+c02_q075,2,stream,Jean went through a lot before meeting Maria.,0.0,0.0
+c04_q067,4,pca,road trips,0.0,0.0
+c04_q067,4,direct,road trips,0.0,0.0
+c04_q067,4,diffusion,road trips,0.0,0.0
+c04_q067,4,stream,road trips,0.0,0.0
+c05_q030,5,diffusion,next month,0.0,0.0
+c05_q090,5,flat,A doggy playdate,1.0,1.0
+c08_q035,8,flat,last Saturday,0.2857142857142857,0.0
+c08_q035,8,pca,last Saturday,0.2857142857142857,0.0
+c08_q035,8,direct,last Saturday,0.2857142857142857,0.0
+c08_q035,8,diffusion,last Saturday,0.2857142857142857,0.0
+c08_q035,8,stream,last Saturday,0.2857142857142857,0.0
+c04_q067,4,flat,Board games,0.0,0.0
+c04_q122,4,stream,"improving,confidence",0.0,0.0
+c09_q135,9,pca,Having supportive people is key for him to grow as an artist.,0.125,0.0
+c09_q135,9,direct,Having supportive people is key for him to grow as an artist.,0.125,0.0
+c02_q098,2,pca,A pic from last Friday with some veterans who are really excited about this.,0.0,0.0
+c02_q098,2,direct,A pic from last Friday with some veterans who are really excited about this.,0.0,0.0
+c06_q019,6,flat,No,0.0,0.0
+c06_q019,6,pca,No,0.0,0.0
+c06_q019,6,direct,No,0.0,0.0
+c06_q019,6,stream,No,0.0,0.0
+c00_q027,0,direct,No,0.16666666666666666,0.0
+c04_q174,4,pca,Charity event,0.0,0.0
+c08_q145,8,flat,"The salad idea from a restaurant was a smart move, Evan!",0.0,0.0
+c08_q145,8,diffusion,"The salad idea from a restaurant was a smart move, Evan!",0.0,0.0
+c08_q145,8,stream,"The salad idea from a restaurant was a smart move, Evan!",0.0,0.0
+c09_q032,9,flat,The car he is restoring was in his hometown.,0.0,0.0
+c01_q010,1,flat,"9:32 am on 8 February, 2023",0.5,0.0
+c02_q075,2,pca,Jean went through a lot before meeting Maria.,0.0,0.0
+c02_q075,2,direct,Jean went through a lot before meeting Maria.,0.0,0.0
+c02_q075,2,diffusion,Jean went through a lot before meeting Maria.,0.0,0.0
+c04_q088,4,pca,He chased down Iguodala and pinned the ball against the backboard.,0.0,0.0
+c04_q088,4,direct,He chased down Iguodala and pinned the ball against the backboard.,0.0,0.0
+c05_q112,5,pca,California or salmon roll,0.0,0.0
+c05_q112,5,direct,California or salmon roll,0.0,0.0
+c05_q112,5,stream,California or salmon roll,0.0,0.0
+c01_q056,1,diffusion,"finding investors can be tough, but you've got the passion and experience to make it happen",0.09523809523809523,0.0
+c04_q134,4,flat,"""The Wheel of Time""",0.0,0.0
+c08_q135,8,diffusion,"""Bring it on Home""",1.0,1.0
+c01_q066,1,stream,support and encouragement,0.2857142857142857,0.0
+c02_q098,2,diffusion,A pic from last Friday with some veterans who are really excited about this.,0.0,0.0
+c05_q090,5,pca,A doggy playdate,1.0,1.0
+c05_q090,5,direct,A doggy playdate,1.0,1.0
+c09_q054,9,stream,Having supportive people is key for him to grow as an artist.,0.06896551724137931,0.0
+c01_q043,1,diffusion,freedom,0.0,0.0
+c05_q112,5,diffusion,The cuisine Andrew tried at a new spot in town is Italian.,0.0,0.0
+c08_q091,8,flat,He tried making healthier choices.,0.0,0.0
+c00_q140,0,flat,"The posters at the poetry reading said ""amazing"" and ""so much pride and strength"".",0.0,0.0
+c05_q086,5,pca,twice a week,1.0,1.0
+c07_q172,7,direct,Switch,0.0,0.0
+c08_q134,8,pca,Family reunion,0.8,0.0
+c04_q122,4,flat,Developed and became better,0.0,0.0
+c09_q062,9,stream,Yesterday,0.0,0.0
+c07_q083,7,direct,workshops and events,0.2857142857142857,0.0
+c01_q066,1,diffusion,He offers to the dancers a place to work.,0.0,0.0
+c05_q087,5,flat,two hours,1.0,1.0
+c00_q136,0,pca,She takes her kids to a pottery workshop.,0.0,0.0
+c00_q136,0,direct,She takes her kids to a pottery workshop.,0.0,0.0
+c03_q017,3,diffusion,"The movie Joanna watched on 1 May, 2022 was ""The Grand Budapest Hotel"".",0.0,0.0
+c04_q122,4,pca,being a role model for these young athletes is so fulfilling,0.0,0.0
+c04_q122,4,direct,being a role model for these young athletes is so fulfilling,0.0,0.0
+c08_q134,8,flat,Family reunion,0.8,0.0
+c08_q134,8,stream,Family reunion,0.8,0.0
+c09_q054,9,pca,Having supportive people is key for me to grow as an artist.,0.06896551724137931,0.0
+c09_q054,9,direct,Having supportive people is key for me to grow as an artist.,0.06896551724137931,0.0
+c01_q048,1,stream,The chandelier.,0.0,0.0
+c02_q126,2,diffusion,helping out veterans and their families,0.0,0.0
+c04_q108,4,diffusion,"practice outside for hours, dreaming of playing in big games",0.08695652173913043,0.0
+c08_q048,8,pca,A healthier diet and yoga,0.0,0.0
+c08_q048,8,direct,A healthier diet and yoga,0.0,0.0
+c08_q048,8,stream,A healthier diet and yoga,0.0,0.0
+c03_q191,3,flat,Create gaming content for YouTube.,0.0,0.0
+c04_q028,4,stream,Jazz,0.0,0.0
+c00_q070,0,stream,"LGBTQ+ Pride Parade, LGBTQ Conference, LGBT Pride Event",0.18181818181818182,0.0
+c01_q023,1,pca,She launched an ad campaign.,0.0,0.0
+c01_q023,1,direct,She launched an ad campaign.,0.0,0.0
+c01_q023,1,stream,She launched an ad campaign.,0.0,0.0
+c06_q080,6,flat,It was because he had seen her before in a video game.,0.2222222222222222,0.0
+c08_q039,8,flat,3,0.0,0.0
+c01_q023,1,flat,She launched an ad campaign.,0.0,0.0
+c08_q021,8,stream,It's like something out of a movie.,0.23809523809523808,0.0
+c00_q127,0,pca,time changing our lives,0.0,0.0
+c01_q027,1,diffusion,"Yes, Jon and Gina both participated in dance competitions.",0.2,0.0
+c00_q136,0,diffusion,She takes a break from pottery.,0.0,0.0
+c04_q088,4,stream,He was signed by his father at age ten.,0.125,0.0
+c07_q172,7,pca,Switch,0.0,0.0
+c07_q172,7,diffusion,Switch,0.0,0.0
+c09_q135,9,flat,Having supportive people is key for him.,0.0,0.0
+c09_q135,9,stream,Having supportive people is key for him.,0.0,0.0
+c01_q043,1,pca,freedom,0.0,0.0
+c04_q088,4,diffusion,Being around people who share the same love for basketball created a special kind of bond.,0.09523809523809523,0.0
+c01_q030,1,diffusion,"11 May, 2023",0.3333333333333333,0.0
+c05_q054,5,diffusion,Fetch and Frisbee,0.4,0.0
+c00_q013,0,stream,counseling and mental health,0.5454545454545454,0.0
+c07_q172,7,stream,Switch,0.0,0.0
+c08_q134,8,direct,Evan plans to have an adventure with his partner this summer.,0.0,0.0
+c09_q054,9,diffusion,Helping others get creative is awesome.,0.08333333333333333,0.0
+c01_q014,1,flat,"16 June, 2023",0.4,0.0
+c09_q062,9,pca,Yesterday,0.0,0.0
+c09_q062,9,direct,Yesterday,0.0,0.0
+c00_q070,0,flat,LGBTQ+ Pride Parade,0.0,0.0
+c00_q070,0,pca,LGBTQ+ Pride Parade,0.0,0.0
+c00_q070,0,direct,LGBTQ+ Pride Parade,0.0,0.0
+c04_q108,4,direct,to play in big games,0.1111111111111111,0.0
+c04_q108,4,flat,"practice basketball outside for hours, dreaming of playing in big games",0.08333333333333333,0.0
+c06_q094,6,pca,Witcher 3,0.0,0.0
+c06_q094,6,diffusion,Witcher 3,0.0,0.0
+c08_q034,8,flat,"Last Saturday, Last Tuesday, Last Monday",0.0,0.0
+c00_q136,0,flat,Taking a break from pottery,0.0,0.0
+c00_q136,0,stream,take a break from pottery,0.0,0.0
+c02_q103,2,direct,Dogs,0.0,0.0
+c02_q103,2,stream,Dogs,0.0,0.0
+c05_q009,5,pca,dog owners group,0.19047619047619047,0.0
+c03_q044,3,stream,Friday,0.0,0.0
+c08_q059,8,flat,"9:37 pm on 11 January, 2024",0.0,0.0
+c09_q032,9,stream,neighbor's garage,0.0,0.0
+c01_q048,1,pca,A cool new fashion piece for her store.,0.0,0.0
+c01_q048,1,direct,A cool new fashion piece for her store.,0.0,0.0
+c04_q015,4,stream,Anthony is John's friend.,0.4,0.0
+c04_q108,4,pca,to play in big games,0.1111111111111111,0.0
+c05_q095,5,stream,flowers,0.0,0.0
+c08_q059,8,diffusion,"14 October, 2023",1.0,0.0
+c08_q059,8,stream,"14 October, 2023",1.0,0.0
+c09_q125,9,flat,Tokyo,0.0,0.0
+c09_q125,9,diffusion,Tokyo,0.0,0.0
+c06_q080,6,pca,It was because he had seen her play the game.,0.25,0.0
+c06_q080,6,direct,It was because he had seen her play the game.,0.25,0.0
+c06_q080,6,diffusion,It was because he had seen her play the game.,0.25,0.0
+c07_q083,7,diffusion,engineering student,0.0,0.0
+c01_q030,1,direct,"13 June, 2023",0.6666666666666666,0.0
+c01_q030,1,stream,"13 June, 2023",0.6666666666666666,0.0
+c09_q073,9,diffusion,The concert took place at a festival in August 2023.,0.0,0.0
+c09_q135,9,diffusion,"As an artist, he believes creating something extraordinary involves connecting with his audience through music.",0.0,0.0
+c01_q066,1,pca,Hosting a dance competition,0.0,0.0
+c01_q066,1,direct,Hosting a dance competition,0.0,0.0
+c05_q009,5,flat,dog owners group,0.19047619047619047,0.0
+c03_q156,3,pca,dairy-free chocolate mousse,1.0,1.0
+c03_q156,3,direct,dairy-free chocolate mousse,1.0,1.0
+c03_q156,3,stream,dairy-free chocolate mousse,1.0,1.0
+c03_q106,3,diffusion,The screenplay was inspired by seeing how much it had changed since its initial submission.,0.0,0.0
+c00_q127,0,stream,It was a safe place for self-expression and it was really empowering to hear others share and celebrate their identities.,0.0,0.0
+c08_q059,8,pca,"14 October, 2023",1.0,0.0
+c08_q059,8,direct,"14 October, 2023",1.0,0.0
+c06_q090,6,pca,to raise a good amount,0.2222222222222222,0.0
+c06_q090,6,direct,to raise a good amount,0.2222222222222222,0.0
+c01_q066,1,flat,support and encouragement,0.2857142857142857,0.0
+c06_q080,6,stream,To be able to play the game,0.0,0.0
+c00_q070,0,diffusion,LGBTQ+ pride parade,0.0,0.0
+c02_q089,2,pca,To make a difference through activism,0.14285714285714285,0.0
+c02_q089,2,direct,To make a difference through activism,0.14285714285714285,0.0
+c05_q091,5,pca,joined a dog owners group,0.0,0.0
+c05_q091,5,direct,joined a dog owners group,0.0,0.0
+c05_q009,5,direct,dog owners group,0.19047619047619047,0.0
+c05_q009,5,diffusion,dog owners group,0.19047619047619047,0.0
+c02_q117,2,direct,a marching event for veterans' rights,0.5714285714285714,0.0
+c05_q090,5,diffusion,A doggy playdate,1.0,1.0
+c05_q091,5,stream,She took them for a swim.,0.4,0.0
+c02_q089,2,stream,To make a difference through activism,0.14285714285714285,0.0
+c08_q039,8,diffusion,2,0.0,0.0
+c02_q114,2,flat,Having support from your loved ones can make a big difference.,0.2222222222222222,0.0
+c03_q017,3,stream,"The movie Joanna watched on 1 May, 2022 was ""The Shawshank Redemption"".",0.0,0.0
+c08_q154,8,pca,"By the way, I had to apologize to my partner for that drunken night, it was pretty embarrassing.",0.3,0.0
+c08_q154,8,direct,"By the way, I had to apologize to my partner for that drunken night, it was pretty embarrassing.",0.3,0.0
+c02_q117,2,stream,a marching event for veterans' rights,0.5714285714285714,0.0
+c07_q049,7,flat,4 months,0.0,0.0
+c01_q023,1,diffusion,Gina launched an ad campaign for her clothing store.,0.16216216216216217,0.0
+c05_q091,5,diffusion,She joined a dog owners group.,0.0,0.0
+c07_q083,7,flat,engineering,0.0,0.0
+c02_q117,2,pca,a marching event for veterans' rights,0.5714285714285714,0.0
+c01_q043,1,stream,freedom,0.0,0.0
+c09_q062,9,flat,7 days,0.0,0.0
+c02_q117,2,flat,a marching event for veterans' rights,0.5714285714285714,0.0
+c01_q027,1,flat,"Yes, Jon and Gina both participated in dance competitions.",0.2,0.0
+c06_q059,6,stream,"12:45 am on 8 May, 2022",0.2857142857142857,0.0
+c02_q089,2,flat,To make a difference through activism,0.14285714285714285,0.0
+c02_q114,2,pca,It feels like all the hard work I've put in has paid off now that I'm an assistant manager- it's,0.0,0.0
+c03_q044,3,pca,Friday,0.0,0.0
+c03_q044,3,direct,Friday,0.0,0.0
+c03_q044,3,diffusion,Friday,0.0,0.0
+c05_q009,5,stream,dog owners group,0.19047619047619047,0.0
+c06_q090,6,diffusion,raising money for the kids' hospital,0.4,0.0
+c00_q098,0,flat,It was really enlightening.,0.0,0.0
+c02_q117,2,diffusion,a marching event for veterans' rights,0.5714285714285714,0.0
+c01_q030,1,flat,"13 June, 2023",0.6666666666666666,0.0
+c03_q106,3,direct,The screenplay was inspired by seeing how much it had changed since its initial submission.,0.0,0.0
+c04_q126,4,flat,Motivational quotes and strategies,1.0,1.0
+c04_q126,4,pca,Motivational quotes and strategies,1.0,1.0
+c04_q126,4,direct,Motivational quotes and strategies,1.0,1.0
+c04_q126,4,diffusion,Motivational quotes and strategies,1.0,1.0
+c00_q098,0,stream,They talked about different therapeutic methods and how to best work with trans people.,0.8333333333333334,0.0
+c06_q059,6,flat,"12:45 am on 8 May, 2022",0.2857142857142857,0.0
+c05_q090,5,stream,A doggy playdate,1.0,1.0
+c04_q019,4,diffusion,A prominent charity organization that John might want to work with is the local organization helping disadvantaged kids with sports and school.,0.2222222222222222,0.0
+c02_q114,2,direct,It feels like all the hard work I've put in has paid off now that I'm an assistant manager- it's,0.0,0.0
+c04_q019,4,flat,A prominent charity organization that John might want to work with is a local organization that helps disadvantaged kids with sports and school.,0.21739130434782608,0.0
+c04_q019,4,pca,Charity organization that John might want to work with is a non-profit organization focused on education.,0.1,0.0
+c04_q019,4,direct,Charity organization that John might want to work with is a non-profit organization focused on education.,0.1,0.0
+c04_q019,4,stream,"Charity organization called ""Hope for All""",0.06451612903225806,0.0
+c08_q148,8,pca,"Hiking, biking",0.0,0.0
+c08_q148,8,direct,"Hiking, biking",0.0,0.0
+c00_q098,0,pca,different therapeutic methods and how to best work with trans people.,0.9523809523809523,0.0
+c00_q098,0,direct,different therapeutic methods and how to best work with trans people.,0.9523809523809523,0.0
+c04_q028,4,flat,film scores,0.0,0.0
+c04_q028,4,pca,film scores,0.0,0.0
+c04_q028,4,direct,film scores,0.0,0.0
+c04_q028,4,diffusion,film scores,0.0,0.0
+c08_q111,8,direct,"Swimming, yoga, and walking",0.4,0.0
+c08_q111,8,stream,"Swimming, yoga, and walking",0.4,0.0
+c08_q111,8,flat,"Swimming, yoga, and walking",0.4,0.0
+c02_q114,2,stream,"The support John received included intense training, which helped him understand how to assist others more effectively.",0.08333333333333333,0.0
+c03_q106,3,flat,The screenplay was inspired by her waiting for feedback on the previous one.,0.10526315789473684,0.0
+c03_q106,3,stream,The screenplay was inspired by her waiting for feedback on the previous one.,0.10526315789473684,0.0
+c06_q090,6,flat,raising money for the kids' hospital,0.4,0.0
+c06_q090,6,stream,raising money for the kids' hospital,0.4,0.0
+c09_q062,9,diffusion,Yesterday,0.0,0.0
+c06_q059,6,pca,"23 May, 2022",0.18181818181818182,0.0
+c06_q059,6,direct,"23 May, 2022",0.18181818181818182,0.0
+c06_q059,6,diffusion,"23 May, 2022",0.18181818181818182,0.0
+c02_q114,2,diffusion,"The support John received included intense training and challenging tasks, which helped him develop new skills and perspectives.",0.16,0.0
+c08_q111,8,pca,"Swimming, yoga, and walking",0.4,0.0
+c08_q111,8,diffusion,"Swimming, yoga, and walking",0.4,0.0
+c08_q148,8,diffusion,"Evan and his partner tried skiing, snowboarding, and ice skating.",0.0,0.0
+c00_q098,0,diffusion,It was really enlightening.,0.0,0.0
+c04_q126,4,stream,Motivational quotes and strategies to help him stay focused and push through tough workouts.,0.4444444444444444,0.0
+c03_q106,3,pca,The screenplay was inspired by Joanna waiting for her producer or director to fall in love with it and its eventual release on the,0.13333333333333333,0.0
+c03_q159,3,stream,"blueberries, coconut milk, and a gluten-free crust",0.8,0.0
+c04_q053,4,flat,Strength training,0.0,0.0
+c03_q159,3,diffusion,"coconut oil, blueberries, gluten-free crust",0.4444444444444444,0.0
+c03_q159,3,pca,"almond flour, coconut oil, chocolate",0.2222222222222222,0.0
+c03_q159,3,direct,"almond flour, coconut oil, chocolate",0.2222222222222222,0.0
+c04_q053,4,direct,Strength training and cardio exercise are also beneficial for improving basketball performance.,0.11764705882352941,0.0
+c04_q053,4,diffusion,Strength training and cardio exercise are also beneficial for improving basketball performance.,0.11764705882352941,0.0
+c03_q159,3,flat,"blueberries, coconut milk, and a gluten-free crust",0.8,0.0
+c04_q053,4,stream,"Strength training is important for basketball because it builds muscle, increases power, and prevents injuries.",0.1,0.0
+c04_q053,4,pca,strength training,0.0,0.0

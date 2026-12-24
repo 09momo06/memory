@@ -1,0 +1,85 @@
+{
+  "n_sentences": 454144,
+  "normalized_mean_abs_max": 0.04200542361484452,
+  "normalized_std_min": 0.9739862837118791,
+  "normalized_std_max": 1.000014936403713,
+  "sigma_min": 3.9716622268315405e-05,
+  "stable_sigma_min": 3.9683360427571984e-05,
+  "mu_error_abs_max": 1.668325809834649e-06,
+  "mu_error_div_sigma_abs_max": 0.04200573247553289,
+  "sigma_relative_error_abs_max": 0.0008381810508242854,
+  "worst_dimensions": [
+    {
+      "dimension": 837,
+      "stored_mu": 0.005002438090741634,
+      "stable_mu": 0.005004106416551469,
+      "stored_sigma": 3.9716622268315405e-05,
+      "stable_sigma": 3.9683360427571984e-05,
+      "normalized_mean": 0.04200542361484452,
+      "normalized_std": 0.9739862837118791
+    },
+    {
+      "dimension": 652,
+      "stored_mu": -0.012243788689374924,
+      "stable_mu": -0.012242805470321024,
+      "stored_sigma": 0.0003587648971006274,
+      "stable_sigma": 0.00035878982864714036,
+      "normalized_mean": 0.002740695331431505,
+      "normalized_std": 0.9972827578145933
+    },
+    {
+      "dimension": 163,
+      "stored_mu": 0.013616005890071392,
+      "stable_mu": 0.013615828461595895,
+      "stored_sigma": 0.006416912190616131,
+      "stable_sigma": 0.00641738876916544,
+      "normalized_mean": -2.718157606911263e-05,
+      "normalized_std": 0.9999184002947981
+    },
+    {
+      "dimension": 488,
+      "stored_mu": -0.006222889758646488,
+      "stable_mu": -0.006223019970777119,
+      "stored_sigma": 0.006107558496296406,
+      "stable_sigma": 0.006108029730748655,
+      "normalized_mean": -2.174170083012495e-05,
+      "normalized_std": 0.9999123656256758
+    },
+    {
+      "dimension": 666,
+      "stored_mu": -0.006982847582548857,
+      "stable_mu": -0.006982988901101738,
+      "stored_sigma": 0.006517558824270964,
+      "stable_sigma": 0.006518075129925081,
+      "normalized_mean": -2.1498895348957925e-05,
+      "normalized_std": 0.9999254550990215
+    },
+    {
+      "dimension": 436,
+      "stored_mu": 0.006030339747667313,
+      "stable_mu": 0.0060302061730508555,
+      "stored_sigma": 0.007011327892541885,
+      "stable_sigma": 0.007011875026052257,
+      "normalized_mean": -1.9573840693798516e-05,
+      "normalized_std": 0.9999355259862983
+    },
+    {
+      "dimension": 178,
+      "stored_mu": 0.006586635950952768,
+      "stable_mu": 0.00658652372638635,
+      "stored_sigma": 0.005832275375723839,
+      "stable_sigma": 0.005832754266340042,
+      "normalized_mean": -1.9342078787422704e-05,
+      "normalized_std": 0.9999109083344195
+    },
+    {
+      "dimension": 768,
+      "stored_mu": -0.008839864283800125,
+      "stable_mu": -0.00883973083174044,
+      "stored_sigma": 0.0072392686270177364,
+      "stable_sigma": 0.007239830895732597,
+      "normalized_mean": 1.9098372695276675e-05,
+      "normalized_std": 0.9999396574611671
+    }
+  ]
+}

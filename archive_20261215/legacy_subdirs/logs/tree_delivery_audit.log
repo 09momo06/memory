@@ -1,0 +1,77 @@
+{
+  "passed": true,
+  "timestamp": "2026-11-23T16:05:28.586097+08:00",
+  "n_groups": 208,
+  "tree_metric_files": 14,
+  "decoded_operators": 7,
+  "sentences_per_decoder": 3328,
+  "validated_predictions": 23296,
+  "validated_saved_tensors": 168,
+  "samples_pairs_per_operator": 80,
+  "entity_metrics_recomputed": true,
+  "source_unchanged": true,
+  "protected_files_unchanged": 213,
+  "maximum_consistency_err": 1.239776611328125e-05,
+  "depth_comparison": [
+    {
+      "op": "merge_adj",
+      "top1_1": 0.5145,
+      "top1_3": 0.1159,
+      "absolute_drop_pp": 39.86,
+      "retention_3_over_1": 0.2252672497570457,
+      "relative_drop": 0.7747327502429543
+    },
+    {
+      "op": "merge_fixed",
+      "top1_1": 0.6452,
+      "top1_3": 0.0808,
+      "absolute_drop_pp": 56.44,
+      "retention_3_over_1": 0.12523248605083695,
+      "relative_drop": 0.8747675139491631
+    },
+    {
+      "op": "merge_global",
+      "top1_1": 0.5013,
+      "top1_3": 0.1351,
+      "absolute_drop_pp": 36.62,
+      "retention_3_over_1": 0.26949930181528026,
+      "relative_drop": 0.7305006981847197
+    },
+    {
+      "op": "dct",
+      "top1_1": 0.9748,
+      "top1_3": 0.2223,
+      "absolute_drop_pp": 75.25,
+      "retention_3_over_1": 0.22804677882642593,
+      "relative_drop": 0.771953221173574
+    },
+    {
+      "op": "random",
+      "top1_1": 0.941,
+      "top1_3": 0.1453,
+      "absolute_drop_pp": 79.57,
+      "retention_3_over_1": 0.15441020191285867,
+      "relative_drop": 0.8455897980871413
+    },
+    {
+      "op": "select_fl",
+      "top1_1": 0.501,
+      "top1_3": 0.0918,
+      "absolute_drop_pp": 40.92,
+      "retention_3_over_1": 0.18323353293413175,
+      "relative_drop": 0.8167664670658683
+    },
+    {
+      "op": "svd",
+      "top1_1": 0.9662,
+      "top1_3": 0.4997,
+      "absolute_drop_pp": 46.65,
+      "retention_3_over_1": 0.5171807079279652,
+      "relative_drop": 0.4828192920720348
+    }
+  ],
+  "smallest_absolute_drop": "merge_global",
+  "largest_relative_retention": "svd",
+  "figure_visual_check": "pending",
+  "optional_decodes_executed": false
+}

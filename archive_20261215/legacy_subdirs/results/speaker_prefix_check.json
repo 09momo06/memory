@@ -1,0 +1,60 @@
+{
+  "source": "results/samples_ceiling.txt",
+  "scope": "first five blocks only",
+  "n_pairs": 80,
+  "n_mismatches": 7,
+  "n_missing_prefix": 7,
+  "n_changed_to_another_speaker": 0,
+  "n_other_prefix_or_format": 0,
+  "mismatches": [
+    {
+      "ref": "Caroline: Hey Mel! Good to see you!",
+      "hyp": "Hey Mel! Good to see you!",
+      "ref_speaker": "Caroline",
+      "hyp_speaker": "<无前缀>",
+      "kind": "missing_prefix"
+    },
+    {
+      "ref": "Melanie: Hey Caroline! Good to see you!",
+      "hyp": "Hey Caroline! Good to see you!",
+      "ref_speaker": "Melanie",
+      "hyp_speaker": "<无前缀>",
+      "kind": "missing_prefix"
+    },
+    {
+      "ref": "Melanie: Wow, Caroline! What kinda jobs are you thinkin' of?",
+      "hyp": "Wow, Caroline, what kind of jobs are you thinking of?",
+      "ref_speaker": "Melanie",
+      "hyp_speaker": "<无前缀>",
+      "kind": "missing_prefix"
+    },
+    {
+      "ref": "Caroline: That charity race sounds great, Mel!",
+      "hyp": "That charity run sounds great, Mel!",
+      "ref_speaker": "Caroline",
+      "hyp_speaker": "<无前缀>",
+      "kind": "missing_prefix"
+    },
+    {
+      "ref": "Melanie: Your future family is gonna be so lucky to have you!",
+      "hyp": "Your future family is going to be so lucky to have you!",
+      "ref_speaker": "Melanie",
+      "hyp_speaker": "<无前缀>",
+      "kind": "missing_prefix"
+    },
+    {
+      "ref": "Caroline: And here's one of the adoption agencies I'm looking into.",
+      "hyp": "And here's one of the adoption agencies I'm looking into.",
+      "ref_speaker": "Caroline",
+      "hyp_speaker": "<无前缀>",
+      "kind": "missing_prefix"
+    },
+    {
+      "ref": "Caroline: Hey Melanie! How's it going?",
+      "hyp": "Hey! Melanie! How is it going?",
+      "ref_speaker": "Caroline",
+      "hyp_speaker": "<无前缀>",
+      "kind": "missing_prefix"
+    }
+  ]
+}

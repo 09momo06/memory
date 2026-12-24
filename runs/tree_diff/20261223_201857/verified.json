@@ -1,0 +1,31 @@
+{
+  "run": "20261223_201857",
+  "rows": 125,
+  "depths": [
+    8,
+    7,
+    6,
+    5,
+    4,
+    3,
+    2,
+    1
+  ],
+  "figures": 3,
+  "limits": {
+    "test": {
+      "main": null,
+      "chrono": null,
+      "random": null,
+      "det": 2,
+      "small": null
+    },
+    "valid": {
+      "main": null,
+      "chrono": null,
+      "random": null,
+      "det": 2,
+      "small": null
+    }
+  }
+}

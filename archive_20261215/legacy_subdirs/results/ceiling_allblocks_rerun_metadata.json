@@ -1,0 +1,17 @@
+{
+  "started_at": "2026-11-17T11:25:48.952183+08:00",
+  "command": "python decode_eval.py --src ceiling --name ceiling_allblocks",
+  "n_blocks": 846,
+  "n_sent": 13536,
+  "backup_directory": "/mnt/disk2/lj/dmem/results/backups/ceiling_allblocks_20261117_112548",
+  "physical_gpu": 4,
+  "parent_gpu_reservation_untouched": true,
+  "log": "logs/decode_ceiling_allblocks_rerun_20261117_112548.log",
+  "source_sha256": {
+    "decode_eval.py": "56228d7bda3485e4f4eb184cf6250f793c66f2a4ccd28232c9c503617b31e1ee",
+    "entity.py": "aa9a892775ab760350cfb7fde8f567bb731640911d2009d19222d19a4210a2e9"
+  },
+  "finished_at": "2026-11-17T11:31:23.603395+08:00",
+  "exit_code": 0,
+  "source_unchanged_during_run": true
+}

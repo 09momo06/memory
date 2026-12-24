@@ -1,0 +1,74 @@
+[
+  {
+    "task": "env",
+    "at": 1797390844.0911047,
+    "snapshot": "0, 81068\n1, 81068\n2, 27503\n",
+    "index": 1,
+    "free_mib": 81068,
+    "mode": "bf16",
+    "gradient_checkpointing": true
+  },
+  {
+    "task": "probe",
+    "at": 1797390880.3535662,
+    "snapshot": "0, 81068\n1, 81068\n2, 27503\n",
+    "index": 1,
+    "free_mib": 81068,
+    "mode": "bf16",
+    "gradient_checkpointing": true
+  },
+  {
+    "task": "train",
+    "at": 1797391003.816506,
+    "snapshot": "0, 81068\n1, 81068\n2, 28047\n",
+    "index": 1,
+    "free_mib": 81068,
+    "mode": "bf16",
+    "gradient_checkpointing": true
+  },
+  {
+    "task": "static",
+    "at": 1797402920.9833493,
+    "snapshot": "0, 81068\n1, 81068\n2, 57451\n",
+    "index": 1,
+    "free_mib": 81068,
+    "mode": "bf16",
+    "gradient_checkpointing": true
+  },
+  {
+    "task": "reader",
+    "at": 1797404276.0422435,
+    "snapshot": "0, 8063\n1, 81064\n2, 57275\n",
+    "index": 1,
+    "free_mib": 81064,
+    "mode": "bf16",
+    "gradient_checkpointing": true
+  },
+  {
+    "task": "reader",
+    "at": 1797404328.0450583,
+    "snapshot": "0, 8063\n1, 81064\n2, 57271\n",
+    "index": 1,
+    "free_mib": 81064,
+    "mode": "bf16",
+    "gradient_checkpointing": true
+  },
+  {
+    "task": "stream",
+    "at": 1797405394.3102622,
+    "snapshot": "0, 8063\n1, 81064\n2, 39837\n",
+    "index": 1,
+    "free_mib": 81064,
+    "mode": "bf16",
+    "gradient_checkpointing": true
+  },
+  {
+    "task": "stream_reader",
+    "at": 1797405655.5492747,
+    "snapshot": "0, 8063\n1, 81064\n2, 56621\n",
+    "index": 1,
+    "free_mib": 81064,
+    "mode": "bf16",
+    "gradient_checkpointing": true
+  }
+]

@@ -1,0 +1,1 @@
+{"name": "ops_merge_global_cold", "n_sent": 13536, "BLEU4": 38.39, "ROUGE_L": 54.46, "chrF": 52.17, "num_recall": 0.6835, "n_num": 79, "name_recall": 0.6119, "n_name": 2989, "speaker_acc": 0.7852, "speaker_format": 0.0015, "speaker_missing": 0.0844, "speaker_swap": 0.1067, "speaker_other": 0.0223, "n_speaker_swap": 1444}

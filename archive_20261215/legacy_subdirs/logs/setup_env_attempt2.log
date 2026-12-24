@@ -1,0 +1,16 @@
+conda 环境 dmem 已存在，直接使用（如需重建：conda env remove -n dmem）
+2 channel Terms of Service accepted
+Channels:
+ - conda-forge
+ - defaults
+Platform: linux-64
+Collecting package metadata (repodata.json): ...working... done
+Solving environment: ...working... done
+
+# All requested packages already installed.
+
+Requirement already satisfied: pip in ./.conda/envs/dmem/lib/python3.10/site-packages (26.3)
+Traceback (most recent call last):
+  File "/home/lj/wtr/dmem/download_env_wheels.py", line 49, in <module>
+    assert dependencies, 'CUDA dependencies absent from official torch metadata'
+AssertionError: CUDA dependencies absent from official torch metadata

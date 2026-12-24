@@ -1,0 +1,6 @@
+Looking in indexes: https://mirrors.aliyun.com/pypi/simple/
+Processing ./.wheels/torch-2.6.0+cu124-cp310-cp310-linux_x86_64.whl
+Collecting transformers<4.50,>=4.46
+  Downloading transformers-4.49.0-py3-none-any.whl (10.0 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━                6.3/10.0 MB 71.3 kB/s eta 0:00:52
+ERROR: Operation cancelled by user

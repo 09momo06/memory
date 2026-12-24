@@ -1,0 +1,15 @@
+test_checkpoint_matches_values_and_gradients_with_dropout (__main__.ChainTests) ... /home/lj/wtr/dmem/.conda/envs/dmem/lib/python3.10/site-packages/torch/nn/modules/transformer.py:385: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+ok
+test_group_boundaries_and_selection (__main__.ChainTests) ... ok
+test_oldest_leaf_loss_reaches_both_ancestors (__main__.ChainTests) ... ok
+test_original_forward_and_projection_parity (__main__.ChainTests) ... ok
+test_separate_cache_and_invalidation (__main__.ChainTests) ... prepare train: 1/2
+prepare train: 2/2
+prepare train: 2/2
+ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.706s
+
+OK

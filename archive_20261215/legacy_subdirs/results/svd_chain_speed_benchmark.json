@@ -1,0 +1,38 @@
+[
+  {
+    "config": "bf16_b16_no_recompute",
+    "bs": 16,
+    "accum": 1,
+    "amp": true,
+    "checkpointing": false,
+    "seconds_per_update": 0.25504892820026726,
+    "peak_allocated_gib": 2.793941020965576,
+    "loss": 0.5758377313613892,
+    "grad_norm": 0.1429518759250641,
+    "estimated_29500_update_hours": 2.08998427275219
+  },
+  {
+    "config": "fp32_b16_no_recompute",
+    "bs": 16,
+    "accum": 1,
+    "amp": false,
+    "checkpointing": false,
+    "seconds_per_update": 0.22044119290076197,
+    "peak_allocated_gib": 3.012324810028076,
+    "loss": 0.57737797498703,
+    "grad_norm": 0.13623984158039093,
+    "estimated_29500_update_hours": 1.806393108492355
+  },
+  {
+    "config": "bf16_b16_recompute",
+    "bs": 16,
+    "accum": 1,
+    "amp": true,
+    "checkpointing": true,
+    "seconds_per_update": 0.38138236640079415,
+    "peak_allocated_gib": 0.6028299331665039,
+    "loss": 0.5773098468780518,
+    "grad_norm": 0.14257079362869263,
+    "estimated_29500_update_hours": 3.125216613562063
+  }
+]

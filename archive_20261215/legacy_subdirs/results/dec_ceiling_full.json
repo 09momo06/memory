@@ -1,0 +1,14 @@
+{
+  "name": "ceiling_full",
+  "scope": "all 10 LoCoMo conversations, including incomplete-block tails",
+  "n_conversations": 10,
+  "n_sent": 13626,
+  "BLEU4": 80.67,
+  "ROUGE_L": 92.49,
+  "chrF": 89.02,
+  "num_recall": 0.9747,
+  "n_num": 79,
+  "name_recall": 0.9844,
+  "n_name": 3014,
+  "speaker_acc": 0.8374
+}

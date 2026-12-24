@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "finished_at": "2026-11-25T15:50:02.364460+08:00",
+  "operators": 8,
+  "n_blocks": 846,
+  "n_sent": 13536,
+  "pca_baseline_groups": 208,
+  "pca_train_steps": 30000,
+  "pca_consistency_err": 2.9103830456733704e-10,
+  "protected_files_unchanged": 995,
+  "new_code_changes_to_experiment": false,
+  "thresholds_ignored_as_user_authorized": true,
+  "idle_gpu_reservation": false
+}

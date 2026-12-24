@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "completed_steps": 30000,
+  "best_logged_step": 28500,
+  "step_indexing": "zero-based original train_pca.py log",
+  "best_val": 0.3057963252067566,
+  "val_base": 0.4432966411113739,
+  "reduction_percent": 31.017676010333613,
+  "bs": 256,
+  "lr": 0.0003,
+  "final_line": "saved best ckpt to ckpt/pca/single.pt (val 0.3058, no-restore 0.4433, reduction 31.02%)",
+  "checkpoint_strict_load_and_finite": true
+}

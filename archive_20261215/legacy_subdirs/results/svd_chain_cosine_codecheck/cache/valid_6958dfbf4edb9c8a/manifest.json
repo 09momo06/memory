@@ -1,0 +1,41 @@
+{
+  "identity": {
+    "version": 1,
+    "split": "valid",
+    "data": "/mnt/disk2/lj/dmem/results/svd_chain_cosine_codecheck/fake_data",
+    "max_groups": 0,
+    "seed": 0,
+    "x_sha256": "297c266a4a5d6a9b9b111f8df547c08e4a885567ab50367c6e0f7b52aec4352b",
+    "meta_sha256": "4568c913ee4b448292c80e517e86f2642a63dc562e1fa6fdba49e3d6b1386f07",
+    "code": {
+      "data.py": "ec4187db4b303995fb51f5d87de8bc134cea7f3f83aca361eded7354eca26f6f",
+      "core.py": "b3a4ed0697eeb774d3e044ea04ab8bb34d4b7743e9553e1d7f077570b2de199e",
+      "ops.py": "a038c0a2ced535a68fef96d6172b9cd718fde2a774dc087bb39ed9417adf864f",
+      "tree_ops.py": "89308722755a46a3aee49627468dbfac3909df09bd5bd84c3613e7b2311ff32c",
+      "common.py": "bae0d1c4d1030bea7caa0ca57dab88086a6031733fadacc0227a898a12f7a4bd"
+    }
+  },
+  "n_groups": 3,
+  "dim": 32,
+  "shapes": {
+    "root": [
+      3,
+      16,
+      32
+    ],
+    "basis": [
+      3,
+      6,
+      16,
+      8
+    ],
+    "projections": [
+      3,
+      6,
+      9,
+      16,
+      16
+    ]
+  },
+  "dtype": "float32"
+}

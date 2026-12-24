@@ -1,0 +1,17 @@
+{
+  "msc_valid": {
+    "n": 200,
+    "seed": 42,
+    "injection_count": 2,
+    "content_gate": 0.7036713045993973,
+    "social_gate": 0.1428601656997553,
+    "content_tokens": 4927,
+    "social_tokens": 3824,
+    "suppression_ratio": 4.925594907108543,
+    "cosine": 0.9608939218521119,
+    "mean_pool_cosine": 0.977143006324768,
+    "gate_scale": 1.4981309175491333,
+    "gate_bias": -0.560865581035614,
+    "baseline": "uniform mean of nonpadding frozen final hidden states"
+  }
+}

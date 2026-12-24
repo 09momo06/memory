@@ -1,0 +1,1 @@
+{"name": "tree_main_m1", "n_sent": 3328, "BLEU4": 12.03, "ROUGE_L": 23.48, "chrF": 23.43, "num_recall": 0.3333, "n_num": 21, "name_recall": 0.1911, "n_name": 738, "speaker_acc": 0.5288, "speaker_format": 0.0012, "speaker_missing": 0.0373, "speaker_swap": 0.3675, "speaker_other": 0.0652, "n_speaker_swap": 1223}

@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "steps": 30000,
+  "bs": 256,
+  "lr": 0.0003,
+  "best_logged_step": 29500,
+  "step_indexing": "zero-based original log",
+  "best_val": 0.3469454050064087,
+  "no_restore_val": 0.4432966411113739,
+  "reduction_percent": 21.735160425174058,
+  "final_line": "saved best ckpt to ckpt/pca/multi.pt (val 0.3469, no-restore 0.4433, reduction 21.74%)"
+}

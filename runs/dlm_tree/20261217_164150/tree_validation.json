@@ -1,0 +1,14 @@
+{
+  "split_leaf_cos": 0.9585593228290479,
+  "once_leaf_cos": 0.9546933741619189,
+  "route_top2": 0.9908120924718435,
+  "valid_leaves": 2400,
+  "valid_queries": 3374,
+  "valid_conversations": 253,
+  "length_mae": 1.2229468057900401,
+  "restored_length_mae": 1.3423859651883443,
+  "query": "MSC train-centered frozen MSC block semantic, internal beam 4, final top 2",
+  "full_mask_rouge_l": 0.740139953114387,
+  "avg_generated_words": 39.025,
+  "generated_blocks": 200
+}

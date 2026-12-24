@@ -1,0 +1,122 @@
+[
+  {
+    "conversation_index": 0,
+    "n_sent": 1067,
+    "BLEU4": 79.3,
+    "ROUGE_L": 92.45,
+    "chrF": 89.65,
+    "num_recall": 1.0,
+    "n_num": 6,
+    "name_recall": 0.9935,
+    "n_name": 307,
+    "speaker_acc": 0.9091
+  },
+  {
+    "conversation_index": 1,
+    "n_sent": 841,
+    "BLEU4": 70.4,
+    "ROUGE_L": 88.75,
+    "chrF": 83.94,
+    "num_recall": 1.0,
+    "n_num": 4,
+    "name_recall": 0.9583,
+    "n_name": 192,
+    "speaker_acc": 0.8906
+  },
+  {
+    "conversation_index": 2,
+    "n_sent": 1609,
+    "BLEU4": 79.76,
+    "ROUGE_L": 92.53,
+    "chrF": 89.12,
+    "num_recall": 1.0,
+    "n_num": 5,
+    "name_recall": 0.9889,
+    "n_name": 452,
+    "speaker_acc": 0.9136
+  },
+  {
+    "conversation_index": 3,
+    "n_sent": 1331,
+    "BLEU4": 78.95,
+    "ROUGE_L": 91.91,
+    "chrF": 87.77,
+    "num_recall": 1.0,
+    "n_num": 12,
+    "name_recall": 0.9764,
+    "n_name": 296,
+    "speaker_acc": 0.6499
+  },
+  {
+    "conversation_index": 4,
+    "n_sent": 1628,
+    "BLEU4": 77.09,
+    "ROUGE_L": 91.26,
+    "chrF": 87.45,
+    "num_recall": 0.8182,
+    "n_num": 11,
+    "name_recall": 0.9855,
+    "n_name": 275,
+    "speaker_acc": 0.9521
+  },
+  {
+    "conversation_index": 5,
+    "n_sent": 1535,
+    "BLEU4": 79.26,
+    "ROUGE_L": 92.27,
+    "chrF": 88.0,
+    "num_recall": 1.0,
+    "n_num": 4,
+    "name_recall": 0.9379,
+    "n_name": 145,
+    "speaker_acc": 0.7805
+  },
+  {
+    "conversation_index": 6,
+    "n_sent": 1547,
+    "BLEU4": 85.0,
+    "ROUGE_L": 94.59,
+    "chrF": 92.09,
+    "num_recall": 1.0,
+    "n_num": 19,
+    "name_recall": 0.997,
+    "n_name": 331,
+    "speaker_acc": 0.9451
+  },
+  {
+    "conversation_index": 7,
+    "n_sent": 1368,
+    "BLEU4": 83.42,
+    "ROUGE_L": 93.65,
+    "chrF": 90.7,
+    "num_recall": 1.0,
+    "n_num": 14,
+    "name_recall": 1.0,
+    "n_name": 204,
+    "speaker_acc": 0.894
+  },
+  {
+    "conversation_index": 8,
+    "n_sent": 1177,
+    "BLEU4": 81.64,
+    "ROUGE_L": 92.77,
+    "chrF": 89.7,
+    "num_recall": 1.0,
+    "n_num": 2,
+    "name_recall": 0.9817,
+    "n_name": 327,
+    "speaker_acc": 0.7145
+  },
+  {
+    "conversation_index": 9,
+    "n_sent": 1523,
+    "BLEU4": 82.6,
+    "ROUGE_L": 93.21,
+    "chrF": 89.74,
+    "num_recall": 1.0,
+    "n_num": 2,
+    "name_recall": 0.9897,
+    "n_name": 485,
+    "speaker_acc": 0.7104
+  }
+]

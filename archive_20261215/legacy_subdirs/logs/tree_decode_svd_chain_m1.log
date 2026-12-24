@@ -1,0 +1,1 @@
+{"name": "tree_svd_cold_chain_m1", "n_sent": 3328, "BLEU4": 12.75, "ROUGE_L": 35.94, "chrF": 32.3, "num_recall": 0.4286, "n_num": 21, "name_recall": 0.6491, "n_name": 738, "speaker_acc": 0.8717, "speaker_format": 0.0024, "speaker_missing": 0.052, "speaker_swap": 0.0538, "speaker_other": 0.0201, "n_speaker_swap": 179}

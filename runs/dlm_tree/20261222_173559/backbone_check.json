@@ -1,0 +1,20 @@
+{
+  "lora_projections": 192,
+  "lora_params": 134217728,
+  "mask_id": 126336,
+  "mask_token": "<|mdm_mask|>",
+  "embedding_norm": 7.804096221923828,
+  "right_context_l2": 52.95657730102539,
+  "block_trace": [
+    "The:_______ of France is Paris_.:",
+    "The: capital::::: city of France is Paris.:.:"
+  ],
+  "prompt": "The capital city of France is Paris.",
+  "banned_count": 53657,
+  "first_block_count": 18,
+  "post": "\nDialogue transcript:\n<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n",
+  "macro_post": "\nOne-sentence topic summary of the dialogue:\n<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n",
+  "checkpointing": "whole_layer_non_reentrant",
+  "enc_enabled": false,
+  "hidden_size": 4096
+}

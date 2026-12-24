@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "methods": [
+    "A2-T",
+    "A3-T"
+  ],
+  "seed": 0,
+  "width": 256,
+  "layers": 4,
+  "steps": 4,
+  "context": true,
+  "batch_groups": 4,
+  "microbatch": 8,
+  "max_updates": 2000,
+  "max_gpu_seconds": 1800,
+  "lr": 0.0002,
+  "text_weight": 0.05,
+  "gamma": 1.0,
+  "init_checkpoint": null,
+  "selection_rule": "valid_facts_constrained_then_vector",
+  "validation_milestones": [
+    200,
+    1000,
+    2000
+  ],
+  "smoke_updates": 200,
+  "layout": [
+    128,
+    128,
+    256,
+    512
+  ],
+  "precision": "float32",
+  "optimizer": "AdamW",
+  "split": "train",
+  "codec": "fp16",
+  "latent_shape": [
+    32,
+    512
+  ],
+  "controlled_train_fraction": 0.25,
+  "resume_checkpoints": {},
+  "span_policy": "full_critical_spans"
+}

@@ -1,0 +1,35 @@
+op merge_adj train (28384, 16, 1024) valid (806, 16, 1024)
+/home/lj/wtr/dmem/.conda/envs/dmem/lib/python3.10/site-packages/torch/nn/modules/transformer.py:385: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+step 0 train 0.3351 | val 0.3430 (no-restore 0.3430) 1s
+step 500 train 0.3248 | val 0.3422 (no-restore 0.3430) 41s
+step 1000 train 0.3342 | val 0.3409 (no-restore 0.3430) 82s
+step 1500 train 0.3147 | val 0.3387 (no-restore 0.3430) 122s
+step 2000 train 0.3192 | val 0.3361 (no-restore 0.3430) 163s
+step 2500 train 0.3248 | val 0.3349 (no-restore 0.3430) 203s
+step 3000 train 0.3226 | val 0.3337 (no-restore 0.3430) 244s
+step 3500 train 0.3126 | val 0.3332 (no-restore 0.3430) 284s
+step 4000 train 0.3113 | val 0.3332 (no-restore 0.3430) 325s
+step 4500 train 0.2920 | val 0.3324 (no-restore 0.3430) 365s
+step 5000 train 0.2950 | val 0.3331 (no-restore 0.3430) 406s
+step 5500 train 0.2942 | val 0.3333 (no-restore 0.3430) 446s
+step 6000 train 0.2840 | val 0.3330 (no-restore 0.3430) 487s
+step 6500 train 0.3098 | val 0.3346 (no-restore 0.3430) 527s
+step 7000 train 0.2728 | val 0.3339 (no-restore 0.3430) 568s
+step 7500 train 0.2882 | val 0.3338 (no-restore 0.3430) 608s
+step 8000 train 0.2896 | val 0.3347 (no-restore 0.3430) 649s
+step 8500 train 0.2799 | val 0.3353 (no-restore 0.3430) 689s
+step 9000 train 0.2773 | val 0.3355 (no-restore 0.3430) 730s
+step 9500 train 0.2690 | val 0.3368 (no-restore 0.3430) 770s
+step 10000 train 0.2752 | val 0.3363 (no-restore 0.3430) 810s
+step 10500 train 0.2774 | val 0.3367 (no-restore 0.3430) 851s
+step 11000 train 0.2484 | val 0.3374 (no-restore 0.3430) 891s
+step 11500 train 0.2917 | val 0.3374 (no-restore 0.3430) 932s
+step 12000 train 0.2824 | val 0.3373 (no-restore 0.3430) 972s
+step 12500 train 0.2501 | val 0.3374 (no-restore 0.3430) 1013s
+step 13000 train 0.2934 | val 0.3375 (no-restore 0.3430) 1053s
+step 13500 train 0.2655 | val 0.3376 (no-restore 0.3430) 1093s
+step 14000 train 0.3040 | val 0.3375 (no-restore 0.3430) 1134s
+step 14500 train 0.2817 | val 0.3376 (no-restore 0.3430) 1174s
+step 14999 train 0.2813 | val 0.3376 (no-restore 0.3430) 1207s
+saved best ckpt to ckpt/ops/merge_adj.pt (step 4500, val 0.3324, no-restore 0.3430, reduction 3.07%)

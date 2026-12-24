@@ -1,0 +1,8 @@
+{
+  "selected_depth": 2,
+  "min_cos": 0.75,
+  "min_top1": 0.9,
+  "seed": 42,
+  "train_blocks": 4096,
+  "valid_blocks": 806
+}

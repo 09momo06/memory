@@ -1,0 +1,20 @@
+[
+  {
+    "task": "env",
+    "at": 1797411386.8118367,
+    "snapshot": "0, 72667\n1, 15467\n2, 40379\n",
+    "index": 0,
+    "free_mib": 72667,
+    "mode": "bf16",
+    "gradient_checkpointing": true
+  },
+  {
+    "task": "probe",
+    "at": 1797411420.842777,
+    "snapshot": "0, 26881\n1, 26881\n2, 57349\n",
+    "index": 2,
+    "free_mib": 57349,
+    "mode": "bf16",
+    "gradient_checkpointing": true
+  }
+]

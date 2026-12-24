@@ -1,0 +1,21 @@
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:02<00:11,  2.39s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [00:03<00:06,  1.56s/it]Loading checkpoint shards:  50%|█████     | 3/6 [00:05<00:05,  1.73s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [00:08<00:04,  2.12s/it]Loading checkpoint shards:  83%|████████▎ | 5/6 [00:10<00:02,  2.23s/it]Loading checkpoint shards: 100%|██████████| 6/6 [00:12<00:00,  2.17s/it]Loading checkpoint shards: 100%|██████████| 6/6 [00:12<00:00,  2.08s/it]
+recall 0 stream4 196
+recall 0 stream5 196
+recall 1 stream4 105
+recall 1 stream5 105
+recall 2 stream4 193
+recall 2 stream5 193
+recall 3 stream4 260
+recall 3 stream5 260
+recall 4 stream4 241
+recall 4 stream5 241
+recall 5 stream4 158
+recall 5 stream5 158
+recall 6 stream4 188
+recall 6 stream5 188
+recall 7 stream4 239
+recall 7 stream5 239
+recall 8 stream4 193
+recall 8 stream5 193
+recall 9 stream4 201
+recall 9 stream5 201

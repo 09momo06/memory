@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "operators": [
+    "merge_adj",
+    "merge_fixed",
+    "merge_global",
+    "dct",
+    "random",
+    "select_fl",
+    "svd"
+  ],
+  "n_groups": 208,
+  "files": 14
+}

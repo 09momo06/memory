@@ -1,0 +1,1 @@
+{"name": "tree_random_cold_chain_m1", "n_sent": 3328, "BLEU4": 2.56, "ROUGE_L": 17.68, "chrF": 15.81, "num_recall": 0.0, "n_num": 21, "name_recall": 0.0393, "n_name": 738, "speaker_acc": 0.3591, "speaker_format": 0.0039, "speaker_missing": 0.0126, "speaker_swap": 0.2037, "speaker_other": 0.4207, "n_speaker_swap": 678}

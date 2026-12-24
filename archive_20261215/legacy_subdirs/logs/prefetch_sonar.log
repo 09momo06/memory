@@ -1,0 +1,63 @@
+sonar_text_encoder.pt: resume 0.0 MB, attempt 1
+sonar_text_encoder.pt: 134.2/3064.5 MB
+sonar_text_encoder.pt: 268.4/3064.5 MB
+sonar_text_encoder.pt: 402.7/3064.5 MB
+sonar_text_encoder.pt: 536.9/3064.5 MB
+sonar_text_encoder.pt: 671.1/3064.5 MB
+sonar_text_encoder.pt: 805.3/3064.5 MB
+sonar_text_encoder.pt: 939.5/3064.5 MB
+sonar_text_encoder.pt: 1073.7/3064.5 MB
+sonar_text_encoder.pt: 1208.0/3064.5 MB
+sonar_text_encoder.pt: 1342.2/3064.5 MB
+sonar_text_encoder.pt: 1476.4/3064.5 MB
+sonar_text_encoder.pt: 1610.6/3064.5 MB
+sonar_text_encoder.pt: 1744.8/3064.5 MB
+sonar_text_encoder.pt: 1879.0/3064.5 MB
+sonar_text_encoder.pt: 2013.3/3064.5 MB
+sonar_text_encoder.pt: 2147.5/3064.5 MB
+sonar_text_encoder.pt: 2281.7/3064.5 MB
+sonar_text_encoder.pt: 2415.9/3064.5 MB
+sonar_text_encoder.pt: 2550.1/3064.5 MB
+sonar_text_encoder.pt: 2684.4/3064.5 MB
+sonar_text_encoder.pt: 2818.6/3064.5 MB
+sonar_text_encoder.pt: 2952.8/3064.5 MB
+Asset ready: sonar_text_encoder.pt 3064513202
+sonar_text_decoder.pt: resume 0.0 MB, attempt 1
+sonar_text_decoder.pt: 134.2/4517.3 MB
+sonar_text_decoder.pt: 268.4/4517.3 MB
+sonar_text_decoder.pt: 402.7/4517.3 MB
+sonar_text_decoder.pt: 536.9/4517.3 MB
+sonar_text_decoder.pt: 671.1/4517.3 MB
+sonar_text_decoder.pt: 805.3/4517.3 MB
+sonar_text_decoder.pt: 939.5/4517.3 MB
+sonar_text_decoder.pt: 1073.7/4517.3 MB
+sonar_text_decoder.pt: 1208.0/4517.3 MB
+sonar_text_decoder.pt: 1342.2/4517.3 MB
+sonar_text_decoder.pt: 1476.4/4517.3 MB
+sonar_text_decoder.pt: 1610.6/4517.3 MB
+sonar_text_decoder.pt: 1744.8/4517.3 MB
+sonar_text_decoder.pt: 1879.0/4517.3 MB
+sonar_text_decoder.pt: 2013.3/4517.3 MB
+sonar_text_decoder.pt: 2147.5/4517.3 MB
+sonar_text_decoder.pt: 2281.7/4517.3 MB
+sonar_text_decoder.pt: 2415.9/4517.3 MB
+sonar_text_decoder.pt: 2550.1/4517.3 MB
+sonar_text_decoder.pt: 2684.4/4517.3 MB
+sonar_text_decoder.pt: 2818.6/4517.3 MB
+sonar_text_decoder.pt: 2952.8/4517.3 MB
+sonar_text_decoder.pt: 3087.0/4517.3 MB
+AssertionError Incomplete transfer
+sonar_text_decoder.pt: resume 3216.9 MB, attempt 2
+sonar_text_decoder.pt: 3351.1/4517.3 MB
+sonar_text_decoder.pt: 3485.3/4517.3 MB
+sonar_text_decoder.pt: 3619.5/4517.3 MB
+sonar_text_decoder.pt: 3753.8/4517.3 MB
+sonar_text_decoder.pt: 3888.0/4517.3 MB
+sonar_text_decoder.pt: 4022.2/4517.3 MB
+sonar_text_decoder.pt: 4156.4/4517.3 MB
+sonar_text_decoder.pt: 4290.6/4517.3 MB
+sonar_text_decoder.pt: 4424.9/4517.3 MB
+Asset ready: sonar_text_decoder.pt 4517271775
+sentencepiece.source.256000.model: resume 0.0 MB, attempt 1
+Asset ready: sentencepiece.source.256000.model 4852054
+All original SONAR assets ready.

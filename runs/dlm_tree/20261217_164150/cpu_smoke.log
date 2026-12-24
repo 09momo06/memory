@@ -1,0 +1,31 @@
+test_absolute_eot_boundary (improvements.dlm_tree_v1.tests.test_smoke.Smoke) ... ok
+test_beam_four_final_two (improvements.dlm_tree_v1.tests.test_smoke.Smoke) ... ok
+test_block_schedule_and_neighbors (improvements.dlm_tree_v1.tests.test_smoke.Smoke) ... ok
+test_bos_and_encoder_switch (improvements.dlm_tree_v1.tests.test_smoke.Smoke) ... ok
+test_centered_semantics (improvements.dlm_tree_v1.tests.test_smoke.Smoke) ... ok
+test_checkpoint_replays_enc_mode (improvements.dlm_tree_v1.tests.test_smoke.Smoke) ... ok
+test_chitchat_consistency_gradient (improvements.dlm_tree_v1.tests.test_smoke.Smoke) ... ok
+test_curriculum_and_clean_confidence (improvements.dlm_tree_v1.tests.test_smoke.Smoke) ... ok
+test_diffusion_salience_weights (improvements.dlm_tree_v1.tests.test_smoke.Smoke) ... ok
+test_filter (improvements.dlm_tree_v1.tests.test_smoke.Smoke) ... ok
+test_full_canvas_ragged (improvements.dlm_tree_v1.tests.test_smoke.Smoke) ... ok
+test_gate_control_and_time_prior (improvements.dlm_tree_v1.tests.test_smoke.Smoke) ... ok
+test_gates_and_orthogonality (improvements.dlm_tree_v1.tests.test_smoke.Smoke) ... ok
+test_gradient (improvements.dlm_tree_v1.tests.test_smoke.Smoke) ... ok
+test_joint_loss (improvements.dlm_tree_v1.tests.test_smoke.Smoke) ... ok
+test_length_supervision (improvements.dlm_tree_v1.tests.test_smoke.Smoke) ... ok
+test_lora_and_targets (improvements.dlm_tree_v1.tests.test_smoke.Smoke) ... ok
+test_macro_unbalanced (improvements.dlm_tree_v1.tests.test_smoke.Smoke) ... ok
+test_noise_isolation (improvements.dlm_tree_v1.tests.test_smoke.Smoke) ... ok
+test_probe (improvements.dlm_tree_v1.tests.test_smoke.Smoke) ... ok
+test_salience_gate (improvements.dlm_tree_v1.tests.test_smoke.Smoke) ... ok
+test_shapes_and_depth (improvements.dlm_tree_v1.tests.test_smoke.Smoke) ... ok
+test_spectral_recovery (improvements.dlm_tree_v1.tests.test_smoke.Smoke) ... ok
+test_storage (improvements.dlm_tree_v1.tests.test_smoke.Smoke) ... ok
+test_stream (improvements.dlm_tree_v1.tests.test_smoke.Smoke) ... ok
+test_transcript_filter (improvements.dlm_tree_v1.tests.test_smoke.Smoke) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 2.603s
+
+OK

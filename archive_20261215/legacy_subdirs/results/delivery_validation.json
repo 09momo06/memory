@@ -1,0 +1,155 @@
+{
+  "passed": true,
+  "timestamp": "2026-11-17T12:35:41.352246+08:00",
+  "stages_completed": [
+    "E0",
+    "E1",
+    "E2",
+    "E3",
+    "5.3",
+    "5.4"
+  ],
+  "all_required_artifacts_present": true,
+  "artifact_checks": {
+    "results/RUNLOG.md": {
+      "exists": true,
+      "bytes": 47453
+    },
+    "results/summary.md": {
+      "exists": true,
+      "bytes": 4217
+    },
+    "results/e2_curve.png": {
+      "exists": true,
+      "bytes": 70809
+    },
+    "results/e3_depth.png": {
+      "exists": true,
+      "bytes": 45596
+    },
+    "results/final_analysis.json": {
+      "exists": true,
+      "bytes": 7314
+    },
+    "results/final_review.md": {
+      "exists": true,
+      "bytes": 2488
+    },
+    "results/e1_none_sim.json": {
+      "exists": true,
+      "bytes": 143
+    },
+    "results/e1_main_cold.json": {
+      "exists": true,
+      "bytes": 297
+    },
+    "results/e3_none.json": {
+      "exists": true,
+      "bytes": 443
+    },
+    "results/e3_main.json": {
+      "exists": true,
+      "bytes": 453
+    },
+    "ckpt/main.pt": {
+      "exists": true,
+      "bytes": 80008164
+    },
+    "ckpt/main_log.json": {
+      "exists": true,
+      "bytes": 8533
+    },
+    "results/dec_ceiling_allblocks.json": {
+      "exists": true,
+      "bytes": 315
+    },
+    "results/samples_ceiling_allblocks.txt": {
+      "exists": true,
+      "bytes": 10898
+    },
+    "results/predictions_ceiling_allblocks.jsonl": {
+      "exists": true,
+      "bytes": 2647012
+    },
+    "results/dec_none_sim.json": {
+      "exists": true,
+      "bytes": 308
+    },
+    "results/samples_none_sim.txt": {
+      "exists": true,
+      "bytes": 10321
+    },
+    "results/predictions_none_sim.jsonl": {
+      "exists": true,
+      "bytes": 2630188
+    },
+    "results/dec_main_cold.json": {
+      "exists": true,
+      "bytes": 309
+    },
+    "results/samples_main_cold.txt": {
+      "exists": true,
+      "bytes": 10763
+    },
+    "results/predictions_main_cold.jsonl": {
+      "exists": true,
+      "bytes": 2624117
+    },
+    "results/dec_tree_main_m1.json": {
+      "exists": true,
+      "bytes": 311
+    },
+    "results/samples_tree_main_m1.txt": {
+      "exists": true,
+      "bytes": 11075
+    },
+    "results/predictions_tree_main_m1.jsonl": {
+      "exists": true,
+      "bytes": 622205
+    },
+    "results/dec_tree_main_m4.json": {
+      "exists": true,
+      "bytes": 310
+    },
+    "results/samples_tree_main_m4.txt": {
+      "exists": true,
+      "bytes": 10322
+    },
+    "results/predictions_tree_main_m4.jsonl": {
+      "exists": true,
+      "bytes": 646961
+    },
+    "results/restored_tree_main_m1.pt": {
+      "exists": true,
+      "bytes": 6817634
+    },
+    "results/restored_tree_main_m2.pt": {
+      "exists": true,
+      "bytes": 6817634
+    },
+    "results/restored_tree_main_m3.pt": {
+      "exists": true,
+      "bytes": 6817634
+    },
+    "results/restored_tree_main_m4.pt": {
+      "exists": true,
+      "bytes": 6817634
+    }
+  },
+  "figure_checks": {
+    "e2_curve.png": {
+      "width": 1500,
+      "height": 600,
+      "visual_review_passed": true
+    },
+    "e3_depth.png": {
+      "width": 750,
+      "height": 600,
+      "visual_review_passed": true
+    }
+  },
+  "metrics_recomputed_and_validated": true,
+  "examples_in_summary": 4,
+  "optional_fixed_pooling_executed": false,
+  "gpu_reservation_restored": false
+}

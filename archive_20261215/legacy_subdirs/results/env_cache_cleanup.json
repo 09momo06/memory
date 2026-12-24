@@ -1,0 +1,62 @@
+[
+  {
+    "name": "nvidia_cuda_nvrtc_cu12",
+    "version": "12.4.127",
+    "bytes": 24640306
+  },
+  {
+    "name": "nvidia_cuda_runtime_cu12",
+    "version": "12.4.127",
+    "bytes": 883737
+  },
+  {
+    "name": "nvidia_cuda_cupti_cu12",
+    "version": "12.4.127",
+    "bytes": 13813957
+  },
+  {
+    "name": "nvidia_cublas_cu12",
+    "version": "12.4.5.8",
+    "bytes": 363438805
+  },
+  {
+    "name": "nvidia_cufft_cu12",
+    "version": "11.2.1.3",
+    "bytes": 211459117
+  },
+  {
+    "name": "nvidia_curand_cu12",
+    "version": "10.3.5.147",
+    "bytes": 56305206
+  },
+  {
+    "name": "nvidia_cusparse_cu12",
+    "version": "12.3.1.170",
+    "bytes": 207454763
+  },
+  {
+    "name": "nvidia_cusparselt_cu12",
+    "version": "0.6.2",
+    "bytes": 150057751
+  },
+  {
+    "name": "nvidia_nccl_cu12",
+    "version": "2.21.5",
+    "bytes": 188654414
+  },
+  {
+    "name": "nvidia_nvtx_cu12",
+    "version": "12.4.127",
+    "bytes": 99144
+  },
+  {
+    "name": "nvidia_nvjitlink_cu12",
+    "version": "12.4.127",
+    "bytes": 21066810
+  },
+  {
+    "name": "triton",
+    "version": "3.2.0",
+    "bytes": 253090354
+  }
+]

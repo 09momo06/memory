@@ -1,0 +1,34 @@
+{
+  "passed": true,
+  "checkpoint_valid": true,
+  "finite_parameters": true,
+  "checkpoint": "ckpt/main.pt",
+  "training_log": "ckpt/main_log.json",
+  "completed_steps": 30000,
+  "last_logged_step": 29999,
+  "best_step": 4500,
+  "step_indexing": "zero-based, as in train.py log",
+  "best_validation_loss": 0.332338809967041,
+  "no_restore_validation_loss": 0.3429650664329529,
+  "absolute_loss_reduction": 0.010626256465911865,
+  "relative_loss_reduction": 0.030983495130951534,
+  "train_samples_total": 57666,
+  "train_samples_by_level": [
+    28384,
+    14641,
+    14641
+  ],
+  "train_args": {
+    "data": "data",
+    "sched": "sim",
+    "K": 8,
+    "multilevel": true,
+    "only_tK": false,
+    "steps": 30000,
+    "bs": 256,
+    "lr": 0.0003,
+    "out": "ckpt/main.pt"
+  },
+  "log_entries": 61,
+  "parameter_count": 19996160
+}

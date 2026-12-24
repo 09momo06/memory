@@ -1,0 +1,32 @@
+dct 单层还原 top1 = 0.982
+Generating multilevel data: merge_adj
+Generating multilevel data: merge_fixed
+Generating multilevel data: merge_global
+Generating multilevel data: dct
+Generating multilevel data: random
+Generating multilevel data: select_fl
+Generating multilevel data: svd
+/home/lj/wtr/dmem/.conda/envs/dmem/lib/python3.10/site-packages/torch/nn/modules/transformer.py:385: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+merge_adj none PASSED
+merge_adj cold PASSED
+merge_fixed none PASSED
+merge_fixed cold PASSED
+merge_global none PASSED
+merge_global cold PASSED
+dct none PASSED
+dct cold PASSED
+random none PASSED
+random cold PASSED
+select_fl none PASSED
+select_fl cold PASSED
+svd none PASSED
+svd cold PASSED
+Decoding chain m1: merge_adj
+Decoding chain m1: merge_fixed
+Decoding chain m1: merge_global
+Decoding chain m1: dct
+Decoding chain m1: random
+Decoding chain m1: select_fl
+Decoding chain m1: svd
+TREE OPS COMPLETE; figure inspection pending

@@ -1,0 +1,1 @@
+{"name": "selected_none_chain_m1", "n_sent": 96, "BLEU4": 24.25, "ROUGE_L": 56.88, "chrF": 44.44, "num_recall": 0.2857, "n_num": 7, "name_recall": 0.2222, "n_name": 18, "speaker_acc": 0.75, "speaker_format": 0.0208, "speaker_missing": 0.0312, "speaker_swap": 0.0104, "speaker_other": 0.1875, "n_speaker_swap": 1}

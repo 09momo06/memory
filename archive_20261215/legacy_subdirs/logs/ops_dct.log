@@ -1,0 +1,35 @@
+op dct train (28384, 16, 1024) valid (806, 16, 1024)
+/home/lj/wtr/dmem/.conda/envs/dmem/lib/python3.10/site-packages/torch/nn/modules/transformer.py:385: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+step 0 train 0.3786 | val 0.3883 (no-restore 0.3883) 1s
+step 500 train 0.3512 | val 0.3653 (no-restore 0.3883) 41s
+step 1000 train 0.3323 | val 0.3355 (no-restore 0.3883) 82s
+step 1500 train 0.2964 | val 0.3153 (no-restore 0.3883) 122s
+step 2000 train 0.2890 | val 0.3014 (no-restore 0.3883) 162s
+step 2500 train 0.2859 | val 0.2908 (no-restore 0.3883) 202s
+step 3000 train 0.2724 | val 0.2825 (no-restore 0.3883) 242s
+step 3500 train 0.2652 | val 0.2755 (no-restore 0.3883) 283s
+step 4000 train 0.2608 | val 0.2697 (no-restore 0.3883) 323s
+step 4500 train 0.2425 | val 0.2650 (no-restore 0.3883) 363s
+step 5000 train 0.2448 | val 0.2607 (no-restore 0.3883) 403s
+step 5500 train 0.2406 | val 0.2573 (no-restore 0.3883) 443s
+step 6000 train 0.2315 | val 0.2542 (no-restore 0.3883) 484s
+step 6500 train 0.2537 | val 0.2518 (no-restore 0.3883) 524s
+step 7000 train 0.2249 | val 0.2496 (no-restore 0.3883) 564s
+step 7500 train 0.2334 | val 0.2478 (no-restore 0.3883) 604s
+step 8000 train 0.2361 | val 0.2462 (no-restore 0.3883) 644s
+step 8500 train 0.2237 | val 0.2450 (no-restore 0.3883) 685s
+step 9000 train 0.2224 | val 0.2438 (no-restore 0.3883) 725s
+step 9500 train 0.2173 | val 0.2429 (no-restore 0.3883) 765s
+step 10000 train 0.2202 | val 0.2420 (no-restore 0.3883) 805s
+step 10500 train 0.2210 | val 0.2411 (no-restore 0.3883) 846s
+step 11000 train 0.2019 | val 0.2405 (no-restore 0.3883) 886s
+step 11500 train 0.2314 | val 0.2400 (no-restore 0.3883) 926s
+step 12000 train 0.2277 | val 0.2395 (no-restore 0.3883) 966s
+step 12500 train 0.2051 | val 0.2392 (no-restore 0.3883) 1006s
+step 13000 train 0.2308 | val 0.2389 (no-restore 0.3883) 1047s
+step 13500 train 0.2120 | val 0.2388 (no-restore 0.3883) 1087s
+step 14000 train 0.2361 | val 0.2388 (no-restore 0.3883) 1127s
+step 14500 train 0.2245 | val 0.2387 (no-restore 0.3883) 1167s
+step 14999 train 0.2233 | val 0.2387 (no-restore 0.3883) 1205s
+saved best ckpt to ckpt/ops/dct.pt (step 14999, val 0.2387, no-restore 0.3883, reduction 38.53%)

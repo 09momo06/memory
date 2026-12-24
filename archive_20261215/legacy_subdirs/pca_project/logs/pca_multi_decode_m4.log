@@ -1,0 +1,1 @@
+{"name": "pca_cold_chain_m4", "n_sent": 3328, "BLEU4": 72.82, "ROUGE_L": 89.95, "chrF": 84.4, "num_recall": 0.8333, "n_num": 18, "name_recall": 0.9135, "n_name": 740, "speaker_acc": 0.8266, "speaker_format": 0.0033, "speaker_missing": 0.1199, "speaker_swap": 0.0135, "speaker_other": 0.0367, "n_speaker_swap": 45}

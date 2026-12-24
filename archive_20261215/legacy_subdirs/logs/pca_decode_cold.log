@@ -1,0 +1,1 @@
+{"name": "pca_cold", "n_sent": 13536, "BLEU4": 73.76, "ROUGE_L": 90.22, "chrF": 84.83, "num_recall": 0.8987, "n_num": 79, "name_recall": 0.909, "n_name": 2989, "speaker_acc": 0.829, "speaker_format": 0.0017, "speaker_missing": 0.1259, "speaker_swap": 0.0139, "speaker_other": 0.0295, "n_speaker_swap": 188}

@@ -1,0 +1,1 @@
+{"name": "pca_none", "n_sent": 13536, "BLEU4": 72.82, "ROUGE_L": 90.05, "chrF": 84.41, "num_recall": 0.8481, "n_num": 79, "name_recall": 0.905, "n_name": 2989, "speaker_acc": 0.8331, "speaker_format": 0.0024, "speaker_missing": 0.113, "speaker_swap": 0.0168, "speaker_other": 0.0347, "n_speaker_swap": 227}

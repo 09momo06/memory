@@ -1,0 +1,171 @@
+{
+  "passed": false,
+  "required_f1_order": [
+    {
+      "comparison": "4 vs 2",
+      "delta": 2.076261069066819e-05,
+      "passed": true
+    },
+    {
+      "comparison": "4 vs 3",
+      "delta": -0.0018291061456529082,
+      "passed": false
+    },
+    {
+      "comparison": "5 vs 2",
+      "delta": 0.00014533827483467765,
+      "passed": true
+    },
+    {
+      "comparison": "5 vs 3",
+      "delta": -0.0017045304815088986,
+      "passed": false
+    },
+    {
+      "comparison": "2 vs 0",
+      "delta": -0.01174190989487867,
+      "passed": false
+    },
+    {
+      "comparison": "3 vs 0",
+      "delta": -0.009892041138535094,
+      "passed": false
+    }
+  ],
+  "chitchat": [
+    {
+      "split": "msc_valid",
+      "n": 200,
+      "content_gate": 0.6528769323869047,
+      "social_gate": 0.142286841805905,
+      "suppression_ratio": 4.588456136214627,
+      "cosine": 0.9862232542037964,
+      "mean_pool_cosine": 0.9790495181083679,
+      "cosine_delta": 0.0071737360954284846
+    },
+    {
+      "split": "locomo",
+      "n": 200,
+      "content_gate": 0.6520699341819556,
+      "social_gate": 0.13592722050841954,
+      "suppression_ratio": 4.797199058017709,
+      "cosine": 0.9814524006843567,
+      "mean_pool_cosine": 0.9744836068153382,
+      "cosine_delta": 0.006968793869018497
+    }
+  ],
+  "paired": [
+    {
+      "compare": "4 vs 2",
+      "category": "1–4",
+      "delta": 2.0762610690668243e-05,
+      "ci_low": -0.00021687269572760788,
+      "ci_high": 0.0002665286665614057,
+      "verdict": "区间含零"
+    },
+    {
+      "compare": "4 vs 3",
+      "category": "1–4",
+      "delta": -0.0018291061456529082,
+      "ci_low": -0.0038978479281549425,
+      "ci_high": -0.00020658883282799703,
+      "verdict": "下降"
+    },
+    {
+      "compare": "5 vs 4",
+      "category": "1–4",
+      "delta": 0.00012457566414400946,
+      "ci_low": -0.00025880308119569903,
+      "ci_high": 0.0006688983550552765,
+      "verdict": "区间含零"
+    },
+    {
+      "compare": "5 vs 4",
+      "category": 1,
+      "delta": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "verdict": "区间含零"
+    },
+    {
+      "compare": "5 vs 4",
+      "category": 2,
+      "delta": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "verdict": "区间含零"
+    },
+    {
+      "compare": "stream5 vs stream4",
+      "category": "1–4",
+      "delta": 0.0001453382748346777,
+      "ci_low": 0.0,
+      "ci_high": 0.0004581901489117984,
+      "verdict": "区间含零"
+    },
+    {
+      "compare": "stream5 vs stream4",
+      "category": 1,
+      "delta": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "verdict": "区间含零"
+    },
+    {
+      "compare": "stream5 vs stream4",
+      "category": 2,
+      "delta": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "verdict": "区间含零"
+    },
+    {
+      "compare": "4 vs 0",
+      "category": "1–4",
+      "delta": -0.011721147284188,
+      "ci_low": -0.015634356850481614,
+      "ci_high": -0.00874765577982083,
+      "verdict": "下降"
+    },
+    {
+      "compare": "5 vs 0",
+      "category": "1–4",
+      "delta": -0.011596571620043992,
+      "ci_low": -0.01551383919181224,
+      "ci_high": -0.00869637894470886,
+      "verdict": "下降"
+    },
+    {
+      "compare": "2 vs 0",
+      "category": "1–4",
+      "delta": -0.01174190989487867,
+      "ci_low": -0.015561844086529943,
+      "ci_high": -0.009011147112444499,
+      "verdict": "下降"
+    },
+    {
+      "compare": "3 vs 0",
+      "category": "1–4",
+      "delta": -0.009892041138535092,
+      "ci_low": -0.012691451026212816,
+      "ci_high": -0.007951109696204326,
+      "verdict": "下降"
+    },
+    {
+      "compare": "5 vs 3",
+      "category": "1–4",
+      "delta": -0.0017045304815088986,
+      "ci_low": -0.003793677266976265,
+      "ci_high": -3.5089223281452485e-20,
+      "verdict": "下降"
+    },
+    {
+      "compare": "5 vs 2",
+      "category": "1–4",
+      "delta": 0.0001453382748346777,
+      "ci_low": -0.0002096502067392234,
+      "ci_high": 0.0006478834474258178,
+      "verdict": "区间含零"
+    }
+  ]
+}

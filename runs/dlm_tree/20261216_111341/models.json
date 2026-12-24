@@ -1,0 +1,4 @@
+{
+  "base": "/mnt/disk1/hf_models/LLaDA-8B-Instruct",
+  "reader": "/mnt/disk1/hf_models/Qwen2.5-7B-Instruct"
+}

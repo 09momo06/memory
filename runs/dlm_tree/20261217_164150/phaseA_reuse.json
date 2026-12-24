@@ -1,0 +1,15 @@
+{
+  "source": "/mnt/disk2/lj/dmem/runs/dlm_tree/20261217_112202/phaseA.pt",
+  "source_run": "20261217_112202",
+  "sha256": "31df300694284561d24d5ea9ff5d78d2c7af19a86a9705d3bdfa6d384d5fb42a",
+  "base_sha256": "b4203351cf7b02dc5092ad97939019fbeef10926b2afe0d8bf5cab9b12adbfa8",
+  "msc_train_only": true,
+  "source_steps": 2400,
+  "local_steps": 0,
+  "frozen": [
+    "leaf",
+    "sem_mean",
+    "enc_lora"
+  ],
+  "source_validation_sha256": "2645214157ef84fa36dac28ef8ef3ae83d9ee3e3204770ccf2a7ded9721f84dc"
+}

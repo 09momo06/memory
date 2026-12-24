@@ -1,0 +1,6 @@
+{
+  "run": "runs/dlm_tree/20261221_161443_capacity",
+  "model": "/mnt/disk1/hf_models/all-MiniLM-L6-v2",
+  "blocks": 4096,
+  "test": false
+}

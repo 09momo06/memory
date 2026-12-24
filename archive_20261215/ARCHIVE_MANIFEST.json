@@ -1,0 +1,402 @@
+{
+  "archived_at": "2026-12-15",
+  "count": 99,
+  "items": [
+    {
+      "from": ".tmp",
+      "to": "archive_20261215/legacy_subdirs/.tmp"
+    },
+    {
+      "from": "AGENT.md",
+      "to": "archive_20261215/legacy_docs/AGENT.md"
+    },
+    {
+      "from": "AGENT_DMEM_后续实验执行书_2026-12-06.md",
+      "to": "archive_20261215/legacy_docs/AGENT_DMEM_后续实验执行书_2026-12-06.md"
+    },
+    {
+      "from": "AGENT_DMEM_真实数据执行书.md",
+      "to": "archive_20261215/legacy_docs/AGENT_DMEM_真实数据执行书.md"
+    },
+    {
+      "from": "AGENT_OPS.md",
+      "to": "archive_20261215/legacy_docs/AGENT_OPS.md"
+    },
+    {
+      "from": "AGENT_PCA.md",
+      "to": "archive_20261215/legacy_docs/AGENT_PCA.md"
+    },
+    {
+      "from": "AGENT_ROUTE_PROBE_执行书.md",
+      "to": "archive_20261215/legacy_docs/AGENT_ROUTE_PROBE_执行书.md"
+    },
+    {
+      "from": "AGENT_TREE_OPS.md",
+      "to": "archive_20261215/legacy_docs/AGENT_TREE_OPS.md"
+    },
+    {
+      "from": "GitHub上传.md",
+      "to": "archive_20261215/legacy_docs/GitHub上传.md"
+    },
+    {
+      "from": "README.md",
+      "to": "archive_20261215/legacy_docs/README_legacy.md"
+    },
+    {
+      "from": "__pycache__",
+      "to": "archive_20261215/legacy_root_code/__pycache__"
+    },
+    {
+      "from": "agent优化执行文档.md",
+      "to": "archive_20261215/legacy_docs/agent优化执行文档.md"
+    },
+    {
+      "from": "analyze_merge.py",
+      "to": "archive_20261215/legacy_root_code/analyze_merge.py"
+    },
+    {
+      "from": "ckpt",
+      "to": "archive_20261215/legacy_subdirs/ckpt"
+    },
+    {
+      "from": "ckpt_fake",
+      "to": "archive_20261215/legacy_subdirs/ckpt_fake"
+    },
+    {
+      "from": "common.py",
+      "to": "archive_20261215/legacy_root_code/common.py"
+    },
+    {
+      "from": "data_fake",
+      "to": "archive_20261215/legacy_subdirs/data_fake"
+    },
+    {
+      "from": "decode_eval.py",
+      "to": "archive_20261215/legacy_root_code/decode_eval.py"
+    },
+    {
+      "from": "download_env_wheels.py",
+      "to": "archive_20261215/legacy_root_code/download_env_wheels.py"
+    },
+    {
+      "from": "encode.py",
+      "to": "archive_20261215/legacy_root_code/encode.py"
+    },
+    {
+      "from": "entity.py",
+      "to": "archive_20261215/legacy_root_code/entity.py"
+    },
+    {
+      "from": "eval.py",
+      "to": "archive_20261215/legacy_root_code/eval.py"
+    },
+    {
+      "from": "eval_ops.py",
+      "to": "archive_20261215/legacy_root_code/eval_ops.py"
+    },
+    {
+      "from": "eval_pca.py",
+      "to": "archive_20261215/legacy_root_code/eval_pca.py"
+    },
+    {
+      "from": "eval_sonar_full.py",
+      "to": "archive_20261215/legacy_root_code/eval_sonar_full.py"
+    },
+    {
+      "from": "eval_tree_ops.py",
+      "to": "archive_20261215/legacy_root_code/eval_tree_ops.py"
+    },
+    {
+      "from": "eval_tree_pca.py",
+      "to": "archive_20261215/legacy_root_code/eval_tree_pca.py"
+    },
+    {
+      "from": "finalize_results.py",
+      "to": "archive_20261215/legacy_root_code/finalize_results.py"
+    },
+    {
+      "from": "gpu_handoff.py",
+      "to": "archive_20261215/legacy_root_code/gpu_handoff.py"
+    },
+    {
+      "from": "gpu_hold.py",
+      "to": "archive_20261215/legacy_root_code/gpu_hold.py"
+    },
+    {
+      "from": "logs",
+      "to": "archive_20261215/legacy_subdirs/logs"
+    },
+    {
+      "from": "make_fake_data.py",
+      "to": "archive_20261215/legacy_root_code/make_fake_data.py"
+    },
+    {
+      "from": "make_ops.py",
+      "to": "archive_20261215/legacy_root_code/make_ops.py"
+    },
+    {
+      "from": "make_segs.py",
+      "to": "archive_20261215/legacy_root_code/make_segs.py"
+    },
+    {
+      "from": "make_tree_data.py",
+      "to": "archive_20261215/legacy_root_code/make_tree_data.py"
+    },
+    {
+      "from": "make_tree_ops.py",
+      "to": "archive_20261215/legacy_root_code/make_tree_ops.py"
+    },
+    {
+      "from": "make_tree_pca.py",
+      "to": "archive_20261215/legacy_root_code/make_tree_pca.py"
+    },
+    {
+      "from": "ops.py",
+      "to": "archive_20261215/legacy_root_code/ops.py"
+    },
+    {
+      "from": "ops_model.py",
+      "to": "archive_20261215/legacy_root_code/ops_model.py"
+    },
+    {
+      "from": "pca_baseline.py",
+      "to": "archive_20261215/legacy_root_code/pca_baseline.py"
+    },
+    {
+      "from": "pca_mem.py",
+      "to": "archive_20261215/legacy_root_code/pca_mem.py"
+    },
+    {
+      "from": "pca_model.py",
+      "to": "archive_20261215/legacy_root_code/pca_model.py"
+    },
+    {
+      "from": "pca_project",
+      "to": "archive_20261215/legacy_subdirs/pca_project"
+    },
+    {
+      "from": "pca_project_2026-11-27.tar.gz",
+      "to": "archive_20261215/legacy_subdirs/pca_project_2026-11-27.tar.gz"
+    },
+    {
+      "from": "pca_project_2026-11-27.tar.gz.sha256",
+      "to": "archive_20261215/legacy_subdirs/pca_project_2026-11-27.tar.gz.sha256"
+    },
+    {
+      "from": "plot.py",
+      "to": "archive_20261215/legacy_root_code/plot.py"
+    },
+    {
+      "from": "prefetch_sonar.py",
+      "to": "archive_20261215/legacy_root_code/prefetch_sonar.py"
+    },
+    {
+      "from": "prep_data.py",
+      "to": "archive_20261215/legacy_root_code/prep_data.py"
+    },
+    {
+      "from": "project_env.sh",
+      "to": "archive_20261215/legacy_root_code/project_env.sh"
+    },
+    {
+      "from": "requirements.txt",
+      "to": "archive_20261215/legacy_root_code/requirements.txt"
+    },
+    {
+      "from": "results",
+      "to": "archive_20261215/legacy_subdirs/results"
+    },
+    {
+      "from": "results_fake",
+      "to": "archive_20261215/legacy_subdirs/results_fake"
+    },
+    {
+      "from": "run_e0_full.sh",
+      "to": "archive_20261215/legacy_root_code/run_e0_full.sh"
+    },
+    {
+      "from": "run_e0_retry.sh",
+      "to": "archive_20261215/legacy_root_code/run_e0_retry.sh"
+    },
+    {
+      "from": "run_stage3.sh",
+      "to": "archive_20261215/legacy_root_code/run_stage3.sh"
+    },
+    {
+      "from": "run_stage3_retry.sh",
+      "to": "archive_20261215/legacy_root_code/run_stage3_retry.sh"
+    },
+    {
+      "from": "run_stage4.sh",
+      "to": "archive_20261215/legacy_root_code/run_stage4.sh"
+    },
+    {
+      "from": "run_stage5_1_2.sh",
+      "to": "archive_20261215/legacy_root_code/run_stage5_1_2.sh"
+    },
+    {
+      "from": "run_stage5_3_4.sh",
+      "to": "archive_20261215/legacy_root_code/run_stage5_3_4.sh"
+    },
+    {
+      "from": "run_to_e0.sh",
+      "to": "archive_20261215/legacy_root_code/run_to_e0.sh"
+    },
+    {
+      "from": "setup_env.sh",
+      "to": "archive_20261215/legacy_root_code/setup_env.sh"
+    },
+    {
+      "from": "smoke_ops.sh",
+      "to": "archive_20261215/legacy_root_code/smoke_ops.sh"
+    },
+    {
+      "from": "smoke_test.sh",
+      "to": "archive_20261215/legacy_root_code/smoke_test.sh"
+    },
+    {
+      "from": "smoke_tree_ops.sh",
+      "to": "archive_20261215/legacy_root_code/smoke_tree_ops.sh"
+    },
+    {
+      "from": "summarize_ops.py",
+      "to": "archive_20261215/legacy_root_code/summarize_ops.py"
+    },
+    {
+      "from": "summarize_tree_ops.py",
+      "to": "archive_20261215/legacy_root_code/summarize_tree_ops.py"
+    },
+    {
+      "from": "svd_chain",
+      "to": "archive_20261215/legacy_subdirs/svd_chain"
+    },
+    {
+      "from": "test_common.py",
+      "to": "archive_20261215/legacy_root_code/test_common.py"
+    },
+    {
+      "from": "test_ops.py",
+      "to": "archive_20261215/legacy_root_code/test_ops.py"
+    },
+    {
+      "from": "test_pca.py",
+      "to": "archive_20261215/legacy_root_code/test_pca.py"
+    },
+    {
+      "from": "test_tree_ops.py",
+      "to": "archive_20261215/legacy_root_code/test_tree_ops.py"
+    },
+    {
+      "from": "train.py",
+      "to": "archive_20261215/legacy_root_code/train.py"
+    },
+    {
+      "from": "train_ops.py",
+      "to": "archive_20261215/legacy_root_code/train_ops.py"
+    },
+    {
+      "from": "train_pca.py",
+      "to": "archive_20261215/legacy_root_code/train_pca.py"
+    },
+    {
+      "from": "tree_eval.py",
+      "to": "archive_20261215/legacy_root_code/tree_eval.py"
+    },
+    {
+      "from": "tree_ops.py",
+      "to": "archive_20261215/legacy_root_code/tree_ops.py"
+    },
+    {
+      "from": "validate_stage3.py",
+      "to": "archive_20261215/legacy_root_code/validate_stage3.py"
+    },
+    {
+      "from": "validate_stage4.py",
+      "to": "archive_20261215/legacy_root_code/validate_stage4.py"
+    },
+    {
+      "from": "实验指南.md",
+      "to": "archive_20261215/legacy_docs/实验指南.md"
+    },
+    {
+      "from": "记忆压缩优化执行说明_给Agent_2026-11-27.md",
+      "to": "archive_20261215/legacy_docs/记忆压缩优化执行说明_给Agent_2026-11-27.md"
+    },
+    {
+      "from": "迁移.md",
+      "to": "archive_20261215/legacy_docs/迁移.md"
+    },
+    {
+      "from": "improvements/a2_diagnostics_20261130",
+      "to": "archive_20261215/old_improvements/a2_diagnostics_20261130"
+    },
+    {
+      "from": "improvements/a2_failure_diagnosis_20261201",
+      "to": "archive_20261215/old_improvements/a2_failure_diagnosis_20261201"
+    },
+    {
+      "from": "improvements/a2_generalization_20261130",
+      "to": "archive_20261215/old_improvements/a2_generalization_20261130"
+    },
+    {
+      "from": "improvements/a2_instance_diversity_20261201",
+      "to": "archive_20261215/old_improvements/a2_instance_diversity_20261201"
+    },
+    {
+      "from": "improvements/dmem_current",
+      "to": "archive_20261215/old_improvements/dmem_current"
+    },
+    {
+      "from": "improvements/dmem_followup_20261206",
+      "to": "archive_20261215/old_improvements/dmem_followup_20261206"
+    },
+    {
+      "from": "improvements/dmem_followup_20261208",
+      "to": "archive_20261215/old_improvements/dmem_followup_20261208"
+    },
+    {
+      "from": "improvements/dmem_v3",
+      "to": "archive_20261215/old_improvements/dmem_v3"
+    },
+    {
+      "from": "improvements/route_probe_20261208",
+      "to": "archive_20261215/old_improvements/route_probe_20261208"
+    },
+    {
+      "from": "runs/a2_diagnostics",
+      "to": "archive_20261215/old_runs/a2_diagnostics"
+    },
+    {
+      "from": "runs/a2_failure_diagnosis",
+      "to": "archive_20261215/old_runs/a2_failure_diagnosis"
+    },
+    {
+      "from": "runs/a2_generalization",
+      "to": "archive_20261215/old_runs/a2_generalization"
+    },
+    {
+      "from": "runs/a2_instance_diversity",
+      "to": "archive_20261215/old_runs/a2_instance_diversity"
+    },
+    {
+      "from": "runs/dmem_followup",
+      "to": "archive_20261215/old_runs/dmem_followup"
+    },
+    {
+      "from": "runs/dmem_protocol_v3",
+      "to": "archive_20261215/old_runs/dmem_protocol_v3"
+    },
+    {
+      "from": "runs/dmem_v3",
+      "to": "archive_20261215/old_runs/dmem_v3"
+    },
+    {
+      "from": "runs/realmem",
+      "to": "archive_20261215/old_runs/realmem"
+    },
+    {
+      "from": "runs/route_probe",
+      "to": "archive_20261215/old_runs/route_probe"
+    }
+  ]
+}

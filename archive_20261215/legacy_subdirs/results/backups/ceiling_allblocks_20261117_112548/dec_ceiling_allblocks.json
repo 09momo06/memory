@@ -1,0 +1,13 @@
+{
+  "name": "ceiling_allblocks",
+  "scope": "all 846 blocks from the original preprocessing",
+  "n_sent": 13536,
+  "BLEU4": 80.71,
+  "ROUGE_L": 92.51,
+  "chrF": 89.04,
+  "num_recall": 0.9747,
+  "n_num": 79,
+  "name_recall": 0.9849,
+  "n_name": 2989,
+  "speaker_acc": 0.8376
+}

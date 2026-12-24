@@ -1,0 +1,25 @@
+Traceback (most recent call last):
+  File "/mnt/disk2/lj/dmem/improvements/dlm_tree_v1/run.py", line 179, in main
+    execute(run,stage)
+  File "/mnt/disk2/lj/dmem/improvements/dlm_tree_v1/run.py", line 126, in execute
+    child('reader')
+  File "/mnt/disk2/lj/dmem/improvements/dlm_tree_v1/run.py", line 88, in child
+    raise RuntimeError(task+' failed\n'+(run/f'{task}.log').read_text()[-2200:])
+RuntimeError: reader failed
+Traceback (most recent call last):
+  File "/mnt/disk2/lj/dmem/.conda/envs/dmem_dlm/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/mnt/disk2/lj/dmem/.conda/envs/dmem_dlm/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/mnt/disk2/lj/dmem/improvements/dlm_tree_v1/run.py", line 206, in <module>
+    main()
+  File "/mnt/disk2/lj/dmem/improvements/dlm_tree_v1/run.py", line 171, in main
+    return worker(run,args.worker)
+  File "/mnt/disk2/lj/dmem/improvements/dlm_tree_v1/run.py", line 49, in worker
+    evaluate(run,groups,read(run/'models.json')['reader'],nf4,
+  File "/mnt/disk2/lj/dmem/improvements/dlm_tree_v1/qa_reader.py", line 110, in evaluate
+    torch.cuda.reset_peak_memory_stats(0)
+  File "/mnt/disk2/lj/dmem/.conda/envs/dmem_dlm/lib/python3.10/site-packages/torch/cuda/memory.py", line 370, in reset_peak_memory_stats
+    return torch._C._cuda_resetPeakMemoryStats(device)
+RuntimeError: Invalid device argument 
+

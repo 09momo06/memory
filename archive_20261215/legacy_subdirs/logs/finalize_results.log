@@ -1,0 +1,106 @@
+Auditing ceiling_allblocks
+Auditing none_sim
+Auditing main_cold
+Auditing tree_main_m1
+Auditing tree_main_m4
+{
+  "passed": true,
+  "scope": {
+    "test_blocks": 846,
+    "single_sentences": 13536,
+    "tree_groups": 208,
+    "tree_leaf_sentences": 3328
+  },
+  "ceiling_changes_from_previous_run": {},
+  "e1": {
+    "none_cos": 0.8297,
+    "main_cos": 0.8283,
+    "cos_change": -0.0014,
+    "none_top1": 0.4834,
+    "main_top1": 0.5146,
+    "top1_gain_percentage_points": 3.12,
+    "none_BLEU4": 34.0,
+    "main_BLEU4": 34.93,
+    "BLEU4_change": 0.93
+  },
+  "entity_loss_overlap": {
+    "numbers": {
+      "reference_occurrences": 79,
+      "ceiling_lost": 2,
+      "main_lost": 33,
+      "lost_in_both": 2,
+      "main_lost_ceiling_kept": 31,
+      "main_kept_ceiling_lost": 0,
+      "fraction_of_main_losses_already_lost_in_ceiling": 0.06060606060606061
+    },
+    "proper_names": {
+      "reference_occurrences": 2989,
+      "ceiling_lost": 45,
+      "main_lost": 1519,
+      "lost_in_both": 42,
+      "main_lost_ceiling_kept": 1477,
+      "main_kept_ceiling_lost": 3,
+      "fraction_of_main_losses_already_lost_in_ceiling": 0.027649769585253458
+    },
+    "combined": {
+      "reference_occurrences": 3068,
+      "ceiling_lost": 47,
+      "main_lost": 1552,
+      "lost_in_both": 44,
+      "main_lost_ceiling_kept": 1508,
+      "main_kept_ceiling_lost": 3,
+      "fraction_of_main_losses_already_lost_in_ceiling": 0.028350515463917526
+    },
+    "definition": "Reference entity occurrences; original entities() extraction and case-sensitive substring hit rule, same sentence index. Overlap is measured against the uncompressed encode/decode ceiling, not a causal attribution to the encoder alone."
+  },
+  "examples": [
+    {
+      "block": 0,
+      "position": 14,
+      "sentence_index": 14,
+      "ref": "Caroline: The support group has made me feel accepted and given me courage to embrace myself.",
+      "hyp": "Caroline: The support group has made me feel accepted and given me courage to embrace myself.",
+      "rougeL": 1.0,
+      "missing_entities": [],
+      "setting": "main_cold",
+      "selection": "good"
+    },
+    {
+      "block": 2,
+      "position": 9,
+      "sentence_index": 41,
+      "ref": "Melanie: Thanks, Caroline! The event was really thought-provoking.",
+      "hyp": "Caroline: It's good to know. I'm taking care of myself. I'm taking care of myself.",
+      "rougeL": 0.07407407407407407,
+      "missing_entities": [
+        "Caroline"
+      ],
+      "setting": "main_cold",
+      "selection": "failure"
+    },
+    {
+      "block": 20,
+      "position": 2,
+      "sentence_index": 322,
+      "ref": "Melanie: Just got some new shoes, too!",
+      "hyp": "Melanie! Just got some new shoes, too!",
+      "rougeL": 1.0,
+      "missing_entities": [],
+      "setting": "tree_main_m1",
+      "selection": "good"
+    },
+    {
+      "block": 759,
+      "position": 6,
+      "sentence_index": 12150,
+      "ref": "Dave: Definitely, Cal! Let's grab some food and I'll show you my favorite spots in the city.",
+      "hyp": "Dave: Wow! Save it for me. Save it for me.",
+      "rougeL": 0.06896551724137931,
+      "missing_entities": [
+        "Cal"
+      ],
+      "setting": "tree_main_m1",
+      "selection": "failure"
+    }
+  ]
+}

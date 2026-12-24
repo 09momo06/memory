@@ -1,0 +1,143 @@
+Looking in indexes: https://mirrors.aliyun.com/pypi/simple/
+Processing ./.wheels/torch-2.6.0+cu124-cp310-cp310-linux_x86_64.whl
+Collecting transformers<4.50,>=4.46
+  Downloading transformers-4.49.0-py3-none-any.whl (10.0 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 10.0/10.0 MB 71.5 kB/s  0:02:27
+Collecting accelerate
+  Downloading accelerate-1.15.0-py3-none-any.whl (394 kB)
+Collecting safetensors
+  Downloading safetensors-0.8.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (516 kB)
+Collecting sentencepiece
+  Downloading sentencepiece-0.2.3-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (1.7 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.7/1.7 MB 64.8 kB/s  0:00:27
+Requirement already satisfied: modelscope in ./.conda/envs/dmem_dlm/lib/python3.10/site-packages (1.40.3)
+Collecting bitsandbytes<0.47,>=0.45
+  Downloading bitsandbytes-0.46.1-py3-none-manylinux_2_24_x86_64.whl (72.9 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━╸             50.4/72.9 MB 502.9 kB/s eta 0:00:45
+  WARNING: Connection interrupted while downloading.
+  WARNING: Attempting to resume incomplete download (50.4 MB/72.9 MB, attempt 1)
+  Resuming download bitsandbytes-0.46.1-py3-none-manylinux_2_24_x86_64.whl (50.4 MB/72.9 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 72.9/72.9 MB 54.7 kB/s  0:08:05
+Collecting scipy
+  Downloading scipy-1.15.3-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (37.7 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 37.7/37.7 MB 22.4 kB/s  0:13:19
+Collecting scikit-learn
+  Downloading scikit_learn-1.7.2-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (9.7 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.7/9.7 MB 29.3 kB/s  0:06:39
+Collecting rouge-score
+  Downloading rouge_score-0.1.2.tar.gz (17 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting sacrebleu
+  Downloading sacrebleu-2.6.0-py3-none-any.whl (100 kB)
+Requirement already satisfied: matplotlib in ./.conda/envs/dmem_dlm/lib/python3.10/site-packages (3.10.9)
+Requirement already satisfied: numpy<2 in ./.conda/envs/dmem_dlm/lib/python3.10/site-packages (1.26.4)
+Collecting einops
+  Downloading einops-0.8.2-py3-none-any.whl (65 kB)
+Collecting pytest
+  Downloading pytest-9.2.0-py3-none-any.whl (411 kB)
+Requirement already satisfied: requests in ./.conda/envs/dmem_dlm/lib/python3.10/site-packages (2.34.2)
+Requirement already satisfied: setuptools<81 in ./.conda/envs/dmem_dlm/lib/python3.10/site-packages (80.10.2)
+Requirement already satisfied: filelock in ./.conda/envs/dmem_dlm/lib/python3.10/site-packages (from torch==2.6.0+cu124) (4.1.0)
+Requirement already satisfied: typing-extensions>=4.10.0 in ./.conda/envs/dmem_dlm/lib/python3.10/site-packages (from torch==2.6.0+cu124) (4.16.0)
+Requirement already satisfied: networkx in ./.conda/envs/dmem_dlm/lib/python3.10/site-packages (from torch==2.6.0+cu124) (3.4.2)
+Requirement already satisfied: jinja2 in ./.conda/envs/dmem_dlm/lib/python3.10/site-packages (from torch==2.6.0+cu124) (3.1.6)
+Requirement already satisfied: fsspec in ./.conda/envs/dmem_dlm/lib/python3.10/site-packages (from torch==2.6.0+cu124) (2026.9.0)
+Requirement already satisfied: nvidia-cuda-nvrtc-cu12==12.4.127 in ./.conda/envs/dmem_dlm/lib/python3.10/site-packages (from torch==2.6.0+cu124) (12.4.127)
+Requirement already satisfied: nvidia-cuda-runtime-cu12==12.4.127 in ./.conda/envs/dmem_dlm/lib/python3.10/site-packages (from torch==2.6.0+cu124) (12.4.127)
+Requirement already satisfied: nvidia-cuda-cupti-cu12==12.4.127 in ./.conda/envs/dmem_dlm/lib/python3.10/site-packages (from torch==2.6.0+cu124) (12.4.127)
+Requirement already satisfied: nvidia-cudnn-cu12==9.1.0.70 in ./.conda/envs/dmem_dlm/lib/python3.10/site-packages (from torch==2.6.0+cu124) (9.1.0.70)
+Requirement already satisfied: nvidia-cublas-cu12==12.4.5.8 in ./.conda/envs/dmem_dlm/lib/python3.10/site-packages (from torch==2.6.0+cu124) (12.4.5.8)
+Requirement already satisfied: nvidia-cufft-cu12==11.2.1.3 in ./.conda/envs/dmem_dlm/lib/python3.10/site-packages (from torch==2.6.0+cu124) (11.2.1.3)
+Requirement already satisfied: nvidia-curand-cu12==10.3.5.147 in ./.conda/envs/dmem_dlm/lib/python3.10/site-packages (from torch==2.6.0+cu124) (10.3.5.147)
+Requirement already satisfied: nvidia-cusolver-cu12==11.6.1.9 in ./.conda/envs/dmem_dlm/lib/python3.10/site-packages (from torch==2.6.0+cu124) (11.6.1.9)
+Requirement already satisfied: nvidia-cusparse-cu12==12.3.1.170 in ./.conda/envs/dmem_dlm/lib/python3.10/site-packages (from torch==2.6.0+cu124) (12.3.1.170)
+Requirement already satisfied: nvidia-cusparselt-cu12==0.6.2 in ./.conda/envs/dmem_dlm/lib/python3.10/site-packages (from torch==2.6.0+cu124) (0.6.2)
+Requirement already satisfied: nvidia-nccl-cu12==2.21.5 in ./.conda/envs/dmem_dlm/lib/python3.10/site-packages (from torch==2.6.0+cu124) (2.21.5)
+Requirement already satisfied: nvidia-nvtx-cu12==12.4.127 in ./.conda/envs/dmem_dlm/lib/python3.10/site-packages (from torch==2.6.0+cu124) (12.4.127)
+Requirement already satisfied: nvidia-nvjitlink-cu12==12.4.127 in ./.conda/envs/dmem_dlm/lib/python3.10/site-packages (from torch==2.6.0+cu124) (12.4.127)
+Requirement already satisfied: triton==3.2.0 in ./.conda/envs/dmem_dlm/lib/python3.10/site-packages (from torch==2.6.0+cu124) (3.2.0)
+Requirement already satisfied: sympy==1.13.1 in ./.conda/envs/dmem_dlm/lib/python3.10/site-packages (from torch==2.6.0+cu124) (1.13.1)
+Requirement already satisfied: mpmath<1.4,>=1.1.0 in ./.conda/envs/dmem_dlm/lib/python3.10/site-packages (from sympy==1.13.1->torch==2.6.0+cu124) (1.3.0)
+Collecting huggingface-hub<1.0,>=0.26.0 (from transformers<4.50,>=4.46)
+  Downloading huggingface_hub-0.36.2-py3-none-any.whl (566 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 566.4/566.4 kB 36.9 kB/s  0:00:15
+Requirement already satisfied: packaging>=20.0 in ./.conda/envs/dmem_dlm/lib/python3.10/site-packages (from transformers<4.50,>=4.46) (24.2)
+Requirement already satisfied: pyyaml>=5.1 in ./.conda/envs/dmem_dlm/lib/python3.10/site-packages (from transformers<4.50,>=4.46) (6.0.5)
+Requirement already satisfied: regex!=2019.12.17 in ./.conda/envs/dmem_dlm/lib/python3.10/site-packages (from transformers<4.50,>=4.46) (2026.9.29)
+Collecting tokenizers<0.22,>=0.21 (from transformers<4.50,>=4.46)
+  Downloading tokenizers-0.21.4-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (3.1 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.1/3.1 MB 40.0 kB/s  0:01:20
+Requirement already satisfied: tqdm>=4.27 in ./.conda/envs/dmem_dlm/lib/python3.10/site-packages (from transformers<4.50,>=4.46) (4.70.1)
+Collecting hf-xet<2.0.0,>=1.1.3 (from huggingface-hub<1.0,>=0.26.0->transformers<4.50,>=4.46)
+  Downloading hf_xet-1.8.2-cp38-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (4.4 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.4/4.4 MB 42.0 kB/s  0:01:38
+Collecting psutil (from accelerate)
+  Downloading psutil-7.2.2-cp36-abi3-manylinux2010_x86_64.manylinux_2_12_x86_64.manylinux_2_28_x86_64.whl (155 kB)
+Requirement already satisfied: modelscope-hub>=0.7.0 in ./.conda/envs/dmem_dlm/lib/python3.10/site-packages (from modelscope) (0.7.3)
+Requirement already satisfied: urllib3>=1.26 in ./.conda/envs/dmem_dlm/lib/python3.10/site-packages (from modelscope) (2.8.0)
+Requirement already satisfied: joblib>=1.2.0 in ./.conda/envs/dmem_dlm/lib/python3.10/site-packages (from scikit-learn) (1.6.0)
+Collecting threadpoolctl>=3.1.0 (from scikit-learn)
+  Downloading threadpoolctl-3.8.0-py3-none-any.whl (32 kB)
+Collecting absl-py (from rouge-score)
+  Downloading absl_py-2.5.1-py3-none-any.whl (137 kB)
+Collecting nltk (from rouge-score)
+  Downloading nltk-3.10.4-py3-none-any.whl (1.7 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.7/1.7 MB 50.0 kB/s  0:00:35
+Requirement already satisfied: six>=1.14.0 in ./.conda/envs/dmem_dlm/lib/python3.10/site-packages (from rouge-score) (1.17.0)
+Collecting portalocker (from sacrebleu)
+  Downloading portalocker-4.4.2-py3-none-any.whl (129 kB)
+Collecting tabulate>=0.8.9 (from sacrebleu)
+  Downloading tabulate-0.10.0-py3-none-any.whl (39 kB)
+Collecting colorama (from sacrebleu)
+  Downloading colorama-0.4.6-py2.py3-none-any.whl (25 kB)
+Collecting lxml (from sacrebleu)
+  Downloading lxml-6.2.1-cp310-cp310-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl (5.3 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.3/5.3 MB 41.9 kB/s  0:02:21
+Requirement already satisfied: contourpy>=1.0.1 in ./.conda/envs/dmem_dlm/lib/python3.10/site-packages (from matplotlib) (1.3.2)
+Requirement already satisfied: cycler>=0.10 in ./.conda/envs/dmem_dlm/lib/python3.10/site-packages (from matplotlib) (0.12.1)
+Requirement already satisfied: fonttools>=4.22.0 in ./.conda/envs/dmem_dlm/lib/python3.10/site-packages (from matplotlib) (4.65.0)
+Requirement already satisfied: kiwisolver>=1.3.1 in ./.conda/envs/dmem_dlm/lib/python3.10/site-packages (from matplotlib) (1.5.1)
+Requirement already satisfied: pillow>=8 in ./.conda/envs/dmem_dlm/lib/python3.10/site-packages (from matplotlib) (12.3.0)
+Requirement already satisfied: pyparsing>=3 in ./.conda/envs/dmem_dlm/lib/python3.10/site-packages (from matplotlib) (3.3.3)
+Requirement already satisfied: python-dateutil>=2.7 in ./.conda/envs/dmem_dlm/lib/python3.10/site-packages (from matplotlib) (3.0.0)
+Collecting exceptiongroup>=1 (from pytest)
+  Downloading exceptiongroup-1.3.2-py3-none-any.whl (16 kB)
+Collecting iniconfig>=2 (from pytest)
+  Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+Collecting pluggy<2,>=1.6 (from pytest)
+  Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+Collecting pygments>=2.15 (from pytest)
+  Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 45.1 kB/s  0:00:27
+Collecting tomli>=2 (from pytest)
+  Downloading tomli-2.5.0-py3-none-any.whl (14 kB)
+Requirement already satisfied: charset_normalizer<4,>=2 in ./.conda/envs/dmem_dlm/lib/python3.10/site-packages (from requests) (3.5.3)
+Requirement already satisfied: idna<4,>=2.5 in ./.conda/envs/dmem_dlm/lib/python3.10/site-packages (from requests) (3.22)
+Requirement already satisfied: certifi>=2023.5.7 in ./.conda/envs/dmem_dlm/lib/python3.10/site-packages (from requests) (2026.11.20)
+Collecting cloudpickle>=3.0 (from joblib>=1.2.0->scikit-learn)
+  Downloading cloudpickle-3.1.3-py3-none-any.whl (22 kB)
+Requirement already satisfied: cryptography>=41 in ./.conda/envs/dmem_dlm/lib/python3.10/site-packages (from modelscope-hub>=0.7.0->modelscope) (51.0.1)
+Requirement already satisfied: cffi>=2.0.0 in ./.conda/envs/dmem_dlm/lib/python3.10/site-packages (from cryptography>=41->modelscope-hub>=0.7.0->modelscope) (2.1.1)
+Requirement already satisfied: pycparser in ./.conda/envs/dmem_dlm/lib/python3.10/site-packages (from cffi>=2.0.0->cryptography>=41->modelscope-hub>=0.7.0->modelscope) (3.11)
+Collecting tzdata (from python-dateutil>=2.7->matplotlib)
+  Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+Requirement already satisfied: MarkupSafe>=2.0 in ./.conda/envs/dmem_dlm/lib/python3.10/site-packages (from jinja2->torch==2.6.0+cu124) (3.0.4)
+Collecting defusedxml (from nltk->rouge-score)
+  Downloading defusedxml-0.7.1-py2.py3-none-any.whl (25 kB)
+Collecting click (from nltk->rouge-score)
+  Downloading click-8.5.1-py3-none-any.whl (126 kB)
+torch is already installed with the same version as the provided wheel. Use --force-reinstall to force an installation of the wheel.
+Building wheels for collected packages: rouge-score
+  Building wheel for rouge-score (pyproject.toml): started
+  Building wheel for rouge-score (pyproject.toml): finished with status 'done'
+  Created wheel for rouge-score: filename=rouge_score-0.1.2-py3-none-any.whl size=24985 sha256=a0f89668c01e4e6e83d9779b5c5e4a76b7a7e32c7bd6795587317106c5694ac1
+  Stored in directory: /mnt/disk2/lj/dmem/.cache/models/pip/wheels/34/b7/41/93397a95011916b5981383014a1f6552adfd67b5fa050ed0ad
+Successfully built rouge-score
+Installing collected packages: tzdata, tomli, threadpoolctl, tabulate, sentencepiece, scipy, safetensors, pygments, psutil, portalocker, pluggy, lxml, iniconfig, hf-xet, exceptiongroup, einops, defusedxml, colorama, cloudpickle, click, absl-py, sacrebleu, pytest, huggingface-hub, tokenizers, scikit-learn, nltk, transformers, rouge-score, bitsandbytes, accelerate
+
+Successfully installed absl-py-2.5.1 accelerate-1.15.0 bitsandbytes-0.46.1 click-8.5.1 cloudpickle-3.1.3 colorama-0.4.6 defusedxml-0.7.1 einops-0.8.2 exceptiongroup-1.3.2 hf-xet-1.8.2 huggingface-hub-0.36.2 iniconfig-2.3.1 lxml-6.2.1 nltk-3.10.4 pluggy-1.7.0 portalocker-4.4.2 psutil-7.2.2 pygments-2.21.0 pytest-9.2.0 rouge-score-0.1.2 sacrebleu-2.6.0 safetensors-0.8.0 scikit-learn-1.7.2 scipy-1.15.3 sentencepiece-0.2.3 tabulate-0.10.0 threadpoolctl-3.8.0 tokenizers-0.21.4 tomli-2.5.0 transformers-4.49.0 tzdata-2026.6

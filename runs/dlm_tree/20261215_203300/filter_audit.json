@@ -1,0 +1,25 @@
+{
+  "threshold": 4.5,
+  "sentences": 13536,
+  "kept": 13185,
+  "removed_rate": 0.025930851063829752,
+  "evidence": 8065,
+  "evidence_kept": 7965,
+  "retention": 0.9876007439553627,
+  "unique_retention": 0.9863842662632375,
+  "events": 3358,
+  "attempts": [
+    {
+      "threshold": 4.5,
+      "sentences": 13536,
+      "kept": 13185,
+      "removed_rate": 0.025930851063829752,
+      "evidence": 8065,
+      "evidence_kept": 7965,
+      "retention": 0.9876007439553627,
+      "unique_retention": 0.9863842662632375,
+      "events": 3358
+    }
+  ],
+  "passed": false
+}

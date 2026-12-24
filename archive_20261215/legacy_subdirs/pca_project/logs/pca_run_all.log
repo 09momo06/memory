@@ -1,0 +1,5 @@
+protected 995 files
+/home/lj/wtr/dmem/.conda/envs/dmem/lib/python3.10/site-packages/torch/nn/modules/transformer.py:385: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+{"passed": true, "finished_at": "2026-11-25T15:50:02.364460+08:00", "operators": 8, "n_blocks": 846, "n_sent": 13536, "pca_baseline_groups": 208, "pca_train_steps": 30000, "pca_consistency_err": 2.9103830456733704e-10, "protected_files_unchanged": 995, "new_code_changes_to_experiment": false, "thresholds_ignored_as_user_authorized": true, "idle_gpu_reservation": false}
+PCA ALL COMPLETE; no idle GPU reservation

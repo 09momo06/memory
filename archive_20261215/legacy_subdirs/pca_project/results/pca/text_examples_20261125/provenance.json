@@ -1,0 +1,33 @@
+{
+  "created_at": "2026-11-25T16:31:43.080474+08:00",
+  "scope": "illustrative examples, not a new full-test evaluation",
+  "selected_blocks": [
+    122,
+    146,
+    369,
+    497,
+    501,
+    665
+  ],
+  "aligned_sentences": 96,
+  "selected_sentence_indices": [
+    1954,
+    2351,
+    5919,
+    7958,
+    8017,
+    10646,
+    10654
+  ],
+  "source_prediction_files": {
+    "sonar_ceiling": "results/predictions_ceiling_allblocks.jsonl",
+    "single_none": "results/pca/predictions_pca_none.jsonl",
+    "single_cold": "results/pca/predictions_pca_cold.jsonl",
+    "chain3_none": "results/pca/text_examples_20261125/predictions_selected_none_chain_m1.jsonl",
+    "chain3_cold": "results/pca/predictions_pca_cold_chain_m1.jsonl"
+  },
+  "single_checkpoint": "ckpt/pca/single.pt",
+  "multi_checkpoint": "ckpt/pca/multi.pt",
+  "original_outputs_modified": false,
+  "additional_training": false
+}

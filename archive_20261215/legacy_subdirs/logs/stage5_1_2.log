@@ -1,0 +1,6 @@
+Preflight passed: 2.6.0+cu124 NVIDIA H800 PCIe test blocks 846
+Completed eval_none_sim
+Completed eval_main_cold
+Completed tree_none
+Completed tree_main
+Four commands completed; output validation pending.

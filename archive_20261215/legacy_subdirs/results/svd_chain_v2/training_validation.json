@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "finished_at": "2026-11-24T18:38:09.275046+08:00",
+  "completed_steps": 30000,
+  "best_step": 500,
+  "initial_mean_cos": 0.7685720920562744,
+  "best_mean_cos": 0.7853088527917862,
+  "oldest_pair_cos": 0.7489905655384064,
+  "initial_checkpoint_unchanged": true,
+  "test_split_used": false,
+  "gpu_idle_reservation": false,
+  "bs": 16,
+  "accum": 1
+}

@@ -1,0 +1,171 @@
+{
+  "passed": true,
+  "checked_at": "2026-11-17T11:08:40.912926+08:00",
+  "unit_test_passed": true,
+  "smoke_test_passed": true,
+  "actual_files_match_stage3_report": true,
+  "all_stage3_acceptance_requirements_satisfied": true,
+  "arrays": {
+    "train_x.npy": {
+      "shape": [
+        28384,
+        16,
+        1024
+      ],
+      "dtype": "float16",
+      "bytes": 930087040
+    },
+    "train_emb.npy": {
+      "shape": [
+        454144,
+        1024
+      ],
+      "dtype": "float32",
+      "bytes": 1860173952
+    },
+    "train_meta.npy": {
+      "shape": [
+        28384,
+        2
+      ],
+      "dtype": "int64",
+      "bytes": 454272
+    },
+    "valid_x.npy": {
+      "shape": [
+        806,
+        16,
+        1024
+      ],
+      "dtype": "float16",
+      "bytes": 26411136
+    },
+    "valid_emb.npy": {
+      "shape": [
+        12896,
+        1024
+      ],
+      "dtype": "float32",
+      "bytes": 52822144
+    },
+    "valid_meta.npy": {
+      "shape": [
+        806,
+        2
+      ],
+      "dtype": "int64",
+      "bytes": 13024
+    },
+    "test_x.npy": {
+      "shape": [
+        846,
+        16,
+        1024
+      ],
+      "dtype": "float16",
+      "bytes": 27721856
+    },
+    "test_emb.npy": {
+      "shape": [
+        13536,
+        1024
+      ],
+      "dtype": "float32",
+      "bytes": 55443584
+    },
+    "test_meta.npy": {
+      "shape": [
+        846,
+        2
+      ],
+      "dtype": "int64",
+      "bytes": 13664
+    },
+    "train_seg_sim_K8.npy": {
+      "shape": [
+        28384,
+        9,
+        16
+      ],
+      "dtype": "int8",
+      "bytes": 4087424
+    },
+    "valid_seg_sim_K8.npy": {
+      "shape": [
+        806,
+        9,
+        16
+      ],
+      "dtype": "int8",
+      "bytes": 116192
+    },
+    "test_seg_sim_K8.npy": {
+      "shape": [
+        846,
+        9,
+        16
+      ],
+      "dtype": "int8",
+      "bytes": 121952
+    },
+    "train_x_lv1.npy": {
+      "shape": [
+        14641,
+        16,
+        1024
+      ],
+      "dtype": "float16",
+      "bytes": 479756416
+    },
+    "train_seg_lv1.npy": {
+      "shape": [
+        14641,
+        9,
+        16
+      ],
+      "dtype": "int8",
+      "bytes": 2108432
+    },
+    "train_x_lv2.npy": {
+      "shape": [
+        14641,
+        16,
+        1024
+      ],
+      "dtype": "float16",
+      "bytes": 479756416
+    },
+    "train_seg_lv2.npy": {
+      "shape": [
+        14641,
+        9,
+        16
+      ],
+      "dtype": "int8",
+      "bytes": 2108432
+    }
+  },
+  "train_samples_by_level": [
+    28384,
+    14641,
+    14641
+  ],
+  "train_samples_total": 57666,
+  "normalized_train_mean_abs_max": 4.179592232777408e-06,
+  "normalized_train_std_error_abs_max": 1.8174535649784218e-06,
+  "std_below_one_explained_by_original_epsilon": true,
+  "training_config": {
+    "steps": 30000,
+    "bs": 256,
+    "lr": 0.0003,
+    "multilevel": true,
+    "sched": "sim",
+    "K": 8,
+    "physical_gpu": 4
+  },
+  "source_sha256": {
+    "common.py": "bae0d1c4d1030bea7caa0ca57dab88086a6031733fadacc0227a898a12f7a4bd",
+    "train.py": "f69953f216359b27ad34d258f488f141e0ffe4b9634eb439513313e11197da2a",
+    "encode.py": "268b1abf6ab0d5cb66a24b52d92cdaa6ad89cd015fec8aca8b7e322767eeed80"
+  }
+}

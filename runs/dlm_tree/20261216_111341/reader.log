@@ -1,0 +1,20 @@
+Sliding Window Attention is enabled but not implemented for `sdpa`; unexpected results may be encountered.
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:01<00:05,  1.71s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:03<00:03,  1.71s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:04<00:01,  1.29s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:05<00:00,  1.40s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:05<00:00,  1.45s/it]
+/mnt/disk2/lj/dmem/.conda/envs/dmem_dlm/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:629: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.0` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+reader 0 1974
+reader Oracle 1974
+reader 1 1974
+reader 2 1974
+reader 3 1974
+reader 4 1974
+reader 5 1974
+reader 5_k1 1974
+reader 5_k2 1974
+reader 5_k4 1974
+reader 5_d1 1974
+reader 5_d2 1974
+reader 4_d1 1974
+reader 4_d2 1974
+reader 2_d1 1974
+reader 2_d2 1974

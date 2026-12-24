@@ -1,0 +1,35 @@
+op random train (28384, 16, 1024) valid (806, 16, 1024)
+/home/lj/wtr/dmem/.conda/envs/dmem/lib/python3.10/site-packages/torch/nn/modules/transformer.py:385: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+step 0 train 0.5012 | val 0.5133 (no-restore 0.5132) 1s
+step 500 train 0.4315 | val 0.4533 (no-restore 0.5132) 41s
+step 1000 train 0.4039 | val 0.4121 (no-restore 0.5132) 81s
+step 1500 train 0.3537 | val 0.3810 (no-restore 0.5132) 122s
+step 2000 train 0.3380 | val 0.3567 (no-restore 0.5132) 162s
+step 2500 train 0.3263 | val 0.3388 (no-restore 0.5132) 202s
+step 3000 train 0.3117 | val 0.3251 (no-restore 0.5132) 242s
+step 3500 train 0.2976 | val 0.3138 (no-restore 0.5132) 283s
+step 4000 train 0.2909 | val 0.3045 (no-restore 0.5132) 323s
+step 4500 train 0.2670 | val 0.2969 (no-restore 0.5132) 363s
+step 5000 train 0.2666 | val 0.2909 (no-restore 0.5132) 403s
+step 5500 train 0.2630 | val 0.2853 (no-restore 0.5132) 443s
+step 6000 train 0.2472 | val 0.2794 (no-restore 0.5132) 483s
+step 6500 train 0.2664 | val 0.2752 (no-restore 0.5132) 524s
+step 7000 train 0.2393 | val 0.2710 (no-restore 0.5132) 564s
+step 7500 train 0.2442 | val 0.2674 (no-restore 0.5132) 604s
+step 8000 train 0.2464 | val 0.2646 (no-restore 0.5132) 645s
+step 8500 train 0.2403 | val 0.2621 (no-restore 0.5132) 685s
+step 9000 train 0.2328 | val 0.2600 (no-restore 0.5132) 725s
+step 9500 train 0.2314 | val 0.2578 (no-restore 0.5132) 765s
+step 10000 train 0.2333 | val 0.2566 (no-restore 0.5132) 806s
+step 10500 train 0.2329 | val 0.2551 (no-restore 0.5132) 846s
+step 11000 train 0.2066 | val 0.2539 (no-restore 0.5132) 886s
+step 11500 train 0.2419 | val 0.2530 (no-restore 0.5132) 926s
+step 12000 train 0.2388 | val 0.2524 (no-restore 0.5132) 966s
+step 12500 train 0.2101 | val 0.2517 (no-restore 0.5132) 1007s
+step 13000 train 0.2420 | val 0.2514 (no-restore 0.5132) 1047s
+step 13500 train 0.2148 | val 0.2510 (no-restore 0.5132) 1087s
+step 14000 train 0.2457 | val 0.2509 (no-restore 0.5132) 1128s
+step 14500 train 0.2335 | val 0.2508 (no-restore 0.5132) 1168s
+step 14999 train 0.2326 | val 0.2508 (no-restore 0.5132) 1205s
+saved best ckpt to ckpt/ops/random.pt (step 14999, val 0.2508, no-restore 0.5132, reduction 51.13%)

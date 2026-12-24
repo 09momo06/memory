@@ -1,0 +1,93 @@
+{
+  "source_raw": "data/raw/locomo10.json",
+  "source_raw_sha256": "79fa87e90f04081343b8c8debecb80a9a6842b76a7aa537dc9fdf651ea698ff4",
+  "source_sentences": "data/test_sents.json",
+  "source_sentences_sha256": "4b925b094350c4b73bcbdb98980ed80b12e0d30f8b02107f2649ae9e7e9d976d",
+  "output": "data/locomo_qa_blocks.jsonl",
+  "output_sha256": "497a85cb3b2e6d1a19050cbe6b8a8639cae990304a8184471463846aceffde1d",
+  "sentences": 13536,
+  "blocks": 846,
+  "conversations": 10,
+  "sentence_check": "exact_match",
+  "dev_convs": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "qa_total": 1986,
+  "qa_with_evidence": 1982,
+  "qa_mapped": 1974,
+  "qa_single_block": 1434,
+  "qa_with_missing_evidence": 13,
+  "per_conv": [
+    {
+      "conv": 0,
+      "sentences": 1056,
+      "blocks": 66,
+      "qa": 199
+    },
+    {
+      "conv": 1,
+      "sentences": 832,
+      "blocks": 52,
+      "qa": 105
+    },
+    {
+      "conv": 2,
+      "sentences": 1600,
+      "blocks": 100,
+      "qa": 193
+    },
+    {
+      "conv": 3,
+      "sentences": 1328,
+      "blocks": 83,
+      "qa": 260
+    },
+    {
+      "conv": 4,
+      "sentences": 1616,
+      "blocks": 101,
+      "qa": 242
+    },
+    {
+      "conv": 5,
+      "sentences": 1520,
+      "blocks": 95,
+      "qa": 158
+    },
+    {
+      "conv": 6,
+      "sentences": 1536,
+      "blocks": 96,
+      "qa": 190
+    },
+    {
+      "conv": 7,
+      "sentences": 1360,
+      "blocks": 85,
+      "qa": 239
+    },
+    {
+      "conv": 8,
+      "sentences": 1168,
+      "blocks": 73,
+      "qa": 196
+    },
+    {
+      "conv": 9,
+      "sentences": 1520,
+      "blocks": 95,
+      "qa": 204
+    }
+  ],
+  "category_counts": {
+    "1": 282,
+    "2": 321,
+    "3": 96,
+    "4": 841,
+    "5": 446
+  }
+}

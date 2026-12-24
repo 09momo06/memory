@@ -1,0 +1,2 @@
+qid,conv,category,question,answer,recall,semantic,group,prediction,f1,em,rouge_l,abstention
+sample,0,1,Which city does Bob live in?,London,1,1,sample,London.,1.0,1.0,1.0,

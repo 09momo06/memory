@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/mnt/disk2/wentr/wtr/dmem/improvements/tree_diff_v1_1/report.py", line 282, in <module>
+    report()
+  File "/mnt/disk2/wentr/wtr/dmem/improvements/tree_diff_v1_1/report.py", line 222, in report
+    '默认 q = 0.30 时训练集均值处于原规定范围，但三套数据单句块均超标。经用户授权，将训练集单句块占比 ≥ 25% 纳入调参触发条件。其余选择规则不变。仅按训练集均值离 3.1 的距离，从四档选择 q = %.2f 并固定。首次门禁结果保存在 q030_stats.json。'%selected['selected'],'']
+ValueError: unsupported format character '?' (0x7eb3) at index 60
+PASS 20261224_112747 {'test': {'main': None, 'dps': None, 'small': None, 'det': None, 'chrono': None, 'random': None, 'det_chrono': None, 'det_random': None}, 'valid': {'main': None, 'dps': None, 'small': None, 'det': None, 'chrono': None, 'random': None, 'det_chrono': None, 'det_random': None}}
+PASS 20261224_112747 {'test': {'main': None, 'dps': None, 'small': None, 'det': None, 'chrono': None, 'random': None, 'det_chrono': None, 'det_random': None}, 'valid': {'main': None, 'dps': None, 'small': None, 'det': None, 'chrono': None, 'random': None, 'det_chrono': None, 'det_random': None}}

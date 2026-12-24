@@ -1,0 +1,32 @@
+{
+  "msc_valid": {
+    "n": 200,
+    "seed": 42,
+    "injection_count": 2,
+    "content_gate": 0.6528769323869047,
+    "social_gate": 0.142286841805905,
+    "content_tokens": 5021,
+    "social_tokens": 4434,
+    "suppression_ratio": 4.588456136214627,
+    "cosine": 0.9862232542037964,
+    "mean_pool_cosine": 0.9790495181083679,
+    "gate_scale": 1.3402445316314697,
+    "gate_bias": -0.7498482465744019,
+    "baseline": "uniform mean of nonpadding frozen final hidden states"
+  },
+  "locomo": {
+    "n": 200,
+    "seed": 42,
+    "injection_count": 2,
+    "content_gate": 0.6520699341819556,
+    "social_gate": 0.13592722050841954,
+    "content_tokens": 5253,
+    "social_tokens": 4062,
+    "suppression_ratio": 4.797199058017709,
+    "cosine": 0.9814524006843567,
+    "mean_pool_cosine": 0.9744836068153382,
+    "gate_scale": 1.3402445316314697,
+    "gate_bias": -0.7498482465744019,
+    "baseline": "uniform mean of nonpadding frozen final hidden states"
+  }
+}

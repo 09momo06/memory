@@ -1,0 +1,65 @@
+[
+  {
+    "task": "env",
+    "at": 1797477744.7623386,
+    "snapshot": "0, 81068\n1, 81068\n2, 57179\n",
+    "index": 1,
+    "free_mib": 81068,
+    "mode": "bf16",
+    "gradient_checkpointing": true
+  },
+  {
+    "task": "probe",
+    "at": 1797477778.6870768,
+    "snapshot": "0, 81068\n1, 81068\n2, 56455\n",
+    "index": 1,
+    "free_mib": 81068,
+    "mode": "bf16",
+    "gradient_checkpointing": true
+  },
+  {
+    "task": "train",
+    "at": 1797477895.1114202,
+    "snapshot": "0, 81068\n1, 81068\n2, 57181\n",
+    "index": 1,
+    "free_mib": 81068,
+    "mode": "bf16",
+    "gradient_checkpointing": true
+  },
+  {
+    "task": "static",
+    "at": 1797483341.2142007,
+    "snapshot": "0, 81068\n1, 81068\n2, 57393\n",
+    "index": 1,
+    "free_mib": 81068,
+    "mode": "bf16",
+    "gradient_checkpointing": true
+  },
+  {
+    "task": "reader",
+    "at": 1797485148.8617961,
+    "snapshot": "0, 81068\n1, 81068\n2, 57215\n",
+    "index": 1,
+    "free_mib": 81068,
+    "mode": "bf16",
+    "gradient_checkpointing": true
+  },
+  {
+    "task": "stream",
+    "at": 1797485998.2216084,
+    "snapshot": "0, 81068\n1, 81068\n2, 57123\n",
+    "index": 1,
+    "free_mib": 81068,
+    "mode": "bf16",
+    "gradient_checkpointing": true
+  },
+  {
+    "task": "stream_reader",
+    "at": 1797486333.446583,
+    "snapshot": "0, 81068\n1, 81068\n2, 57371\n",
+    "index": 1,
+    "free_mib": 81068,
+    "mode": "bf16",
+    "gradient_checkpointing": true
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "identical_base_leaf_tensors": true,
+  "questions": 1974,
+  "mean_end_tokens": 0,
+  "groups": [
+    "3",
+    "4",
+    "5"
+  ]
+}

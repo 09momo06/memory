@@ -1,0 +1,40 @@
+{
+  "passed": true,
+  "operators": {
+    "merge_adj": {
+      "strict_load": true,
+      "levels": 0,
+      "weights_finite": true
+    },
+    "merge_fixed": {
+      "strict_load": true,
+      "levels": 0,
+      "weights_finite": true
+    },
+    "merge_global": {
+      "strict_load": true,
+      "levels": 0,
+      "weights_finite": true
+    },
+    "dct": {
+      "strict_load": true,
+      "levels": 0,
+      "weights_finite": true
+    },
+    "random": {
+      "strict_load": true,
+      "levels": 0,
+      "weights_finite": true
+    },
+    "select_fl": {
+      "strict_load": true,
+      "levels": 0,
+      "weights_finite": true
+    },
+    "svd": {
+      "strict_load": true,
+      "levels": 0,
+      "weights_finite": true
+    }
+  }
+}

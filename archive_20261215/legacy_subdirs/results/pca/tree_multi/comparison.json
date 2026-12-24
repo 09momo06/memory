@@ -1,0 +1,357 @@
+{
+  "operators": {
+    "merge_adj": {
+      "none": {
+        "single": {
+          "mean_cos": 0.829775,
+          "mean_top1": 0.4834
+        },
+        "balanced": {
+          "mean_cos": 0.7001,
+          "mean_top1": 0.224
+        },
+        "chain": {
+          "mean_cos": 0.6895,
+          "mean_top1": 0.2292
+        }
+      },
+      "cold": {
+        "single": {
+          "mean_cos": 0.82695,
+          "mean_top1": 0.5153
+        },
+        "balanced": {
+          "mean_cos": 0.6918000000000001,
+          "mean_top1": 0.2394
+        },
+        "chain": {
+          "mean_cos": 0.6814250000000001,
+          "mean_top1": 0.2433
+        }
+      }
+    },
+    "merge_fixed": {
+      "none": {
+        "single": {
+          "mean_cos": 0.82535,
+          "mean_top1": 0.4944
+        },
+        "balanced": {
+          "mean_cos": 0.7157999999999999,
+          "mean_top1": 0.2364
+        },
+        "chain": {
+          "mean_cos": 0.711325,
+          "mean_top1": 0.2233
+        }
+      },
+      "cold": {
+        "single": {
+          "mean_cos": 0.8304,
+          "mean_top1": 0.6447
+        },
+        "balanced": {
+          "mean_cos": 0.7033499999999999,
+          "mean_top1": 0.2487
+        },
+        "chain": {
+          "mean_cos": 0.7017,
+          "mean_top1": 0.2629
+        }
+      }
+    },
+    "merge_global": {
+      "none": {
+        "single": {
+          "mean_cos": 0.84975,
+          "mean_top1": 0.4786
+        },
+        "balanced": {
+          "mean_cos": 0.71635,
+          "mean_top1": 0.2209
+        },
+        "chain": {
+          "mean_cos": 0.6986,
+          "mean_top1": 0.2293
+        }
+      },
+      "cold": {
+        "single": {
+          "mean_cos": 0.8506750000000001,
+          "mean_top1": 0.5008
+        },
+        "balanced": {
+          "mean_cos": 0.71415,
+          "mean_top1": 0.2309
+        },
+        "chain": {
+          "mean_cos": 0.6987749999999999,
+          "mean_top1": 0.2375
+        }
+      }
+    },
+    "dct": {
+      "none": {
+        "single": {
+          "mean_cos": 0.82675,
+          "mean_top1": 0.9009
+        },
+        "balanced": {
+          "mean_cos": 0.6603,
+          "mean_top1": 0.4123
+        },
+        "chain": {
+          "mean_cos": 0.6596249999999999,
+          "mean_top1": 0.4257
+        }
+      },
+      "cold": {
+        "single": {
+          "mean_cos": 0.86765,
+          "mean_top1": 0.974
+        },
+        "balanced": {
+          "mean_cos": 0.66015,
+          "mean_top1": 0.4641
+        },
+        "chain": {
+          "mean_cos": 0.656225,
+          "mean_top1": 0.4701
+        }
+      }
+    },
+    "random": {
+      "none": {
+        "single": {
+          "mean_cos": 0.7434749999999999,
+          "mean_top1": 0.8636
+        },
+        "balanced": {
+          "mean_cos": 0.6188250000000001,
+          "mean_top1": 0.4654
+        },
+        "chain": {
+          "mean_cos": 0.6125750000000001,
+          "mean_top1": 0.3911
+        }
+      },
+      "cold": {
+        "single": {
+          "mean_cos": 0.8383999999999999,
+          "mean_top1": 0.9404
+        },
+        "balanced": {
+          "mean_cos": 0.661175,
+          "mean_top1": 0.476
+        },
+        "chain": {
+          "mean_cos": 0.649525,
+          "mean_top1": 0.4071
+        }
+      }
+    },
+    "select_fl": {
+      "none": {
+        "single": {
+          "mean_cos": 0.728025,
+          "mean_top1": 0.4974
+        },
+        "balanced": {
+          "mean_cos": 0.589975,
+          "mean_top1": 0.2492
+        },
+        "chain": {
+          "mean_cos": 0.590025,
+          "mean_top1": 0.2487
+        }
+      },
+      "cold": {
+        "single": {
+          "mean_cos": 0.7705250000000001,
+          "mean_top1": 0.5004
+        },
+        "balanced": {
+          "mean_cos": 0.636675,
+          "mean_top1": 0.2517
+        },
+        "chain": {
+          "mean_cos": 0.6318250000000001,
+          "mean_top1": 0.251
+        }
+      }
+    },
+    "svd": {
+      "none": {
+        "single": {
+          "mean_cos": 0.8860250000000001,
+          "mean_top1": 0.9005
+        },
+        "balanced": {
+          "mean_cos": 0.7966249999999999,
+          "mean_top1": 0.6345
+        },
+        "chain": {
+          "mean_cos": 0.79115,
+          "mean_top1": 0.5699
+        }
+      },
+      "cold": {
+        "single": {
+          "mean_cos": 0.9152499999999999,
+          "mean_top1": 0.9652
+        },
+        "balanced": {
+          "mean_cos": 0.7951,
+          "mean_top1": 0.6855
+        },
+        "chain": {
+          "mean_cos": 0.7880499999999999,
+          "mean_top1": 0.6105
+        }
+      }
+    },
+    "pca": {
+      "none": {
+        "single": {
+          "mean_cos": 0.945875,
+          "mean_top1": 0.9926
+        },
+        "balanced": {
+          "mean_cos": 0.8648499999999999,
+          "mean_top1": 0.992
+        },
+        "chain": {
+          "mean_cos": 0.8428749999999999,
+          "mean_top1": 0.9881
+        }
+      },
+      "cold": {
+        "single": {
+          "mean_cos": 0.949775,
+          "mean_top1": 0.9926
+        },
+        "balanced": {
+          "mean_cos": 0.879775,
+          "mean_top1": 0.9922
+        },
+        "chain": {
+          "mean_cos": 0.8565750000000001,
+          "mean_top1": 0.988
+        }
+      }
+    }
+  },
+  "pca": {
+    "structures": {
+      "single": {
+        "none_mean_cos": 0.945875,
+        "cold_mean_cos": 0.949775,
+        "none_mean_top1": 0.9926,
+        "cold_mean_top1": 0.9926
+      },
+      "balanced": {
+        "none_mean_cos": 0.8648499999999999,
+        "cold_mean_cos": 0.879775,
+        "none_mean_top1": 0.992,
+        "cold_mean_top1": 0.9922
+      },
+      "chain": {
+        "none_mean_cos": 0.8428749999999999,
+        "cold_mean_cos": 0.8565750000000001,
+        "none_mean_top1": 0.9881,
+        "cold_mean_top1": 0.988
+      }
+    },
+    "chain": {
+      "m1": {
+        "times_compressed": 3,
+        "none_cos": 0.7801,
+        "cold_cos": 0.7873,
+        "none_top1": 0.9832,
+        "cold_top1": 0.982
+      },
+      "m2": {
+        "times_compressed": 3,
+        "none_cos": 0.7817,
+        "cold_cos": 0.7991,
+        "none_top1": 0.9847,
+        "cold_top1": 0.9856
+      },
+      "m3": {
+        "times_compressed": 2,
+        "none_cos": 0.8636,
+        "cold_cos": 0.8899,
+        "none_top1": 0.9904,
+        "cold_top1": 0.9904
+      },
+      "m4": {
+        "times_compressed": 1,
+        "none_cos": 0.9461,
+        "cold_cos": 0.95,
+        "none_top1": 0.994,
+        "cold_top1": 0.994
+      }
+    },
+    "top1_by_times_compressed": {
+      "none": {
+        "1": 0.9929,
+        "2": 0.9917,
+        "3": 0.9839
+      },
+      "cold": {
+        "1": 0.9929,
+        "2": 0.9918,
+        "3": 0.9838
+      }
+    },
+    "decoded": {
+      "m1": {
+        "name": "pca_cold_chain_m1",
+        "n_sent": 3328,
+        "BLEU4": 24.24,
+        "ROUGE_L": 57.38,
+        "chrF": 44.43,
+        "num_recall": 0.0,
+        "n_num": 21,
+        "name_recall": 0.1897,
+        "n_name": 738,
+        "speaker_acc": 0.6977,
+        "speaker_format": 0.0069,
+        "speaker_missing": 0.0664,
+        "speaker_swap": 0.0433,
+        "speaker_other": 0.1857,
+        "n_speaker_swap": 144
+      },
+      "m4": {
+        "name": "pca_cold_chain_m4",
+        "n_sent": 3328,
+        "BLEU4": 72.82,
+        "ROUGE_L": 89.95,
+        "chrF": 84.4,
+        "num_recall": 0.8333,
+        "n_num": 18,
+        "name_recall": 0.9135,
+        "n_name": 740,
+        "speaker_acc": 0.8266,
+        "speaker_format": 0.0033,
+        "speaker_missing": 0.1199,
+        "speaker_swap": 0.0135,
+        "speaker_other": 0.0367,
+        "n_speaker_swap": 45
+      }
+    }
+  },
+  "training": {
+    "passed": true,
+    "steps": 30000,
+    "bs": 256,
+    "lr": 0.0003,
+    "best_logged_step": 29500,
+    "step_indexing": "zero-based original log",
+    "best_val": 0.3469454050064087,
+    "no_restore_val": 0.4432966411113739,
+    "reduction_percent": 21.735160425174058,
+    "final_line": "saved best ckpt to ckpt/pca/multi.pt (val 0.3469, no-restore 0.4433, reduction 21.74%)"
+  },
+  "query_groups": 208
+}

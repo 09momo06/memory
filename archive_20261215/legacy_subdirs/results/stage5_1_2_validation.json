@@ -1,0 +1,83 @@
+{
+  "passed": true,
+  "timestamp": "2026-11-17T11:35:46.912994+08:00",
+  "steps": [
+    "5.1",
+    "5.2"
+  ],
+  "test_blocks": 846,
+  "test_sentence_pool": 13536,
+  "tree_groups": 208,
+  "e1": {
+    "none_cos": 0.8297,
+    "main_cos": 0.8283,
+    "cos_change": -0.0014,
+    "none_top1": 0.4834,
+    "main_top1": 0.5146,
+    "top1_gain_percentage_points": 3.12
+  },
+  "e2": {
+    "trajectory_length": 8,
+    "top1": [
+      0.4883,
+      0.4903,
+      0.494,
+      0.4973,
+      0.5004,
+      0.5059,
+      0.5115,
+      0.5146
+    ],
+    "top1_monotonic_nondecreasing": true
+  },
+  "e3": {
+    "single": {
+      "none_top1_mean": 0.483425,
+      "main_top1_mean": 0.51455,
+      "top1_gain_percentage_points": 3.1125
+    },
+    "balanced": {
+      "none_top1_mean": 0.2329,
+      "main_top1_mean": 0.24865,
+      "top1_gain_percentage_points": 1.575
+    },
+    "chain": {
+      "none_top1_mean": 0.235875,
+      "main_top1_mean": 0.250375,
+      "top1_gain_percentage_points": 1.45
+    }
+  },
+  "chain_main_m1_top1": 0.1463,
+  "chain_main_m4_top1": 0.5177,
+  "chain_main_m4_minus_m1_percentage_points": 37.14,
+  "validated_json_files": [
+    "e1_none_sim.json",
+    "e1_main_cold.json",
+    "e3_none.json",
+    "e3_main.json"
+  ],
+  "validated_tensor_files": [
+    "restored_none_sim.pt",
+    "restored_main_cold.pt",
+    "restored_tree_none_m1.pt",
+    "restored_tree_none_m2.pt",
+    "restored_tree_none_m3.pt",
+    "restored_tree_none_m4.pt",
+    "restored_tree_main_m1.pt",
+    "restored_tree_main_m2.pt",
+    "restored_tree_main_m3.pt",
+    "restored_tree_main_m4.pt"
+  ],
+  "checks": [
+    "required outputs exist",
+    "expected block and group counts",
+    "finite metrics and tensors",
+    "eight trajectory entries and final-score agreement",
+    "same uncompressed baseline",
+    "four same-conversation consecutive leaves",
+    "matching baseline/main groups"
+  ],
+  "experiment_source_changes": false,
+  "text_decode_executed": false,
+  "pooling_control_executed": false
+}

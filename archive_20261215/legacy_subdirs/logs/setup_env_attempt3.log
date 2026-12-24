@@ -1,0 +1,165 @@
+conda 环境 dmem 已存在，直接使用（如需重建：conda env remove -n dmem）
+Requirement already satisfied: pip in ./.conda/envs/dmem/lib/python3.10/site-packages (26.3)
+Downloading nvidia_cuda_nvrtc_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl: resume 0.0 MB, attempt 1
+SHA256 verified: nvidia_cuda_nvrtc_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl
+Downloading nvidia_cuda_runtime_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl: resume 0.0 MB, attempt 1
+SHA256 verified: nvidia_cuda_runtime_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl
+Downloading nvidia_cuda_cupti_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl: resume 0.0 MB, attempt 1
+SHA256 verified: nvidia_cuda_cupti_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl
+Downloading nvidia_cudnn_cu12-9.1.0.70-py3-none-manylinux2014_x86_64.whl: resume 0.0 MB, attempt 1
+nvidia_cudnn_cu12-9.1.0.70-py3-none-manylinux2014_x86_64.whl: 33.6/664.8 MB
+nvidia_cudnn_cu12-9.1.0.70-py3-none-manylinux2014_x86_64.whl: 67.1/664.8 MB
+nvidia_cudnn_cu12-9.1.0.70-py3-none-manylinux2014_x86_64.whl: 100.7/664.8 MB
+nvidia_cudnn_cu12-9.1.0.70-py3-none-manylinux2014_x86_64.whl: 134.2/664.8 MB
+nvidia_cudnn_cu12-9.1.0.70-py3-none-manylinux2014_x86_64.whl: 167.8/664.8 MB
+nvidia_cudnn_cu12-9.1.0.70-py3-none-manylinux2014_x86_64.whl: 201.3/664.8 MB
+nvidia_cudnn_cu12-9.1.0.70-py3-none-manylinux2014_x86_64.whl: 234.9/664.8 MB
+nvidia_cudnn_cu12-9.1.0.70-py3-none-manylinux2014_x86_64.whl: 268.4/664.8 MB
+nvidia_cudnn_cu12-9.1.0.70-py3-none-manylinux2014_x86_64.whl: 302.0/664.8 MB
+nvidia_cudnn_cu12-9.1.0.70-py3-none-manylinux2014_x86_64.whl: 335.5/664.8 MB
+nvidia_cudnn_cu12-9.1.0.70-py3-none-manylinux2014_x86_64.whl: 369.1/664.8 MB
+nvidia_cudnn_cu12-9.1.0.70-py3-none-manylinux2014_x86_64.whl: 402.7/664.8 MB
+nvidia_cudnn_cu12-9.1.0.70-py3-none-manylinux2014_x86_64.whl: 436.2/664.8 MB
+nvidia_cudnn_cu12-9.1.0.70-py3-none-manylinux2014_x86_64.whl: 469.8/664.8 MB
+nvidia_cudnn_cu12-9.1.0.70-py3-none-manylinux2014_x86_64.whl: 503.3/664.8 MB
+nvidia_cudnn_cu12-9.1.0.70-py3-none-manylinux2014_x86_64.whl: 536.9/664.8 MB
+nvidia_cudnn_cu12-9.1.0.70-py3-none-manylinux2014_x86_64.whl: 570.4/664.8 MB
+nvidia_cudnn_cu12-9.1.0.70-py3-none-manylinux2014_x86_64.whl: 604.0/664.8 MB
+nvidia_cudnn_cu12-9.1.0.70-py3-none-manylinux2014_x86_64.whl: 637.5/664.8 MB
+SHA256 verified: nvidia_cudnn_cu12-9.1.0.70-py3-none-manylinux2014_x86_64.whl
+Downloading nvidia_cublas_cu12-12.4.5.8-py3-none-manylinux2014_x86_64.whl: resume 0.0 MB, attempt 1
+nvidia_cublas_cu12-12.4.5.8-py3-none-manylinux2014_x86_64.whl: 33.6/363.4 MB
+nvidia_cublas_cu12-12.4.5.8-py3-none-manylinux2014_x86_64.whl: 67.1/363.4 MB
+nvidia_cublas_cu12-12.4.5.8-py3-none-manylinux2014_x86_64.whl: 100.7/363.4 MB
+nvidia_cublas_cu12-12.4.5.8-py3-none-manylinux2014_x86_64.whl: 134.2/363.4 MB
+nvidia_cublas_cu12-12.4.5.8-py3-none-manylinux2014_x86_64.whl: 167.8/363.4 MB
+nvidia_cublas_cu12-12.4.5.8-py3-none-manylinux2014_x86_64.whl: 201.3/363.4 MB
+nvidia_cublas_cu12-12.4.5.8-py3-none-manylinux2014_x86_64.whl: 234.9/363.4 MB
+nvidia_cublas_cu12-12.4.5.8-py3-none-manylinux2014_x86_64.whl: 268.4/363.4 MB
+nvidia_cublas_cu12-12.4.5.8-py3-none-manylinux2014_x86_64.whl: 302.0/363.4 MB
+nvidia_cublas_cu12-12.4.5.8-py3-none-manylinux2014_x86_64.whl: 335.5/363.4 MB
+SHA256 verified: nvidia_cublas_cu12-12.4.5.8-py3-none-manylinux2014_x86_64.whl
+Downloading nvidia_cufft_cu12-11.2.1.3-py3-none-manylinux2014_x86_64.whl: resume 0.0 MB, attempt 1
+nvidia_cufft_cu12-11.2.1.3-py3-none-manylinux2014_x86_64.whl: 33.6/211.5 MB
+nvidia_cufft_cu12-11.2.1.3-py3-none-manylinux2014_x86_64.whl: 67.1/211.5 MB
+nvidia_cufft_cu12-11.2.1.3-py3-none-manylinux2014_x86_64.whl: 100.7/211.5 MB
+nvidia_cufft_cu12-11.2.1.3-py3-none-manylinux2014_x86_64.whl: 134.2/211.5 MB
+nvidia_cufft_cu12-11.2.1.3-py3-none-manylinux2014_x86_64.whl: 167.8/211.5 MB
+nvidia_cufft_cu12-11.2.1.3-py3-none-manylinux2014_x86_64.whl: 201.3/211.5 MB
+SHA256 verified: nvidia_cufft_cu12-11.2.1.3-py3-none-manylinux2014_x86_64.whl
+Downloading nvidia_curand_cu12-10.3.5.147-py3-none-manylinux2014_x86_64.whl: resume 0.0 MB, attempt 1
+nvidia_curand_cu12-10.3.5.147-py3-none-manylinux2014_x86_64.whl: 33.6/56.3 MB
+SHA256 verified: nvidia_curand_cu12-10.3.5.147-py3-none-manylinux2014_x86_64.whl
+Downloading nvidia_cusolver_cu12-11.6.1.9-py3-none-manylinux2014_x86_64.whl: resume 0.0 MB, attempt 1
+nvidia_cusolver_cu12-11.6.1.9-py3-none-manylinux2014_x86_64.whl: 33.6/127.9 MB
+nvidia_cusolver_cu12-11.6.1.9-py3-none-manylinux2014_x86_64.whl: 67.1/127.9 MB
+nvidia_cusolver_cu12-11.6.1.9-py3-none-manylinux2014_x86_64.whl: 100.7/127.9 MB
+SHA256 verified: nvidia_cusolver_cu12-11.6.1.9-py3-none-manylinux2014_x86_64.whl
+Downloading nvidia_cusparse_cu12-12.3.1.170-py3-none-manylinux2014_x86_64.whl: resume 0.0 MB, attempt 1
+nvidia_cusparse_cu12-12.3.1.170-py3-none-manylinux2014_x86_64.whl: 33.6/207.5 MB
+nvidia_cusparse_cu12-12.3.1.170-py3-none-manylinux2014_x86_64.whl: 67.1/207.5 MB
+nvidia_cusparse_cu12-12.3.1.170-py3-none-manylinux2014_x86_64.whl: 100.7/207.5 MB
+nvidia_cusparse_cu12-12.3.1.170-py3-none-manylinux2014_x86_64.whl: 134.2/207.5 MB
+nvidia_cusparse_cu12-12.3.1.170-py3-none-manylinux2014_x86_64.whl: 167.8/207.5 MB
+nvidia_cusparse_cu12-12.3.1.170-py3-none-manylinux2014_x86_64.whl: 201.3/207.5 MB
+SHA256 verified: nvidia_cusparse_cu12-12.3.1.170-py3-none-manylinux2014_x86_64.whl
+Downloading nvidia_cusparselt_cu12-0.6.2-py3-none-manylinux2014_x86_64.whl: resume 0.0 MB, attempt 1
+nvidia_cusparselt_cu12-0.6.2-py3-none-manylinux2014_x86_64.whl: 33.6/150.1 MB
+nvidia_cusparselt_cu12-0.6.2-py3-none-manylinux2014_x86_64.whl: 67.1/150.1 MB
+nvidia_cusparselt_cu12-0.6.2-py3-none-manylinux2014_x86_64.whl: 100.7/150.1 MB
+nvidia_cusparselt_cu12-0.6.2-py3-none-manylinux2014_x86_64.whl: 134.2/150.1 MB
+SHA256 verified: nvidia_cusparselt_cu12-0.6.2-py3-none-manylinux2014_x86_64.whl
+Downloading nvidia_nccl_cu12-2.21.5-py3-none-manylinux2014_x86_64.whl: resume 0.0 MB, attempt 1
+nvidia_nccl_cu12-2.21.5-py3-none-manylinux2014_x86_64.whl: 33.6/188.7 MB
+nvidia_nccl_cu12-2.21.5-py3-none-manylinux2014_x86_64.whl: 67.1/188.7 MB
+nvidia_nccl_cu12-2.21.5-py3-none-manylinux2014_x86_64.whl: 100.7/188.7 MB
+nvidia_nccl_cu12-2.21.5-py3-none-manylinux2014_x86_64.whl: 134.2/188.7 MB
+nvidia_nccl_cu12-2.21.5-py3-none-manylinux2014_x86_64.whl: 167.8/188.7 MB
+SHA256 verified: nvidia_nccl_cu12-2.21.5-py3-none-manylinux2014_x86_64.whl
+Downloading nvidia_nvtx_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl: resume 0.0 MB, attempt 1
+SHA256 verified: nvidia_nvtx_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl
+Downloading nvidia_nvjitlink_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl: resume 0.0 MB, attempt 1
+SHA256 verified: nvidia_nvjitlink_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl
+Downloading triton-3.2.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: resume 0.0 MB, attempt 1
+triton-3.2.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 33.6/253.1 MB
+triton-3.2.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 67.1/253.1 MB
+triton-3.2.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 100.7/253.1 MB
+triton-3.2.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 134.2/253.1 MB
+triton-3.2.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 167.8/253.1 MB
+triton-3.2.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 201.3/253.1 MB
+triton-3.2.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 234.9/253.1 MB
+SHA256 verified: triton-3.2.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
+Downloading torch-2.6.0+cu124-cp310-cp310-linux_x86_64.whl: resume 0.0 MB, attempt 1
+torch-2.6.0+cu124-cp310-cp310-linux_x86_64.whl: 33.6/768.4 MB
+torch-2.6.0+cu124-cp310-cp310-linux_x86_64.whl: 67.1/768.4 MB
+torch-2.6.0+cu124-cp310-cp310-linux_x86_64.whl: 100.7/768.4 MB
+torch-2.6.0+cu124-cp310-cp310-linux_x86_64.whl: 134.2/768.4 MB
+torch-2.6.0+cu124-cp310-cp310-linux_x86_64.whl: 167.8/768.4 MB
+torch-2.6.0+cu124-cp310-cp310-linux_x86_64.whl: 201.3/768.4 MB
+torch-2.6.0+cu124-cp310-cp310-linux_x86_64.whl: 234.9/768.4 MB
+torch-2.6.0+cu124-cp310-cp310-linux_x86_64.whl: 268.4/768.4 MB
+torch-2.6.0+cu124-cp310-cp310-linux_x86_64.whl: 302.0/768.4 MB
+torch-2.6.0+cu124-cp310-cp310-linux_x86_64.whl: 335.5/768.4 MB
+torch-2.6.0+cu124-cp310-cp310-linux_x86_64.whl: 369.1/768.4 MB
+torch-2.6.0+cu124-cp310-cp310-linux_x86_64.whl: 402.7/768.4 MB
+torch-2.6.0+cu124-cp310-cp310-linux_x86_64.whl: 436.2/768.4 MB
+torch-2.6.0+cu124-cp310-cp310-linux_x86_64.whl: 469.8/768.4 MB
+torch-2.6.0+cu124-cp310-cp310-linux_x86_64.whl: 503.3/768.4 MB
+torch-2.6.0+cu124-cp310-cp310-linux_x86_64.whl: 536.9/768.4 MB
+torch-2.6.0+cu124-cp310-cp310-linux_x86_64.whl: 570.4/768.4 MB
+torch-2.6.0+cu124-cp310-cp310-linux_x86_64.whl: 604.0/768.4 MB
+torch-2.6.0+cu124-cp310-cp310-linux_x86_64.whl: 637.5/768.4 MB
+torch-2.6.0+cu124-cp310-cp310-linux_x86_64.whl: 671.1/768.4 MB
+torch-2.6.0+cu124-cp310-cp310-linux_x86_64.whl: 704.6/768.4 MB
+torch-2.6.0+cu124-cp310-cp310-linux_x86_64.whl: 738.2/768.4 MB
+SHA256 verified: torch-2.6.0+cu124-cp310-cp310-linux_x86_64.whl
+Downloading torchaudio-2.6.0+cu124-cp310-cp310-linux_x86_64.whl: resume 0.0 MB, attempt 1
+SHA256 verified: torchaudio-2.6.0+cu124-cp310-cp310-linux_x86_64.whl
+All official CUDA wheels cached and verified.
+Processing ./.wheels/nvidia_cublas_cu12-12.4.5.8-py3-none-manylinux2014_x86_64.whl
+Processing ./.wheels/nvidia_cuda_cupti_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl
+Processing ./.wheels/nvidia_cuda_nvrtc_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl
+Processing ./.wheels/nvidia_cuda_runtime_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl
+Processing ./.wheels/nvidia_cudnn_cu12-9.1.0.70-py3-none-manylinux2014_x86_64.whl
+Processing ./.wheels/nvidia_cufft_cu12-11.2.1.3-py3-none-manylinux2014_x86_64.whl
+Processing ./.wheels/nvidia_curand_cu12-10.3.5.147-py3-none-manylinux2014_x86_64.whl
+Processing ./.wheels/nvidia_cusolver_cu12-11.6.1.9-py3-none-manylinux2014_x86_64.whl
+Processing ./.wheels/nvidia_cusparse_cu12-12.3.1.170-py3-none-manylinux2014_x86_64.whl
+Processing ./.wheels/nvidia_cusparselt_cu12-0.6.2-py3-none-manylinux2014_x86_64.whl
+Processing ./.wheels/nvidia_nccl_cu12-2.21.5-py3-none-manylinux2014_x86_64.whl
+Processing ./.wheels/nvidia_nvjitlink_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl
+Processing ./.wheels/nvidia_nvtx_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl
+Processing ./.wheels/torch-2.6.0+cu124-cp310-cp310-linux_x86_64.whl
+Processing ./.wheels/torchaudio-2.6.0+cu124-cp310-cp310-linux_x86_64.whl
+Processing ./.wheels/triton-3.2.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
+Collecting filelock (from torch==2.6.0+cu124)
+  Downloading filelock-4.1.0-py3-none-any.whl.metadata (2.0 kB)
+Collecting typing-extensions>=4.10.0 (from torch==2.6.0+cu124)
+  Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting networkx (from torch==2.6.0+cu124)
+  Downloading networkx-3.4.2-py3-none-any.whl.metadata (6.3 kB)
+Collecting jinja2 (from torch==2.6.0+cu124)
+  Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+Collecting fsspec (from torch==2.6.0+cu124)
+  Downloading fsspec-2026.9.0-py3-none-any.whl.metadata (10 kB)
+Collecting sympy==1.13.1 (from torch==2.6.0+cu124)
+  Downloading sympy-1.13.1-py3-none-any.whl.metadata (12 kB)
+Collecting mpmath<1.4,>=1.1.0 (from sympy==1.13.1->torch==2.6.0+cu124)
+  Downloading mpmath-1.3.0-py3-none-any.whl.metadata (8.6 kB)
+Collecting MarkupSafe>=2.0 (from jinja2->torch==2.6.0+cu124)
+  Downloading markupsafe-3.0.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+Downloading sympy-1.13.1-py3-none-any.whl (6.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.2/6.2 MB 32.0 MB/s  0:00:00
+Downloading mpmath-1.3.0-py3-none-any.whl (536 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 536.2/536.2 kB 27.4 MB/s  0:00:00
+Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+Downloading filelock-4.1.0-py3-none-any.whl (133 kB)
+Downloading fsspec-2026.9.0-py3-none-any.whl (221 kB)
+Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+Downloading markupsafe-3.0.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (20 kB)
+Downloading networkx-3.4.2-py3-none-any.whl (1.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.7/1.7 MB 32.1 MB/s  0:00:00
+Installing collected packages: triton, nvidia-cusparselt-cu12, mpmath, typing-extensions, sympy, nvidia-nvtx-cu12, nvidia-nvjitlink-cu12, nvidia-nccl-cu12, nvidia-curand-cu12, nvidia-cufft-cu12, nvidia-cuda-runtime-cu12, nvidia-cuda-nvrtc-cu12, nvidia-cuda-cupti-cu12, nvidia-cublas-cu12, networkx, MarkupSafe, fsspec, filelock, nvidia-cusparse-cu12, nvidia-cudnn-cu12, jinja2, nvidia-cusolver-cu12, torch, torchaudio
+ERROR: Could not install packages due to an OSError: [Errno 122] Disk quota exceeded
+
+

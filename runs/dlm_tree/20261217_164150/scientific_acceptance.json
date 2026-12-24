@@ -1,0 +1,186 @@
+{
+  "questions": {
+    "q1": false,
+    "q2": false,
+    "q3": true,
+    "q4": false,
+    "q5": true
+  },
+  "monotonic_f1": true,
+  "supplementary_order": [
+    {
+      "comparison": "4 vs 2",
+      "delta": 0.00755270618664812,
+      "passed": true
+    },
+    {
+      "comparison": "4 vs 3",
+      "delta": 0.025314270270198697,
+      "passed": true
+    },
+    {
+      "comparison": "5 vs 2",
+      "delta": 0.02660910658666539,
+      "passed": true
+    },
+    {
+      "comparison": "5 vs 3",
+      "delta": 0.04437067067021597,
+      "passed": true
+    },
+    {
+      "comparison": "2 vs 0",
+      "delta": 0.0475818338930101,
+      "passed": true
+    },
+    {
+      "comparison": "3 vs 0",
+      "delta": 0.02982026980945952,
+      "passed": true
+    }
+  ],
+  "chitchat": [
+    {
+      "split": "msc_valid",
+      "n": 200,
+      "content_gate": 0.7540471344272869,
+      "social_gate": 0.18175489533396447,
+      "suppression_ratio": 4.148703302003324,
+      "cosine": 0.7437843203544616,
+      "mean_pool_cosine": 0.9767673707008362,
+      "centered_cosine": 0.5656855893135071,
+      "gate_off_cosine": 0.733721137046814,
+      "gate_off_centered_cosine": 0.5517357730865479,
+      "centered_gate_on_minus_off": 0.013949816226959228,
+      "cosine_delta": -0.23298305034637457
+    },
+    {
+      "split": "locomo",
+      "n": 200,
+      "content_gate": 0.7615183585478295,
+      "social_gate": 0.17920640741323218,
+      "suppression_ratio": 4.249392471731459,
+      "cosine": 0.7339070987701416,
+      "mean_pool_cosine": 0.9706590890884399,
+      "centered_cosine": 0.5524901044368744,
+      "gate_off_cosine": 0.7252233862876892,
+      "gate_off_centered_cosine": 0.540593432188034,
+      "centered_gate_on_minus_off": 0.011896672248840333,
+      "cosine_delta": -0.2367519903182983
+    }
+  ],
+  "paired": [
+    {
+      "compare": "4 vs 2",
+      "category": "1–4",
+      "delta": 0.007552706186648127,
+      "ci_low": -0.00031091132600867695,
+      "ci_high": 0.017551949404383173,
+      "verdict": "区间含零"
+    },
+    {
+      "compare": "4 vs 3",
+      "category": "1–4",
+      "delta": 0.0253142702701987,
+      "ci_low": 0.016800561621211088,
+      "ci_high": 0.034122831846866444,
+      "verdict": "增益"
+    },
+    {
+      "compare": "5 vs 4",
+      "category": "1–4",
+      "delta": 0.01905640040001726,
+      "ci_low": 0.009613102477165191,
+      "ci_high": 0.028024011699440597,
+      "verdict": "增益"
+    },
+    {
+      "compare": "5 vs 4",
+      "category": 1,
+      "delta": 0.010578440114538923,
+      "ci_low": -0.006555230910821288,
+      "ci_high": 0.02737454462337632,
+      "verdict": "区间含零"
+    },
+    {
+      "compare": "5 vs 4",
+      "category": 2,
+      "delta": 0.013368150192199104,
+      "ci_low": 0.004780826030661838,
+      "ci_high": 0.02293919059148439,
+      "verdict": "增益"
+    },
+    {
+      "compare": "stream5 vs stream4",
+      "category": "1–4",
+      "delta": 0.011367556066589625,
+      "ci_low": 0.0011850838396492284,
+      "ci_high": 0.021002528692360245,
+      "verdict": "增益"
+    },
+    {
+      "compare": "stream5 vs stream4",
+      "category": 1,
+      "delta": 0.006100436796259162,
+      "ci_low": -0.006519456193275698,
+      "ci_high": 0.020909917344582613,
+      "verdict": "区间含零"
+    },
+    {
+      "compare": "stream5 vs stream4",
+      "category": 2,
+      "delta": 0.0050965700965700965,
+      "ci_low": -0.013015650727588444,
+      "ci_high": 0.024299079010876756,
+      "verdict": "区间含零"
+    },
+    {
+      "compare": "4 vs 0",
+      "category": "1–4",
+      "delta": 0.05513454007965822,
+      "ci_low": 0.04223955413695992,
+      "ci_high": 0.06847141004834406,
+      "verdict": "增益"
+    },
+    {
+      "compare": "5 vs 0",
+      "category": "1–4",
+      "delta": 0.07419094047967546,
+      "ci_low": 0.06262941570681908,
+      "ci_high": 0.08600858822138878,
+      "verdict": "增益"
+    },
+    {
+      "compare": "2 vs 0",
+      "category": "1–4",
+      "delta": 0.0475818338930101,
+      "ci_low": 0.03605049166598476,
+      "ci_high": 0.058898912054642094,
+      "verdict": "增益"
+    },
+    {
+      "compare": "3 vs 0",
+      "category": "1–4",
+      "delta": 0.029820269809459517,
+      "ci_low": 0.019471534707618518,
+      "ci_high": 0.041314732465126076,
+      "verdict": "增益"
+    },
+    {
+      "compare": "5 vs 3",
+      "category": "1–4",
+      "delta": 0.04437067067021597,
+      "ci_low": 0.039490835697274,
+      "ci_high": 0.04819248030441206,
+      "verdict": "增益"
+    },
+    {
+      "compare": "5 vs 2",
+      "category": "1–4",
+      "delta": 0.026609106586665387,
+      "ci_low": 0.015430818745262677,
+      "ci_high": 0.03886349759040593,
+      "verdict": "增益"
+    }
+  ]
+}

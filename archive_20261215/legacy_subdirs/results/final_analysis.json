@@ -1,0 +1,258 @@
+{
+  "passed": true,
+  "timestamp": "2026-11-17T11:59:46.812582+08:00",
+  "scope": {
+    "test_blocks": 846,
+    "single_sentences": 13536,
+    "tree_groups": 208,
+    "tree_leaf_sentences": 3328
+  },
+  "decode_validation": {
+    "ceiling_allblocks": {
+      "n_sent": 13536,
+      "sentence_alignment_passed": true,
+      "all_text_and_entity_metrics_recomputed": true
+    },
+    "none_sim": {
+      "n_sent": 13536,
+      "sentence_alignment_passed": true,
+      "all_text_and_entity_metrics_recomputed": true
+    },
+    "main_cold": {
+      "n_sent": 13536,
+      "sentence_alignment_passed": true,
+      "all_text_and_entity_metrics_recomputed": true
+    },
+    "tree_main_m1": {
+      "n_sent": 3328,
+      "sentence_alignment_passed": true,
+      "all_text_and_entity_metrics_recomputed": true
+    },
+    "tree_main_m4": {
+      "n_sent": 3328,
+      "sentence_alignment_passed": true,
+      "all_text_and_entity_metrics_recomputed": true
+    }
+  },
+  "e0_reference": "dec_ceiling_allblocks.json",
+  "ceiling_changes_from_previous_run": {},
+  "text_metrics": {
+    "ceiling_allblocks": {
+      "name": "ceiling_allblocks",
+      "n_sent": 13536,
+      "BLEU4": 80.72,
+      "ROUGE_L": 92.51,
+      "chrF": 89.04,
+      "num_recall": 0.9747,
+      "n_num": 79,
+      "name_recall": 0.9849,
+      "n_name": 2989,
+      "speaker_acc": 0.8376,
+      "speaker_format": 0.0013,
+      "speaker_missing": 0.1424,
+      "speaker_swap": 0.0005,
+      "speaker_other": 0.0182,
+      "n_speaker_swap": 7
+    },
+    "none_sim": {
+      "name": "none_sim",
+      "n_sent": 13536,
+      "BLEU4": 34.0,
+      "ROUGE_L": 50.51,
+      "chrF": 47.71,
+      "num_recall": 0.5696,
+      "n_num": 79,
+      "name_recall": 0.5102,
+      "n_name": 2989,
+      "speaker_acc": 0.7334,
+      "speaker_format": 0.0014,
+      "speaker_missing": 0.0707,
+      "speaker_swap": 0.1642,
+      "speaker_other": 0.0303,
+      "n_speaker_swap": 2223
+    },
+    "main_cold": {
+      "name": "main_cold",
+      "n_sent": 13536,
+      "BLEU4": 34.93,
+      "ROUGE_L": 51.36,
+      "chrF": 48.44,
+      "num_recall": 0.5823,
+      "n_num": 79,
+      "name_recall": 0.4918,
+      "n_name": 2989,
+      "speaker_acc": 0.7312,
+      "speaker_format": 0.0018,
+      "speaker_missing": 0.0734,
+      "speaker_swap": 0.163,
+      "speaker_other": 0.0307,
+      "n_speaker_swap": 2206
+    },
+    "tree_main_m1": {
+      "name": "tree_main_m1",
+      "n_sent": 3328,
+      "BLEU4": 12.03,
+      "ROUGE_L": 23.48,
+      "chrF": 23.43,
+      "num_recall": 0.3333,
+      "n_num": 21,
+      "name_recall": 0.1911,
+      "n_name": 738,
+      "speaker_acc": 0.5288,
+      "speaker_format": 0.0012,
+      "speaker_missing": 0.0373,
+      "speaker_swap": 0.3675,
+      "speaker_other": 0.0652,
+      "n_speaker_swap": 1223
+    },
+    "tree_main_m4": {
+      "name": "tree_main_m4",
+      "n_sent": 3328,
+      "BLEU4": 35.04,
+      "ROUGE_L": 51.27,
+      "chrF": 48.65,
+      "num_recall": 0.5556,
+      "n_num": 18,
+      "name_recall": 0.4973,
+      "n_name": 740,
+      "speaker_acc": 0.7392,
+      "speaker_format": 0.0027,
+      "speaker_missing": 0.0652,
+      "speaker_swap": 0.1575,
+      "speaker_other": 0.0355,
+      "n_speaker_swap": 524
+    }
+  },
+  "e1": {
+    "none_cos": 0.8297,
+    "main_cos": 0.8283,
+    "cos_change": -0.0014,
+    "none_top1": 0.4834,
+    "main_top1": 0.5146,
+    "top1_gain_percentage_points": 3.12,
+    "none_BLEU4": 34.0,
+    "main_BLEU4": 34.93,
+    "BLEU4_change": 0.93
+  },
+  "e2": {
+    "trajectory_length": 8,
+    "top1": [
+      0.4883,
+      0.4903,
+      0.494,
+      0.4973,
+      0.5004,
+      0.5059,
+      0.5115,
+      0.5146
+    ],
+    "top1_monotonic_nondecreasing": true
+  },
+  "e3": {
+    "single": {
+      "none_top1_mean": 0.483425,
+      "main_top1_mean": 0.51455,
+      "top1_gain_percentage_points": 3.1125
+    },
+    "balanced": {
+      "none_top1_mean": 0.2329,
+      "main_top1_mean": 0.24865,
+      "top1_gain_percentage_points": 1.575
+    },
+    "chain": {
+      "none_top1_mean": 0.235875,
+      "main_top1_mean": 0.250375,
+      "top1_gain_percentage_points": 1.45
+    }
+  },
+  "chain_main_m1_top1": 0.1463,
+  "chain_main_m4_top1": 0.5177,
+  "chain_main_m4_minus_m1_percentage_points": 37.14,
+  "entity_loss_overlap": {
+    "numbers": {
+      "reference_occurrences": 79,
+      "ceiling_lost": 2,
+      "main_lost": 33,
+      "lost_in_both": 2,
+      "main_lost_ceiling_kept": 31,
+      "main_kept_ceiling_lost": 0,
+      "fraction_of_main_losses_already_lost_in_ceiling": 0.06060606060606061
+    },
+    "proper_names": {
+      "reference_occurrences": 2989,
+      "ceiling_lost": 45,
+      "main_lost": 1519,
+      "lost_in_both": 42,
+      "main_lost_ceiling_kept": 1477,
+      "main_kept_ceiling_lost": 3,
+      "fraction_of_main_losses_already_lost_in_ceiling": 0.027649769585253458
+    },
+    "combined": {
+      "reference_occurrences": 3068,
+      "ceiling_lost": 47,
+      "main_lost": 1552,
+      "lost_in_both": 44,
+      "main_lost_ceiling_kept": 1508,
+      "main_kept_ceiling_lost": 3,
+      "fraction_of_main_losses_already_lost_in_ceiling": 0.028350515463917526
+    },
+    "definition": "Reference entity occurrences; original entities() extraction and case-sensitive substring hit rule, same sentence index. Overlap is measured against the uncompressed encode/decode ceiling, not a causal attribution to the encoder alone."
+  },
+  "examples": [
+    {
+      "block": 0,
+      "position": 14,
+      "sentence_index": 14,
+      "ref": "Caroline: The support group has made me feel accepted and given me courage to embrace myself.",
+      "hyp": "Caroline: The support group has made me feel accepted and given me courage to embrace myself.",
+      "rougeL": 1.0,
+      "missing_entities": [],
+      "setting": "main_cold",
+      "selection": "good"
+    },
+    {
+      "block": 2,
+      "position": 9,
+      "sentence_index": 41,
+      "ref": "Melanie: Thanks, Caroline! The event was really thought-provoking.",
+      "hyp": "Caroline: It's good to know. I'm taking care of myself. I'm taking care of myself.",
+      "rougeL": 0.07407407407407407,
+      "missing_entities": [
+        "Caroline"
+      ],
+      "setting": "main_cold",
+      "selection": "failure"
+    },
+    {
+      "block": 20,
+      "position": 2,
+      "sentence_index": 322,
+      "ref": "Melanie: Just got some new shoes, too!",
+      "hyp": "Melanie! Just got some new shoes, too!",
+      "rougeL": 1.0,
+      "missing_entities": [],
+      "setting": "tree_main_m1",
+      "selection": "good"
+    },
+    {
+      "block": 759,
+      "position": 6,
+      "sentence_index": 12150,
+      "ref": "Dave: Definitely, Cal! Let's grab some food and I'll show you my favorite spots in the city.",
+      "hyp": "Dave: Wow! Save it for me. Save it for me.",
+      "rougeL": 0.06896551724137931,
+      "missing_entities": [
+        "Cal"
+      ],
+      "setting": "tree_main_m1",
+      "selection": "failure"
+    }
+  ],
+  "source_sha256": {
+    "decode_eval.py": "5344080eb5c8383591f3e1ff847dde1862f2a5b417ed0aa682055eea4b191043",
+    "entity.py": "aa9a892775ab760350cfb7fde8f567bb731640911d2009d19222d19a4210a2e9",
+    "plot.py": "ecb42d5d3c213597666e652da3a14b6bc1324174302fdb638d120d8952cf5566",
+    "common.py": "bae0d1c4d1030bea7caa0ca57dab88086a6031733fadacc0227a898a12f7a4bd"
+  },
+  "fixed_pooling_executed": false
+}

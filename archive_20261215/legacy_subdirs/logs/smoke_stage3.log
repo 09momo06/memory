@@ -1,0 +1,42 @@
+/home/lj/wtr/dmem/.conda/envs/dmem/lib/python3.10/site-packages/torch/nn/modules/transformer.py:385: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+all ok
+train (325, 16, 1024)
+valid (56, 16, 1024)
+test (90, 16, 1024)
+train sim (325, 9, 16)
+train fixed (325, 9, 16)
+valid sim (56, 9, 16)
+valid fixed (56, 9, 16)
+test sim (90, 9, 16)
+test fixed (90, 9, 16)
+lv 1 torch.Size([200, 16, 1024])
+lv 2 torch.Size([200, 16, 1024])
+train samples 725 per level [325, 200, 200]
+/home/lj/wtr/dmem/.conda/envs/dmem/lib/python3.10/site-packages/torch/nn/modules/transformer.py:385: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+step 0 train 0.0611 (no-restore 0.0611) | val 0.0412 (no-restore 0.0412) 1s
+step 59 train 0.0439 (no-restore 0.0438) | val 0.0413 (no-restore 0.0412) 2s
+saved best ckpt to ckpt_fake/main.pt (val 0.0412, no-restore 0.0412)
+train samples 325 per level [325]
+/home/lj/wtr/dmem/.conda/envs/dmem/lib/python3.10/site-packages/torch/nn/modules/transformer.py:385: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+step 0 train 0.0706 (no-restore 0.0706) | val 0.0563 (no-restore 0.0563) 1s
+step 59 train 0.0490 (no-restore 0.0490) | val 0.0564 (no-restore 0.0563) 1s
+saved best ckpt to ckpt_fake/fixed.pt (val 0.0563, no-restore 0.0563)
+{"tag": "none_sim", "sched": "sim", "K": 8, "mode": "none", "project": false, "n": 90, "cos": 0.9724, "top1": 0.5, "x_K": [0.9724, 0.5]}
+/home/lj/wtr/dmem/.conda/envs/dmem/lib/python3.10/site-packages/torch/nn/modules/transformer.py:385: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+{"tag": "main_cold", "sched": "sim", "K": 8, "mode": "cold", "project": false, "n": 90, "cos": 0.9724, "top1": 0.5, "traj": [[0.9724, 0.4993], [0.9724, 0.4993], [0.9724, 0.4993], [0.9724, 0.4993], [0.9724, 0.4986], [0.9724, 0.4986], [0.9724, 0.5], [0.9724, 0.5]], "x_K": [0.9724, 0.5]}
+{"tag": "none_fixed", "sched": "fixed", "K": 8, "mode": "none", "project": false, "n": 90, "cos": 0.9654, "top1": 0.5, "x_K": [0.9654, 0.5]}
+/home/lj/wtr/dmem/.conda/envs/dmem/lib/python3.10/site-packages/torch/nn/modules/transformer.py:385: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+{"tag": "fixed_cold", "sched": "fixed", "K": 8, "mode": "cold", "project": false, "n": 90, "cos": 0.9654, "top1": 0.5, "traj": [[0.9654, 0.5], [0.9654, 0.5], [0.9654, 0.5], [0.9654, 0.5007], [0.9654, 0.5007], [0.9654, 0.5007], [0.9654, 0.5007], [0.9654, 0.5]], "x_K": [0.9654, 0.5]}
+{"tag": "none", "ckpt": null, "pairing": "same", "n": 15, "chain": {"m1": [0.8949, 0.15], "m2": [0.8907, 0.15], "m3": [0.9108, 0.2], "m4": [0.973, 0.5]}, "chain_depth": [3, 3, 2, 1], "balanced": {"m1": [0.9355, 0.25], "m2": [0.9314, 0.25], "m3": [0.9343, 0.2542], "m4": [0.9359, 0.2458]}, "balanced_depth": [2, 2, 2, 2], "single": {"m1": [0.9721, 0.5], "m2": [0.9723, 0.5], "m3": [0.9728, 0.5], "m4": [0.973, 0.5]}}
+/home/lj/wtr/dmem/.conda/envs/dmem/lib/python3.10/site-packages/torch/nn/modules/transformer.py:385: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+{"tag": "main", "ckpt": "ckpt_fake/main.pt", "pairing": "same", "n": 15, "chain": {"m1": [0.8949, 0.15], "m2": [0.8907, 0.15], "m3": [0.9108, 0.2], "m4": [0.973, 0.5042]}, "chain_depth": [3, 3, 2, 1], "balanced": {"m1": [0.9355, 0.2458], "m2": [0.9314, 0.25], "m3": [0.9343, 0.2542], "m4": [0.9359, 0.2458]}, "balanced_depth": [2, 2, 2, 2], "single": {"m1": [0.9721, 0.4958], "m2": [0.9723, 0.4958], "m3": [0.9728, 0.4958], "m4": [0.973, 0.5042]}}
+(['7', '10:30'], ['LGBTQ', 'May', 'Melanie'])
+{'num_recall': 0.0, 'n_num': 2, 'name_recall': 0.3333, 'n_name': 3, 'speaker_acc': 1.0}
+['Ann: Hi! I moved to Boston in 2021. Cool.']
+SMOKE TEST PASSED

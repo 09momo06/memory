@@ -1,0 +1,28 @@
+{
+  "passed": false,
+  "phase_a": 3000,
+  "actual_phase_b_steps": 0,
+  "phase_b_target": 3000,
+  "early_time_cap_triggered": false,
+  "frozen": "7111bff6fa4fa7b9e69b0575ec4ec637fd5f1d2666433d51b826bb9dc4ca6878",
+  "threshold": 0.15,
+  "one_step": 0,
+  "batch_a": 16,
+  "batch_b": 64,
+  "precision": "bf16",
+  "salient_min": 0.75,
+  "required": {
+    "nll_drop_or_salient_min": 0.15,
+    "pairwise_z_cos_exclusive_max": 0.65,
+    "rouge_l_min": 0.18,
+    "split_leaf_cos_min": 0.7,
+    "route_top2_min": 0.4
+  },
+  "elapsed_s": 2444.01274789311,
+  "nll_drop": 0.031205082364697878,
+  "salient_nll_drop": 0.045690844236504824,
+  "pairwise_z_cos": 0.020942281931638718,
+  "rouge_l": 0.022817354741196293,
+  "phase_a_pass": false,
+  "reason": "Phase A quality gate failed. Phase B not started."
+}

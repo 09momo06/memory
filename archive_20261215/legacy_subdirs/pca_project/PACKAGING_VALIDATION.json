@@ -1,0 +1,67 @@
+{
+  "passed": true,
+  "packaging_date": "2026-11-27",
+  "source_originals_unchanged": true,
+  "copied_source_files_checked": 135,
+  "standalone_pca_unit_test": "passed: all pca ok; torch part ok (CPU)",
+  "python_sources_compile": true,
+  "shell_syntax": true,
+  "cli_help_checks": 8,
+  "common_evaluator_ast_identical_to_original": true,
+  "runtime_imports_from_package": true,
+  "data_shapes": {
+    "train": [
+      28384,
+      16,
+      1024
+    ],
+    "valid": [
+      806,
+      16,
+      1024
+    ],
+    "test": [
+      846,
+      16,
+      1024
+    ]
+  },
+  "checkpoint_checks": {
+    "single": {
+      "strict_load": true,
+      "finite": true,
+      "cpu_sampling_consistency_err": 5.820766091346741e-11,
+      "levels": 0
+    },
+    "multi": {
+      "strict_load": true,
+      "finite": true,
+      "cpu_sampling_consistency_err": 4.190951585769653e-09,
+      "levels": 3
+    }
+  },
+  "aligned_prediction_rows": {
+    "results/pca/predictions_pca_cold.jsonl": 13536,
+    "results/pca/predictions_pca_cold_chain_m1.jsonl": 3328,
+    "results/pca/predictions_pca_cold_chain_m4.jsonl": 3328,
+    "results/pca/predictions_pca_none.jsonl": 13536,
+    "results/pca/root64_example_20261125/aligned_64.jsonl": 64,
+    "results/pca/root64_example_20261125/predictions_root64_cold.jsonl": 64,
+    "results/pca/root64_example_20261125/predictions_root64_none.jsonl": 64,
+    "results/pca/text_examples_20261125/aligned_examples.jsonl": 96,
+    "results/pca/text_examples_20261125/predictions_selected_none_chain_m1.jsonl": 96,
+    "results/predictions_ceiling_allblocks.jsonl": 13536
+  },
+  "other_operator_experiments_excluded": true,
+  "data_and_models_are_regular_copies": true,
+  "additional_training": false,
+  "gpu_used": false,
+  "external_runtime_dependencies": [
+    "Python/third-party packages",
+    "SONAR pretrained weights for decode"
+  ],
+  "notes": [
+    "Historical PCA source/results copied; PCA-only docs and run helper added.",
+    "Packaged data/models are independent of the old project; env.sh may reuse installed environment/cache."
+  ]
+}

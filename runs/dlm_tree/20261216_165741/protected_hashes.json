@@ -1,0 +1,7 @@
+{
+  "data/test_sents.json": "4b925b094350c4b73bcbdb98980ed80b12e0d30f8b02107f2649ae9e7e9d976d",
+  "data/locomo_qa_blocks.jsonl": "497a85cb3b2e6d1a19050cbe6b8a8639cae990304a8184471463846aceffde1d",
+  "data/locomo_block_time.json": "55add6eac6972061461ac2e63ce71e74d09ef826cac48ea424878623389d1714",
+  "data/train_convs.jsonl": "3677ea704c7a2829807c6af1e62f2868f0d6d815c845df231cdf30e3b7891fc8",
+  "data/valid_convs.jsonl": "4a1ff636428928db5315332940fdcc91b1c6b16fcfeb8da80dca93848d13deea"
+}

@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "samples_per_level": [
+    28384,
+    14641,
+    14641
+  ],
+  "upper_shape": [
+    14641,
+    16,
+    1024
+  ],
+  "dtype": "float16",
+  "sampled_reconstruction_exact": true
+}

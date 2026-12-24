@@ -1,0 +1,29 @@
+[
+  {
+    "task": "dlm_test",
+    "at": 1797932241.6008487,
+    "snapshot": "0, 22070\n1, 29994\n2, 2583\n",
+    "index": 1,
+    "free_mib": 29994,
+    "mode": "nf4",
+    "gradient_checkpointing": true
+  },
+  {
+    "task": "reader_test",
+    "at": 1797932277.426997,
+    "snapshot": "0, 62870\n1, 70854\n2, 2583\n",
+    "index": 1,
+    "free_mib": 70854,
+    "mode": "bf16",
+    "gradient_checkpointing": true
+  },
+  {
+    "task": "frozen_weight_check",
+    "at": 1797932309.648817,
+    "snapshot": "0, 62850\n1, 70794\n2, 2583\n",
+    "index": 1,
+    "free_mib": 70794,
+    "mode": "bf16",
+    "gradient_checkpointing": true
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "timestamp": "2026-11-24T15:26:26.799200+08:00",
+  "unit_tests_passed": 6,
+  "cpu_training_smoke_steps": 2,
+  "best_selected_by": "denormalized paired SONAR mean_cos",
+  "short_batches_tested": true,
+  "checkpoint_selection_verified": true,
+  "old_tracked_code_unchanged": true,
+  "formal_training_started": false,
+  "source_sha256": {
+    "svd_chain/__init__.py": "dc6b1a5498426a0c45459fbbb57a143e3b0585ca6d9889132b611bdf44f32394",
+    "svd_chain/core.py": "b3a4ed0697eeb774d3e044ea04ab8bb34d4b7743e9553e1d7f077570b2de199e",
+    "svd_chain/test_training.py": "16dbacb29fb4dd77a9d19e4a3c6b26548c5ff91d9a05d47c7338307453950a83",
+    "svd_chain/README.md": "2331a5cb52356716de6c7ba8a1547a84847dfea32c15413cea3d627cf4df3090",
+    "svd_chain/train.py": "4ecd2fdacbf50ad0ae6004abfa169c4415eb27b0941745f071b902c3e90dfd44",
+    "svd_chain/data.py": "ec4187db4b303995fb51f5d87de8bc134cea7f3f83aca361eded7354eca26f6f"
+  }
+}

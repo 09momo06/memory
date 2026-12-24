@@ -1,0 +1,1 @@
+{"name": "ops_random_cold", "n_sent": 13536, "BLEU4": 41.06, "ROUGE_L": 67.03, "chrF": 58.58, "num_recall": 0.6329, "n_num": 79, "name_recall": 0.5858, "n_name": 2989, "speaker_acc": 0.6285, "speaker_format": 0.0034, "speaker_missing": 0.0799, "speaker_swap": 0.0765, "speaker_other": 0.2117, "n_speaker_swap": 1035}

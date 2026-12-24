@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "/mnt/disk2/wentr/wtr/dmem/improvements/dlm_tree_v1/run.py", line 231, in main
+    execute(run,stage)
+  File "/mnt/disk2/wentr/wtr/dmem/improvements/dlm_tree_v1/run.py", line 96, in execute
+    check_old(run, initial=True)
+  File "/mnt/disk2/wentr/wtr/dmem/improvements/dlm_tree_v1/run.py", line 20, in check_old
+    actual = subprocess.check_output(['bash','-o','pipefail','-c',
+  File "/mnt/disk2/wentr/wtr/dmem/.conda/envs/dmem_dlm/lib/python3.10/subprocess.py", line 421, in check_output
+    return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,
+  File "/mnt/disk2/wentr/wtr/dmem/.conda/envs/dmem_dlm/lib/python3.10/subprocess.py", line 503, in run
+    with Popen(*popenargs, **kwargs) as process:
+  File "/mnt/disk2/wentr/wtr/dmem/.conda/envs/dmem_dlm/lib/python3.10/subprocess.py", line 971, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/mnt/disk2/wentr/wtr/dmem/.conda/envs/dmem_dlm/lib/python3.10/subprocess.py", line 1863, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: PosixPath('/mnt/disk2/wentr/wtr/dmem/.conda/envs/dmem')

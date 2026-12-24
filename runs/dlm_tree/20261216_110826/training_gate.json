@@ -1,0 +1,14 @@
+{
+  "passed": false,
+  "phase_a": 25,
+  "actual_phase_b_steps": 0,
+  "phase_b_target": 2500,
+  "early_time_cap_triggered": false,
+  "frozen": "92bee9f6fc01823591b49f8f5febbf381f21789e7c213dddf183e98fe1959e4d",
+  "threshold": 0.12,
+  "salient_min": 0.75,
+  "batch_a": 16,
+  "one_step": 0,
+  "precision": "bf16",
+  "elapsed_s": 42.64081706502475
+}

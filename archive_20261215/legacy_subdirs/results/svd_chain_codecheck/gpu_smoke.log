@@ -1,0 +1,6 @@
+prepare train: 2/2
+prepare valid: 2/2
+/home/lj/wtr/dmem/.conda/envs/dmem/lib/python3.10/site-packages/torch/nn/modules/transformer.py:385: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+{"step": 1, "train_leaf_losses": [0.9217591285705566, 0.8662781715393066, 1.0041253566741943, 0.38355112075805664], "gradient_norm_before_clip": 1.7250868082046509, "validation": {"n_groups": 2, "mean_top1": 0.6484375, "oldest_pair_top1": 0.546875, "leaf_loss": 0.8427953273057938, "consistency_err": 4.5299530029296875e-06, "leaves": {"m1": {"top1": 0.46875, "cos": 0.6856915950775146, "loss": 1.0640015602111816}, "m2": {"top1": 0.625, "cos": 0.7335472702980042, "loss": 0.9189548492431641}, "m3": {"top1": 0.53125, "cos": 0.7104812860488892, "loss": 0.9835695028305054}, "m4": {"top1": 0.96875, "cos": 0.8838210105895996, "loss": 0.404655396938324}}}, "selected": false, "lr": 0.0, "elapsed_seconds": 0.5196707248687744}
+saved best chain model: results/svd_chain_codecheck/gpu_smoke/best.pt, step=0, valid Top-1=0.656250

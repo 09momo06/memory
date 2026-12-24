@@ -1,0 +1,1 @@
+{"name": "ceiling", "n_sent": 3200, "BLEU4": 77.13, "ROUGE_L": 91.45, "chrF": 87.99, "num_recall": 1.0, "n_num": 14, "name_recall": 0.9849, "n_name": 859, "speaker_acc": 0.9072}

@@ -1,0 +1,1 @@
+{"name": "tree_merge_adj_cold_chain_m1", "n_sent": 3328, "BLEU4": 11.04, "ROUGE_L": 21.86, "chrF": 21.35, "num_recall": 0.4286, "n_num": 21, "name_recall": 0.1382, "n_name": 738, "speaker_acc": 0.4465, "speaker_format": 0.0054, "speaker_missing": 0.0376, "speaker_swap": 0.2695, "speaker_other": 0.241, "n_speaker_swap": 897}

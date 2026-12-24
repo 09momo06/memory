@@ -1,0 +1,110 @@
+[
+  {
+    "step": 0,
+    "validation": {
+      "n_groups": 3,
+      "mean_cos": 0.8502176403999329,
+      "oldest_pair_cos": 0.8452576696872711,
+      "similarity_space": "denormalized_sonar_sentence_embeddings",
+      "leaf_loss": 0.7041281536221504,
+      "consistency_err": 1.430511474609375e-06,
+      "leaves": {
+        "m1": {
+          "cos": 0.8493171334266663,
+          "loss": 0.7425692081451416
+        },
+        "m2": {
+          "cos": 0.841198205947876,
+          "loss": 0.7801774144172668
+        },
+        "m3": {
+          "cos": 0.7798082232475281,
+          "loss": 0.9593484401702881
+        },
+        "m4": {
+          "cos": 0.9305469989776611,
+          "loss": 0.33441755175590515
+        }
+      }
+    },
+    "selected": true
+  },
+  {
+    "step": 1,
+    "train_leaf_losses": [
+      0.8076750040054321,
+      0.8185203075408936,
+      0.8962526917457581,
+      0.30356940627098083
+    ],
+    "gradient_norm_before_clip": 0.26676151156425476,
+    "validation": {
+      "n_groups": 3,
+      "mean_cos": 0.8501975238323212,
+      "oldest_pair_cos": 0.8452431261539459,
+      "similarity_space": "denormalized_sonar_sentence_embeddings",
+      "leaf_loss": 0.7040861770510674,
+      "consistency_err": 3.337860107421875e-06,
+      "leaves": {
+        "m1": {
+          "cos": 0.849299967288971,
+          "loss": 0.7425268292427063
+        },
+        "m2": {
+          "cos": 0.8411862850189209,
+          "loss": 0.7801263928413391
+        },
+        "m3": {
+          "cos": 0.7797601222991943,
+          "loss": 0.9592763781547546
+        },
+        "m4": {
+          "cos": 0.9305437207221985,
+          "loss": 0.33441510796546936
+        }
+      }
+    },
+    "selected": false,
+    "lr": 5e-05,
+    "elapsed_seconds": 0.1564035415649414
+  },
+  {
+    "step": 2,
+    "train_leaf_losses": [
+      0.8070664405822754,
+      0.8175804615020752,
+      0.8954705595970154,
+      0.30334651470184326
+    ],
+    "gradient_norm_before_clip": 0.2615043520927429,
+    "validation": {
+      "n_groups": 3,
+      "mean_cos": 0.8501863777637482,
+      "oldest_pair_cos": 0.8452340364456177,
+      "similarity_space": "denormalized_sonar_sentence_embeddings",
+      "leaf_loss": 0.7040706500411034,
+      "consistency_err": 3.814697265625e-06,
+      "leaves": {
+        "m1": {
+          "cos": 0.8492897152900696,
+          "loss": 0.7425117492675781
+        },
+        "m2": {
+          "cos": 0.8411783576011658,
+          "loss": 0.7801060676574707
+        },
+        "m3": {
+          "cos": 0.7797351479530334,
+          "loss": 0.959247350692749
+        },
+        "m4": {
+          "cos": 0.9305422902107239,
+          "loss": 0.3344174325466156
+        }
+      }
+    },
+    "selected": false,
+    "lr": 0.0,
+    "elapsed_seconds": 0.3104987144470215
+  }
+]

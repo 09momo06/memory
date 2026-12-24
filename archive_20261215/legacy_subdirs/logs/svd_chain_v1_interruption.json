@@ -1,0 +1,16 @@
+{
+  "time": "2026-11-25T13:53:36.085228+08:00",
+  "old_run": "results/svd_chain_v1",
+  "old_pid": 2702345,
+  "old_process_exists": false,
+  "last_saved_step": 500,
+  "old_exit_marker_exists": false,
+  "last_saved_mean_cos": 0.7851289063692093,
+  "reason": "unknown; no error or exit marker recorded",
+  "continuation": "results/svd_chain_v1_continue_w500",
+  "remaining_updates": 29500,
+  "optimizer_scheduler_reset": true,
+  "service": "dmem-svd-chain-continue-w500.service",
+  "gpu_index": 2,
+  "gpu_pci": "0000:D8:00.0"
+}

@@ -1,0 +1,8 @@
+{
+  "split_leaf_cos": 0.3765660522319376,
+  "once_leaf_cos": 0.49693383283913134,
+  "route_top2": 0.17875,
+  "valid_leaves": 2400,
+  "valid_conversations": 135,
+  "query": "frozen MSC block semantic, full conversation beam-2 self-retrieval"
+}

@@ -1,0 +1,5 @@
+{
+  "run": "runs/dlm_tree/20261221_161443_capacity",
+  "per_conv": 20,
+  "model": "/mnt/disk1/hf_models/Qwen2.5-0.5B-Instruct"
+}

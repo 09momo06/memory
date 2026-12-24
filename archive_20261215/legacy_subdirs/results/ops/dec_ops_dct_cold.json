@@ -1,0 +1,1 @@
+{"name": "ops_dct_cold", "n_sent": 13536, "BLEU4": 47.0, "ROUGE_L": 73.5, "chrF": 64.43, "num_recall": 0.7848, "n_num": 79, "name_recall": 0.6765, "n_name": 2989, "speaker_acc": 0.7799, "speaker_format": 0.0034, "speaker_missing": 0.0854, "speaker_swap": 0.0836, "speaker_other": 0.0477, "n_speaker_swap": 1131}

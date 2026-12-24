@@ -1,0 +1,280 @@
+/home/lj/wtr/dmem/.conda/envs/dmem/lib/python3.10/site-packages/torch/nn/modules/transformer.py:385: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+{
+  "passed": true,
+  "timestamp": "2026-11-18T16:06:51.133034+08:00",
+  "ranked": [
+    {
+      "op": "dct",
+      "none_top1": 0.9007,
+      "cold_top1": 0.982,
+      "gain_percentage_points": 8.13,
+      "consistency_err": 4.0531158447265625e-06,
+      "text": {
+        "name": "ops_dct_cold",
+        "n_sent": 13536,
+        "BLEU4": 47.0,
+        "ROUGE_L": 73.5,
+        "chrF": 64.43,
+        "num_recall": 0.7848,
+        "n_num": 79,
+        "name_recall": 0.6765,
+        "n_name": 2989,
+        "speaker_acc": 0.7799,
+        "speaker_format": 0.0034,
+        "speaker_missing": 0.0854,
+        "speaker_swap": 0.0836,
+        "speaker_other": 0.0477,
+        "n_speaker_swap": 1131
+      },
+      "training": {
+        "best_step": 14999,
+        "best_val": 0.23870185017585754,
+        "no_restore_val": 0.38830041885375977,
+        "log_entries": 31,
+        "completed_steps": 15000,
+        "bs": 256,
+        "lr": 0.0003,
+        "final_line": "saved best ckpt to ckpt/ops/dct.pt (step 14999, val 0.2387, no-restore 0.3883, reduction 38.53%)"
+      }
+    },
+    {
+      "op": "svd",
+      "none_top1": 0.9006,
+      "cold_top1": 0.9718,
+      "gain_percentage_points": 7.12,
+      "consistency_err": 5.7220458984375e-06,
+      "text": {
+        "name": "ops_svd_cold",
+        "n_sent": 13536,
+        "BLEU4": 57.33,
+        "ROUGE_L": 76.7,
+        "chrF": 71.78,
+        "num_recall": 0.8734,
+        "n_num": 79,
+        "name_recall": 0.9063,
+        "n_name": 2989,
+        "speaker_acc": 0.8596,
+        "speaker_format": 0.0024,
+        "speaker_missing": 0.0955,
+        "speaker_swap": 0.0222,
+        "speaker_other": 0.0202,
+        "n_speaker_swap": 301
+      },
+      "training": {
+        "best_step": 14999,
+        "best_val": 0.1387839913368225,
+        "no_restore_val": 0.2245090901851654,
+        "log_entries": 31,
+        "completed_steps": 15000,
+        "bs": 256,
+        "lr": 0.0003,
+        "final_line": "saved best ckpt to ckpt/ops/svd.pt (step 14999, val 0.1388, no-restore 0.2245, reduction 38.18%)"
+      }
+    },
+    {
+      "op": "random",
+      "none_top1": 0.8637,
+      "cold_top1": 0.947,
+      "gain_percentage_points": 8.33,
+      "consistency_err": 3.814697265625e-06,
+      "text": {
+        "name": "ops_random_cold",
+        "n_sent": 13536,
+        "BLEU4": 41.06,
+        "ROUGE_L": 67.03,
+        "chrF": 58.58,
+        "num_recall": 0.6329,
+        "n_num": 79,
+        "name_recall": 0.5858,
+        "n_name": 2989,
+        "speaker_acc": 0.6285,
+        "speaker_format": 0.0034,
+        "speaker_missing": 0.0799,
+        "speaker_swap": 0.0765,
+        "speaker_other": 0.2117,
+        "n_speaker_swap": 1035
+      },
+      "training": {
+        "best_step": 14999,
+        "best_val": 0.25080329179763794,
+        "no_restore_val": 0.5132299065589905,
+        "log_entries": 31,
+        "completed_steps": 15000,
+        "bs": 256,
+        "lr": 0.0003,
+        "final_line": "saved best ckpt to ckpt/ops/random.pt (step 14999, val 0.2508, no-restore 0.5132, reduction 51.13%)"
+      }
+    },
+    {
+      "op": "merge_fixed",
+      "none_top1": 0.4944,
+      "cold_top1": 0.6391,
+      "gain_percentage_points": 14.47,
+      "consistency_err": 2.384185791015625e-07,
+      "text": {
+        "name": "ops_merge_fixed_cold",
+        "n_sent": 13536,
+        "BLEU4": 22.26,
+        "ROUGE_L": 49.65,
+        "chrF": 43.78,
+        "num_recall": 0.519,
+        "n_num": 79,
+        "name_recall": 0.5661,
+        "n_name": 2989,
+        "speaker_acc": 0.7056,
+        "speaker_format": 0.0017,
+        "speaker_missing": 0.0684,
+        "speaker_swap": 0.1574,
+        "speaker_other": 0.0669,
+        "n_speaker_swap": 2130
+      },
+      "training": {
+        "best_step": 3500,
+        "best_val": 0.3762615919113159,
+        "no_restore_val": 0.3947923183441162,
+        "log_entries": 31,
+        "completed_steps": 15000,
+        "bs": 256,
+        "lr": 0.0003,
+        "final_line": "saved best ckpt to ckpt/ops/merge_fixed.pt (step 3500, val 0.3763, no-restore 0.3948, reduction 4.69%)"
+      }
+    },
+    {
+      "op": "merge_adj",
+      "none_top1": 0.4834,
+      "cold_top1": 0.5145,
+      "gain_percentage_points": 3.11,
+      "consistency_err": 5.960464477539062e-07,
+      "text": {
+        "name": "ops_merge_adj_cold",
+        "n_sent": 13536,
+        "BLEU4": 35.06,
+        "ROUGE_L": 51.51,
+        "chrF": 48.47,
+        "num_recall": 0.5696,
+        "n_num": 79,
+        "name_recall": 0.4885,
+        "n_name": 2989,
+        "speaker_acc": 0.7296,
+        "speaker_format": 0.0016,
+        "speaker_missing": 0.0752,
+        "speaker_swap": 0.1631,
+        "speaker_other": 0.0304,
+        "n_speaker_swap": 2208
+      },
+      "training": {
+        "best_step": 4500,
+        "best_val": 0.33242082595825195,
+        "no_restore_val": 0.3429650664329529,
+        "log_entries": 31,
+        "completed_steps": 15000,
+        "bs": 256,
+        "lr": 0.0003,
+        "final_line": "saved best ckpt to ckpt/ops/merge_adj.pt (step 4500, val 0.3324, no-restore 0.3430, reduction 3.07%)"
+      }
+    },
+    {
+      "op": "merge_global",
+      "none_top1": 0.4786,
+      "cold_top1": 0.5058,
+      "gain_percentage_points": 2.72,
+      "consistency_err": 7.152557373046875e-07,
+      "text": {
+        "name": "ops_merge_global_cold",
+        "n_sent": 13536,
+        "BLEU4": 38.39,
+        "ROUGE_L": 54.46,
+        "chrF": 52.17,
+        "num_recall": 0.6835,
+        "n_num": 79,
+        "name_recall": 0.6119,
+        "n_name": 2989,
+        "speaker_acc": 0.7852,
+        "speaker_format": 0.0015,
+        "speaker_missing": 0.0844,
+        "speaker_swap": 0.1067,
+        "speaker_other": 0.0223,
+        "n_speaker_swap": 1444
+      },
+      "training": {
+        "best_step": 5500,
+        "best_val": 0.2799392342567444,
+        "no_restore_val": 0.2916209101676941,
+        "log_entries": 31,
+        "completed_steps": 15000,
+        "bs": 256,
+        "lr": 0.0003,
+        "final_line": "saved best ckpt to ckpt/ops/merge_global.pt (step 5500, val 0.2799, no-restore 0.2916, reduction 4.01%)"
+      }
+    },
+    {
+      "op": "select_fl",
+      "none_top1": 0.4973,
+      "cold_top1": 0.501,
+      "gain_percentage_points": 0.37,
+      "consistency_err": 0.0,
+      "text": {
+        "name": "ops_select_fl_cold",
+        "n_sent": 13536,
+        "BLEU4": 44.26,
+        "ROUGE_L": 52.74,
+        "chrF": 53.25,
+        "num_recall": 0.6962,
+        "n_num": 79,
+        "name_recall": 0.5139,
+        "n_name": 2989,
+        "speaker_acc": 0.5943,
+        "speaker_format": 0.003,
+        "speaker_missing": 0.0816,
+        "speaker_swap": 0.1297,
+        "speaker_other": 0.1914,
+        "n_speaker_swap": 1755
+      },
+      "training": {
+        "best_step": 4000,
+        "best_val": 0.4128478765487671,
+        "no_restore_val": 0.5641461610794067,
+        "log_entries": 31,
+        "completed_steps": 15000,
+        "bs": 256,
+        "lr": 0.0003,
+        "final_line": "saved best ckpt to ckpt/ops/select_fl.pt (step 4000, val 0.4128, no-restore 0.5641, reduction 26.82%)"
+      }
+    }
+  ],
+  "largest_gain": {
+    "op": "merge_fixed",
+    "gain_percentage_points": 14.47
+  },
+  "merge_adj_vs_main": {
+    "single_top1": 0.5145,
+    "multilevel_top1": 0.5146,
+    "difference_percentage_points": -0.01
+  },
+  "closest_to_svd": {
+    "op": "dct",
+    "cold_top1": 0.982,
+    "svd_cold_top1": 0.9718,
+    "absolute_gap": 0.0102
+  },
+  "svd_none_top1": 0.9006,
+  "exceeding_svd_none": [
+    {
+      "op": "dct",
+      "cold_top1": 0.982
+    },
+    {
+      "op": "random",
+      "cold_top1": 0.947
+    },
+    {
+      "op": "svd",
+      "cold_top1": 0.9718
+    }
+  ],
+  "protected_main_files_unchanged": true,
+  "protected_main_file_count": 89,
+  "optional_none_text_decoding_executed": false,
+  "maximum_consistency_err": 5.7220458984375e-06
+}

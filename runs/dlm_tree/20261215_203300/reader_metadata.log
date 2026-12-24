@@ -1,0 +1,64 @@
+2026-12-15 21:03:45,401 | INFO    | modelscope_hub.download | Downloading 5 files from Qwen/Qwen2.5-7B-Instruct@master
+Downloading:   0%|          | 0/5 [00:00<?, ?file/s]
+merges.txt:  29%|██▊       | 478k/1.67M [00:00<?, ?B/s][A
+merges.txt:  35%|███▍      | 584k/1.67M [00:00<00:01, 971kB/s][A
+
+tokenizer_config.json:   0%|          | 0.00/7.30k [00:00<?, ?B/s][A[A
+
+                                                                  [A[ADownloading:  20%|██        | 1/5 [00:01<00:05,  1.42s/file]
+merges.txt:  50%|████▉     | 830k/1.67M [00:00<00:00, 1.31MB/s][A
+merges.txt:  80%|████████  | 1.34M/1.67M [00:00<00:00, 2.13MB/s][A
+
+tokenizer.json:   0%|          | 0.00/7.03M [00:00<?, ?B/s][A[A
+                                                                [A
+vocab.json:   0%|          | 0.00/2.78M [00:00<?, ?B/s][ADownloading:  40%|████      | 2/5 [00:01<00:02,  1.20file/s]
+
+tokenizer.json:   2%|▏         | 143k/7.03M [00:00<00:05, 1.29MB/s][A[A
+vocab.json:   8%|▊         | 219k/2.78M [00:00<00:01, 1.56MB/s][A
+vocab.json:  14%|█▍        | 383k/2.78M [00:00<00:03, 711kB/s] [A
+
+tokenizer.json:   4%|▍         | 274k/7.03M [00:00<00:18, 374kB/s] [A[A
+
+tokenizer.json:   6%|▌         | 389k/7.03M [00:00<00:13, 484kB/s][A[A
+vocab.json:  17%|█▋        | 481k/2.78M [00:00<00:04, 499kB/s][A
+vocab.json:  23%|██▎       | 628k/2.78M [00:00<00:03, 645kB/s][A
+
+tokenizer.json:   8%|▊         | 585k/7.03M [00:00<00:09, 688kB/s][A[A
+vocab.json:  33%|███▎      | 923k/2.78M [00:01<00:01, 1.09MB/s][A
+
+tokenizer.json:  13%|█▎        | 880k/7.03M [00:01<00:05, 1.13MB/s][A[A
+vocab.json:  45%|████▌     | 1.25M/2.78M [00:01<00:00, 1.54MB/s][A
+
+tokenizer.json:  17%|█▋        | 1.21M/7.03M [00:01<00:03, 1.57MB/s][A[A
+
+tokenizer.json:  20%|██        | 1.44M/7.03M [00:01<00:03, 1.66MB/s][A[A
+vocab.json:  54%|█████▍    | 1.51M/2.78M [00:01<00:00, 1.68MB/s][A
+
+tokenizer.json:  26%|██▌       | 1.82M/7.03M [00:01<00:02, 2.18MB/s][A[A
+vocab.json:  68%|██████▊   | 1.89M/2.78M [00:01<00:00, 2.19MB/s][A
+
+tokenizer.json:  30%|██▉       | 2.09M/7.03M [00:01<00:02, 2.15MB/s][A[A
+vocab.json:  78%|███████▊  | 2.16M/2.78M [00:01<00:00, 2.17MB/s][A
+vocab.json:  88%|████████▊ | 2.45M/2.78M [00:01<00:00, 2.34MB/s][A
+
+tokenizer.json:  34%|███▍      | 2.41M/7.03M [00:01<00:01, 2.42MB/s][A[A
+                                                                [ADownloading:  60%|██████    | 3/5 [00:03<00:02,  1.23s/file]
+
+tokenizer.json:  42%|████▏     | 2.94M/7.03M [00:01<00:01, 3.16MB/s][A[A
+
+tokenizer.json:  47%|████▋     | 3.33M/7.03M [00:01<00:01, 3.32MB/s][A[A
+
+tokenizer.json:  61%|██████▏   | 4.32M/7.03M [00:02<00:00, 4.25MB/s][A[A
+
+tokenizer.json:  70%|███████   | 4.94M/7.03M [00:02<00:00, 4.69MB/s][A[A
+
+tokenizer.json:  78%|███████▊  | 5.46M/7.03M [00:02<00:00, 4.73MB/s][A[A
+
+tokenizer.json:  84%|████████▍ | 5.94M/7.03M [00:02<00:00, 4.52MB/s][A[A
+
+tokenizer.json:  91%|█████████ | 6.41M/7.03M [00:02<00:00, 4.56MB/s][A[A
+
+tokenizer.json:  98%|█████████▊| 6.87M/7.03M [00:02<00:00, 4.31MB/s][A[A
+
+                                                                    [A[ADownloading:  80%|████████  | 4/5 [00:04<00:01,  1.10s/file]Downloading: 100%|██████████| 5/5 [00:57<00:00, 19.89s/file]Downloading: 100%|██████████| 5/5 [00:57<00:00, 11.53s/file]
+/mnt/disk2/lj/dmem/.cache/models/models/Qwen--Qwen2.5-7B-Instruct/snapshots/master

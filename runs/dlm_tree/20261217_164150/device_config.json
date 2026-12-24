@@ -1,0 +1,77 @@
+[
+  {
+    "task": "env",
+    "at": 1797496933.754348,
+    "snapshot": "0, 11725\n1, 11819\n2, 40059\n",
+    "index": 2,
+    "free_mib": 40059,
+    "mode": "bf16",
+    "gradient_checkpointing": true
+  },
+  {
+    "task": "probe",
+    "at": 1797496968.1698773,
+    "snapshot": "0, 11725\n1, 11819\n2, 57361\n",
+    "index": 2,
+    "free_mib": 57361,
+    "mode": "bf16",
+    "gradient_checkpointing": true
+  },
+  {
+    "task": "train",
+    "at": 1797497086.4708548,
+    "snapshot": "0, 11725\n1, 11819\n2, 57373\n",
+    "index": 2,
+    "free_mib": 57373,
+    "mode": "bf16",
+    "gradient_checkpointing": true
+  },
+  {
+    "task": "static",
+    "at": 1797500794.890558,
+    "snapshot": "0, 12111\n1, 12199\n2, 52719\n",
+    "index": 2,
+    "free_mib": 52719,
+    "mode": "bf16",
+    "gradient_checkpointing": true
+  },
+  {
+    "task": "reader",
+    "at": 1797508406.0046902,
+    "snapshot": "0, 50995\n1, 12443\n2, 57291\n",
+    "index": 2,
+    "free_mib": 57291,
+    "mode": "bf16",
+    "gradient_checkpointing": true,
+    "preferred_gpu": 1,
+    "preferred_idle": false,
+    "usage_mib_percent": "68639, 100",
+    "compute_process_count": 1
+  },
+  {
+    "task": "stream",
+    "at": 1797510577.6963186,
+    "snapshot": "0, 50995\n1, 14047\n2, 52161\n",
+    "index": 2,
+    "free_mib": 52161,
+    "mode": "bf16",
+    "gradient_checkpointing": true,
+    "preferred_gpu": 1,
+    "preferred_idle": false,
+    "usage_mib_percent": "67035, 100",
+    "compute_process_count": 1
+  },
+  {
+    "task": "stream_reader",
+    "at": 1797511638.530155,
+    "snapshot": "0, 50995\n1, 14047\n2, 57433\n",
+    "index": 2,
+    "free_mib": 57433,
+    "mode": "bf16",
+    "gradient_checkpointing": true,
+    "preferred_gpu": 1,
+    "preferred_idle": false,
+    "usage_mib_percent": "67035, 100",
+    "compute_process_count": 1
+  }
+]

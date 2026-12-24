@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "finished_at": "2026-11-25T16:16:14.949910+08:00",
+  "completed_training_steps": 30000,
+  "n_groups": 208,
+  "sentences_per_decoded_leaf": 3328,
+  "consistency_err": 1.4901161193847656e-08,
+  "all_leaf_pairwise_diffs_positive": true,
+  "old_none_tensors_exactly_preserved": true,
+  "old_files_protected": 1029,
+  "experiment_source_unchanged": true,
+  "gpu_idle_reservation": false
+}

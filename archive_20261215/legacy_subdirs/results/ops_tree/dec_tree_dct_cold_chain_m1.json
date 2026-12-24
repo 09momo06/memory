@@ -1,0 +1,1 @@
+{"name": "tree_dct_cold_chain_m1", "n_sent": 3328, "BLEU4": 15.13, "ROUGE_L": 33.5, "chrF": 30.37, "num_recall": 0.4286, "n_num": 21, "name_recall": 0.2575, "n_name": 738, "speaker_acc": 0.5469, "speaker_format": 0.0039, "speaker_missing": 0.0472, "speaker_swap": 0.268, "speaker_other": 0.134, "n_speaker_swap": 892}

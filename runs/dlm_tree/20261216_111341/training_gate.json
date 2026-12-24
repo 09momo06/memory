@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "phase_a": 2000,
+  "actual_phase_b_steps": 2500,
+  "phase_b_target": 2500,
+  "early_time_cap_triggered": false,
+  "frozen": "92bee9f6fc01823591b49f8f5febbf381f21789e7c213dddf183e98fe1959e4d",
+  "threshold": 0.12,
+  "salient_min": 0.75,
+  "batch_a": 16,
+  "one_step": 2500,
+  "precision": "bf16",
+  "elapsed_s": 3773.246766102966,
+  "nll_drop": 0.13629618752690964,
+  "salient_nll_drop": 0.25314712231832726,
+  "phase_b": 2500,
+  "reduction": 0.13629618752690964
+}

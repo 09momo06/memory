@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "fit_samples": 454144,
+  "variance_ratio": {
+    "64": 0.3932,
+    "128": 0.545,
+    "256": 0.7164,
+    "512": 0.8867,
+    "1024": 1.0
+  },
+  "pca_mu_vs_data_mu_max_abs_error": 0.0,
+  "variance_threshold_ignored_by_user": true
+}

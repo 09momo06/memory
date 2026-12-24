@@ -1,0 +1,52 @@
+Thu Dec 24 11:32:33 2026 step0
+Thu Dec 24 11:32:51 2026 diff_12L
+Traceback (most recent call last):
+  File "/mnt/disk2/wentr/wtr/dmem/improvements/tree_diff_v1_1/run.py", line 52, in <module>
+    main()
+  File "/mnt/disk2/wentr/wtr/dmem/improvements/tree_diff_v1_1/run.py", line 40, in main
+    execute(kind,'train.py',kind)
+  File "/mnt/disk2/wentr/wtr/dmem/improvements/tree_diff_v1_1/run.py", line 22, in execute
+    raise RuntimeError((RUN/(stage+'.log')).read_text()[-1500:])
+RuntimeError: 019728380702783646 peak GiB 19.311290740966797
+Thu Dec 24 11:46:33 2026 diff_12L 4000 loss 0.10062539100646972 grad 0.04967080429196358 lr 0.0001970941817426052 peak GiB 19.311290740966797
+valid 4000 0.21558642014861107 [0.3322174549102783, 0.09895538538694382] depths [0, 0, 0, 0, 0, 0] unrolled 1207
+Traceback (most recent call last):
+  File "/mnt/disk2/wentr/wtr/dmem/improvements/tree_diff_v1_1/train.py", line 262, in <module>
+    if __name__=='__main__':
+  File "/mnt/disk2/wentr/wtr/dmem/improvements/tree_diff_v1_1/train.py", line 207, in train
+    torch.cuda.empty_cache()
+  File "/mnt/disk2/wentr/wtr/dmem/improvements/tree_diff_v1_1/train.py", line 57, in make_bank
+    checks=list(pool.map(sample_check,matrices))
+  File "/home/wentr/wtr/dmem/.conda/envs/dmem_dlm/lib/python3.10/concurrent/futures/process.py", line 575, in _chain_from_iterable_of_lists
+    for element in iterable:
+  File "/home/wentr/wtr/dmem/.conda/envs/dmem_dlm/lib/python3.10/concurrent/futures/_base.py", line 621, in result_iterator
+    yield _result_or_cancel(fs.pop())
+  File "/home/wentr/wtr/dmem/.conda/envs/dmem_dlm/lib/python3.10/concurrent/futures/_base.py", line 319, in _result_or_cancel
+    return fut.result(timeout)
+  File "/home/wentr/wtr/dmem/.conda/envs/dmem_dlm/lib/python3.10/concurrent/futures/_base.py", line 453, in result
+    self._condition.wait(timeout)
+  File "/home/wentr/wtr/dmem/.conda/envs/dmem_dlm/lib/python3.10/threading.py", line 320, in wait
+    waiter.acquire()
+KeyboardInterrupt
+
+Thu Dec 24 11:47:06 2026 diff_12L
+Thu Dec 24 13:05:25 2026 diff_6L
+Thu Dec 24 14:02:20 2026 det_12L
+Thu Dec 24 15:11:10 2026 evaluate
+Thu Dec 24 16:25:43 2026 report
+Traceback (most recent call last):
+  File "/mnt/disk2/wentr/wtr/dmem/improvements/tree_diff_v1_1/run.py", line 52, in <module>
+    main()
+  File "/mnt/disk2/wentr/wtr/dmem/improvements/tree_diff_v1_1/run.py", line 44, in main
+    execute('report','report.py')
+  File "/mnt/disk2/wentr/wtr/dmem/improvements/tree_diff_v1_1/run.py", line 22, in execute
+    raise RuntimeError((RUN/(stage+'.log')).read_text()[-1500:])
+RuntimeError: Traceback (most recent call last):
+  File "/mnt/disk2/wentr/wtr/dmem/improvements/tree_diff_v1_1/report.py", line 282, in <module>
+    report()
+  File "/mnt/disk2/wentr/wtr/dmem/improvements/tree_diff_v1_1/report.py", line 222, in report
+    '默认 q = 0.30 时训练集均值处于原规定范围，但三套数据单句块均超标。经用户授权，将训练集单句块占比 ≥ 25% 纳入调参触发条件。其余选择规则不变。仅按训练集均值离 3.1 的距离，从四档选择 q = %.2f 并固定。首次门禁结果保存在 q030_stats.json。'%selected['selected'],'']
+ValueError: unsupported format character '?' (0x7eb3) at index 60
+
+Thu Dec 24 16:25:57 2026 report
+Thu Dec 24 16:26:47 2026 report

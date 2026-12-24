@@ -1,0 +1,30 @@
+{
+  "blocks": [
+    146,
+    147,
+    148,
+    149
+  ],
+  "original_sentences": 64,
+  "root_shape": [
+    16,
+    1024
+  ],
+  "root_layout": [
+    128,
+    128,
+    256,
+    512
+  ],
+  "leaf_compression_depths": [
+    3,
+    3,
+    2,
+    1
+  ],
+  "none_reconstructed_from_root_without_original_leaves": true,
+  "none_equal_to_previous_baseline": true,
+  "cold_source": "ckpt/pca/multi.pt outputs from original 208-group evaluation",
+  "raw_root_is_not_a_sonar_sentence_embedding": true,
+  "no_additional_training": true
+}

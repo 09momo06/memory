@@ -1,0 +1,322 @@
+[
+  {
+    "source": "Martha: I think that we should go see Queens of the Stone Age live!.",
+    "generated": "Martha: I think we should go see Queens of Stone Age live.",
+    "rouge_l": 0.9230769230769231
+  },
+  {
+    "source": "Jerry: The body works in mysterious ways!\nMaria: I tried some of the fish I caught, I still don't like to eat fish.\nJerry: What kind of fish are in your private lake.",
+    "generated": "It is not possible to repeat the exact conversation word for word from memory.",
+    "rouge_l": 0.041666666666666664
+  },
+  {
+    "source": "Melissa: Are you travelling with friends or alone?\nCarol: I will! I'm going with a travel group, but no one I know.\nCarol: I thought it would be a nice way to meet people.\nMelissa: Yeah that does sound like a good way to meet people.\nMelissa: Have you ever done a group trip like that before?\nCarol: No, this is the first time!",
+    "generated": "I'm not able to repeat the exact conversation from Memory word for word.",
+    "rouge_l": 0.10126582278481013
+  },
+  {
+    "source": "Thomas: I am getting a degree in linguistics.\nThomas: We had to do a thesis on pirate jargon\nAmy: That's hilarious! I knitted my cat speckles a pirate hat for halloween!",
+    "generated": "I'm sorry, but I can't repeat the exact conversation from memory.",
+    "rouge_l": 0.08888888888888889
+  },
+  {
+    "source": "Carol: I am off from the 20th till the 28th at the end of the month.\nCarol: I will probably make it to you by Wednesday the 24th and be able to spend till Friday in Santa Monica if you are fine with showing me around.\nJohn: I sent you the email about places to visit.",
+    "generated": "I'm sorry, but I can't repeat the exact conversation from Memory.",
+    "rouge_l": 0.08695652173913043
+  },
+  {
+    "source": "Evelyn: That is nice, sometimes restaurants take themselves too seriously.\nEvelyn: Do you let your staff wear crocs?\nTyler: It has never come up, but I think people should wear shoes that are going to protect their feet and not look out of place",
+    "generated": "I'm not able to repeat the exact conversation from Memory word for word.",
+    "rouge_l": 0.06896551724137931
+  },
+  {
+    "source": "Paul: I got it because my roommate dared me to, so we went to this sketchy guy's house who did it in his basement.\nPaul: The next day my back was super red and inflamed, I had to go to the hospital!\nPaul: What kind of tattoo did you get?\nPaul: Hopefully yours means more to you than mine does.",
+    "generated": "I'm sorry, but I can't repeat the exact conversation from Memory.",
+    "rouge_l": 0.08108108108108109
+  },
+  {
+    "source": "Linda: Me either I am moving\nKaren: Too much sun brings out my freckles..\nKaren: Where are u moving to",
+    "generated": "Linda: Me either is moving.\nKaren: Where are u moving.",
+    "rouge_l": 0.6
+  },
+  {
+    "source": "Gloria: It is my job too\nMark: I like to play pool in new york city, that is my favorite place to be\nGloria: That sounds great. I like washington.\nMark: What team do you play for?",
+    "generated": "I'm not able to repeat the exact conversation from Memory word for word.",
+    "rouge_l": 0.11764705882352941
+  },
+  {
+    "source": "Nathan: It is a TV show on NBC.\nNathan: Have you watched it?\nDiane: I don't think I've seen it. What's it about?\nDiane: I spend most of my time watching sports when I'm at home.",
+    "generated": "I'm sorry, but I can't repeat the exact conversation for you.",
+    "rouge_l": 0.07547169811320754
+  },
+  {
+    "source": "Samantha: That's a solid plan.\nSamantha: Perhaps you could ask for some tips or maybe even see if they'll let you play a song or two?\nDaniel: I definitely ask for a lot of tips.\nDaniel: I never thought about asking them if i could play though.",
+    "generated": "I'm not able to repeat the exact conversation from Memory word for word.",
+    "rouge_l": 0.06349206349206349
+  },
+  {
+    "source": "Kathleen: And I love to cook them, I love cooking as well.\nLauren: Being a cancer survivor I need to watch what I eat\nKathleen: Yes you do, fish is really healthy.\nLauren: Especially those with the healthy fats like salmon\nKathleen: I love salmon, I can eat every day.",
+    "generated": "I'm sorry, but I can't repeat the exact conversation from Memory.",
+    "rouge_l": 0.09523809523809523
+  },
+  {
+    "source": "Melissa: Ok. Tell me something embarrassing about you.\nWalter: I am a very avid member of the ymca, I go there every day!\nMelissa: That is not embarrassing!",
+    "generated": "I'm sorry, but I can't repeat the exact conversation from Memory.",
+    "rouge_l": 0.0975609756097561
+  },
+  {
+    "source": "Richard: What is your favorite food?\nFrances: Pizza margherita with thin crust. Whats yours?\nRichard: That pizza sounds real good.",
+    "generated": "Richard What's your favorite food? Frances Pizza margherita thin crust. Richard What 's's yours? Richard It's pizza it's real good.",
+    "rouge_l": 0.6818181818181818
+  },
+  {
+    "source": "Ashley: Stood in the corner?\nRyan: All computers have some kind of grounding.\nRyan: It protects the user from electrocution.",
+    "generated": "Ashley Stood in corner. Ryan It protects user from electrocution. Ryan All computers have some kind of grounding. Ryan All computers have of grounding.",
+    "rouge_l": 0.5909090909090909
+  },
+  {
+    "source": "Mark: I just have to figure out exactly where.",
+    "generated": "Mark: I just have to figure out the exact where-to of it.",
+    "rouge_l": 0.7272727272727273
+  },
+  {
+    "source": "Joseph: How is your brother doing?\nThomas: He is doing well.\nThomas: He just had his 5th birthday and has decide he wants to start playing tennis like our mom.\nJoseph: Wow! Your mom been playing Tennis long?\nJoseph: Do you play tennis at all?\nJoseph: I love surfing very much and spend lots of time on it.",
+    "generated": "I'm sorry, but I can't repeat the exact conversation for you.",
+    "rouge_l": 0.028169014084507043
+  },
+  {
+    "source": "Thomas: I'll be free over the weekend!\nJoseph: I performed in 4 circus shows over the weekend!\nThomas: Awesome! How did they go?\nJoseph: It went very well.\nJoseph: I know you don't like clowns, but I got to dress up as one this weekend and it was really fun!\nThomas: Yeah clowns scare me but I am glad you had fun.",
+    "generated": "I'm sorry, but I can't repeat the exact conversation for you.",
+    "rouge_l": 0.1038961038961039
+  },
+  {
+    "source": "Kathleen: Very cool. Do you surf too?",
+    "generated": "Kathleen: Very cool!\nKathleen: Do you surf too?",
+    "rouge_l": 0.9333333333333333
+  },
+  {
+    "source": "Kevin: It is quite an engaging landscape if you enjoy that type of thing.\nKevin: I like living here.\nJohn: What else would you enjoy doing if you came to visit me?\nKevin: I would love to visit the vineyards in California.",
+    "generated": "I'm sorry, but I can't repeat the exact conversation from Memory.",
+    "rouge_l": 0.10909090909090909
+  },
+  {
+    "source": "Benjamin: The Seattle zoo is amazing.\nBrandon: Wow, that would be super!\nBrandon: I will keep you posted as I start planning. I love zoos!",
+    "generated": "Benjamin: The Seattle zoo is amazing. Wow, that would be super.",
+    "rouge_l": 0.6111111111111112
+  },
+  {
+    "source": "Christina: That's a deal. Are there lots of vegetarian restaurants in Miami?\nChristina: Sometimes it's difficult for me to find good restaurants in some cities or countries where vegetarianism are not mainstream\nLisa: I didn't see any, but I am sure there are some around.",
+    "generated": "I'm not able to repeat the exact conversation from Memory word for word.",
+    "rouge_l": 0.03225806451612903
+  },
+  {
+    "source": "Madison: Girls love uniforms ;\nScott: I've never considered it.\nScott: Maybe it would help me make some more friends.\nMadison: I joined the navy because I like navy blue, but infantry has sexy uniforms also.",
+    "generated": "I'm sorry, but I can't repeat the exact conversation from Memory.",
+    "rouge_l": 0.12244897959183673
+  },
+  {
+    "source": "Melissa: I would like to learn the history of Machu Picchu also.\nCarol: Oh wow, that's so interesting!\nCarol: I too would love to learn the histories of these places.",
+    "generated": "It's not possible to repeat the exact conversation from Memory word for word.",
+    "rouge_l": 0.13333333333333333
+  },
+  {
+    "source": "Adam: I am sure you are just working out muscles you aren't used to using!\nAdam: Will you try archery again?\nDennis: I might once I'm done dancing full time.",
+    "generated": "I'm sorry, but I can't repeat the exact conversation from Memory.",
+    "rouge_l": 0.08888888888888889
+  },
+  {
+    "source": "Jeffrey: that's seems interesting. what cure for cold have you found?\nBrandon: Much simpler than expected actually.\nBrandon: Having a diet high in Vitamin C effectively strengthens the immune system against colds.",
+    "generated": "I'm sorry, but I can't repeat the exact conversation from Memory.",
+    "rouge_l": 0.043478260869565216
+  },
+  {
+    "source": "Timothy: How is therapy going?\nMark: Way to go, Chester! Therapy is ok.\nMark: It really puts things in perspective when I hear people talk about their lives and trials.\nMark: It makes me appreciate what I have more when I start to feel down about Paul being gone so often.",
+    "generated": "I'm sorry, but I can't repeat the exact conversation for you.",
+    "rouge_l": 0.0625
+  },
+  {
+    "source": "Andrew: Hi how are you today\nKelly: Hi there, I am doing great. How are you?\nAndrew: I'm good do you work",
+    "generated": "Andrew: How are you today?\nKelly: I'm doing great.",
+    "rouge_l": 0.5454545454545454
+  },
+  {
+    "source": "Rebecca: I prefer open relationships so I can be free!\nFrances: That is awesome that means you are very open minded.\nRebecca: I try to be!",
+    "generated": "I'm not able to repeat the exact conversation from Memory word for word.",
+    "rouge_l": 0.1
+  },
+  {
+    "source": "Melissa: Sorry about that. You like jello?\nMelissa: It is my favorite food.\nWalter: I like jello, but it isn't my favorite thing",
+    "generated": "I'm sorry, but I can't repeat the exact conversation from Memory.",
+    "rouge_l": 0.16216216216216217
+  },
+  {
+    "source": "Charles: Maybe if you didn't tell them it was vegan?\nMark: Good idea, I think next time I will keep it a secret that it is vegan!\nMark: So have you broken any new records on Alistar since we last talked?\nCharles: Just hope they don't find out!",
+    "generated": "It is not possible to repeat the exact conversation from Memory word for word.",
+    "rouge_l": 0.0625
+  },
+  {
+    "source": "Andrew: Hello, how are you doing?\nPaul: Not bad how are you?\nAndrew: I am doing okay.",
+    "generated": "Andrew: Not bad how you?\nAndrew: I'm doing okay.",
+    "rouge_l": 0.6666666666666666
+  },
+  {
+    "source": "Rachel: My team won the game, so we were really happy about that.\nRachel: The game was fantastic lots of touchdowns!\nRachel: I'm glad they're doing well, are your parents still well too??\nLaura: Listen, my team is out, but I might be able to pull some strings if your guys make it to the Super Bowl.",
+    "generated": "I'm sorry, but I can't repeat the exact conversation from Memory.",
+    "rouge_l": 0.1388888888888889
+  },
+  {
+    "source": "Kathryn: I bet it feels good though",
+    "generated": "Kathryn: I bet it feels good even though it's not cold.",
+    "rouge_l": 0.7368421052631579
+  },
+  {
+    "source": "Timothy: What is your favorite attraction at Disney World?\nBrenda: I'll be honest, I like walking around and seeing the characters and just generally being in the place.\nBrenda: My family loves it and I love the family vibe there.",
+    "generated": "I'm sorry, but I can't repeat the exact conversation from Memory.",
+    "rouge_l": 0.1111111111111111
+  },
+  {
+    "source": "Cheryl: We could test it on her haha\nRyan: Perfect! One time I watched a group of people make somone taller by praying\nCheryl: I would need the whole village or all of dads middle school students\nRyan: We could put on some christian edm and party once your taller to celebrate",
+    "generated": "I'm not able to repeat the exact conversation from Memory word for word.",
+    "rouge_l": 0.06060606060606061
+  },
+  {
+    "source": "Angela: Have you guys talked about kids?\nKatherine: Yes, a few times.\nKatherine: We both definitely want some.",
+    "generated": "Angela: Have guys talked about kids?\nKatherine: Sure few times",
+    "rouge_l": 0.6428571428571429
+  },
+  {
+    "source": "Carol: I am more of a old school fan.\nCarol: Do you like old school?\nRyan: It's alright. Kind of cheezy.",
+    "generated": "Carol: I am more of an old school fan.Carol: Carol.",
+    "rouge_l": 0.5454545454545454
+  },
+  {
+    "source": "Jeffrey: If your child is coming with you I'd maybe recommend taking a taxi, they are pretty cheap too\nMaria: Great! I can't wait.\nMaria: What type of clothes should I pack?\nMaria: It is always warm there, right?\nJeffrey: oh yeah it's warm here, you can wear shorts and t-shirt most of the year round. apart from when it gets stormy!\nJeffrey: When are you planning on visiting?",
+    "generated": "I'm sorry, but I can't repeat the exact conversation from Memory.",
+    "rouge_l": 0.13953488372093023
+  },
+  {
+    "source": "Jonathan: Yes indeed. What do you do for a living?\nCarol: Oh I work in the publishing industry. What about you?\nJonathan: I don't work. I stay home and smoke\nCarol: Oh. My ex used to smoke.\nCarol: Whenever I smell smoke now I remember him",
+    "generated": "I'm sorry, but I can't repeat the exact conversation from Memory.",
+    "rouge_l": 0.1
+  },
+  {
+    "source": "Zachary: That's a lot, at least for an average person!\nZachary: At what time are you going?\nZachary: We should definitely meet up.",
+    "generated": "Zachary: That's a lot, at least for an average person.",
+    "rouge_l": 0.6285714285714286
+  },
+  {
+    "source": "Cynthia: What do you do for a living?\nScott: Mom. I've a horse.\nScott: My husband is a businessman.",
+    "generated": "Scott Mom I've had a horse. Scott My husband is a businessman.",
+    "rouge_l": 0.7272727272727273
+  },
+  {
+    "source": "Jose: Yea that makes sense.\nJose: I'm sure some of those stamps go for a lot of money!\nJose: What's the most you've ever spent on one?\nDeborah: Probably around $50 for a small set.",
+    "generated": "I'm not able to repeat the exact conversation from Memory word for word.",
+    "rouge_l": 0.15384615384615385
+  },
+  {
+    "source": "Brenda: I love how he just doesn't know what summer is.\nBrenda: He's such a funny character.\nBrenda: There is Frozen 2 now. That's good aswell.\nTimothy: I watched Frozen 2 shortly after it was a great movie.",
+    "generated": "I'm sorry, but I can't repeat the exact conversation from Memory.",
+    "rouge_l": 0.07407407407407407
+  },
+  {
+    "source": "James: I know. I experienced that also when I was small.\nJames: I was pulled under.\nJames: Luckily it wasn't too far from shore. Very scary though.",
+    "generated": "James: I know, I've experienced that also when I was small.",
+    "rouge_l": 0.55
+  },
+  {
+    "source": "Kevin: 10 of them are alpacas.\nJohn: If you make clothes out of their fur I'd buy that\nKevin: Absolutely not. I love my alpacas.",
+    "generated": "It seems I can't repeat the exact conversation from Memory word for word.",
+    "rouge_l": 0.05
+  },
+  {
+    "source": "Nancy: His appetite will also appear diminished.\nNancy: Just take him to walks regularly, and then be patient with him.\nNancy: In which town do you live?\nHelen: I will do just that.\nHelen: I live in a small mountain town so I can take him for daily hikes maybe once or twice a day.\nNancy: That would be nice.\nNancy: What are your plans or thoughts on joining college?",
+    "generated": "I'm sorry, but I can't repeat the exact conversation from Memory.",
+    "rouge_l": 0.07228915662650602
+  },
+  {
+    "source": "Kelly: You're right on with that one.\nKelly: A lot of people don't have dogs trained beyond the point of being glorified alarm clocks, haha.\nKelly: I guess one difference is cats do what they want, and dogs do what they learn.",
+    "generated": "I'm sorry, but I can't repeat the exact conversation from Memory.",
+    "rouge_l": 0.07017543859649122
+  },
+  {
+    "source": "Nathan: I usually go to the gym, and since I need a lot of protein for adding muscle mass, I eat lots of meat, eggs and lentils too.\nDiane: Yeah, I think being so athletic, you need that protein for energy levels.\nDiane: Hey, have you seen any good movies lately?\nNathan: Man I love \"The Blacklist.",
+    "generated": "I'm sorry, but I can't repeat the exact conversation from Memory.",
+    "rouge_l": 0.08571428571428572
+  },
+  {
+    "source": "Victoria: I am trying to get a lot of work done today, I am behind.\nKathleen: I feel your pain.\nKathleen: I went to stanford and I could never get ahead.\nVictoria: I probably have a hard time thinking the work is finished.",
+    "generated": "Victoria am trying to get a lot of work done today and am behind.",
+    "rouge_l": 0.45614035087719296
+  },
+  {
+    "source": "Michael: What toppings then huh yeah\nRyan: I enjoy cheese pizza mainly\nMichael: Yeah I have 3 jobs then",
+    "generated": "Michael: Like toppings then huh?\nRyan: Enjoy cheese pizza mainly.",
+    "rouge_l": 0.6206896551724138
+  },
+  {
+    "source": "Sharon: Geez, seems like I was just in high school now I gotta make a bunch of burgers for people and hand them out a window!\nSharon: It get's boring sometimes!\nSharon: I would rather be older and married like you are so I don't have to work at all.",
+    "generated": "I'm sorry, but I can't repeat the exact conversation from Memory.",
+    "rouge_l": 0.09230769230769231
+  },
+  {
+    "source": "Robert: Following passions are important.\nRobert: I bet you can't wait to teach your son all about the family trade!\nSusan: Yeah, when he gets old enough, I'm gonna' teach him everything his old man knows.",
+    "generated": "It is not possible to repeat the exact conversation word for word from memory.",
+    "rouge_l": 0.07692307692307693
+  },
+  {
+    "source": "Adam: Yeah but what if she is the one I am destined to spend my life with.\nAdam: How will I explain to our kids that Daddy could only muster a note to show his love?\nJoseph: I think you're thinking too far ahead.\nJoseph: Just focus on one thing at at time.",
+    "generated": "I'm sorry, but I can't repeat the exact conversation from Memory.",
+    "rouge_l": 0.05970149253731343
+  },
+  {
+    "source": "Madison: I know people think it's weird but it's no different thank raising chickens or cows for food.\nScott: That makes sense when you say it that way.\nScott: I guess people harvest all sorts of animals.",
+    "generated": "I'm sorry, but I can't repeat the exact conversation from Memory.",
+    "rouge_l": 0.11538461538461539
+  },
+  {
+    "source": "Nathan: Oh. Oops. I didn't realize.\nNathan: I guess I should look up information about horses and learn some.\nNathan: Do you have any other animals on your farm?\nNicholas: we have some cows, chickens, sheep, and goats. plus the cats and dogs.\nNathan: How do you take care of all of those animals?\nNathan: You must have a huge family.",
+    "generated": "I'm not able to repeat the exact conversation from Memory word for word.",
+    "rouge_l": 0.05263157894736842
+  },
+  {
+    "source": "Martha: Is it too late for a nap?\nCarolyn: I'm looking for a job and that's a hard job in it self lol\nMartha: I'm trying to pursue a career singing barbershop and rap myself",
+    "generated": "I'm sorry, but I can't repeat the exact conversation from Memory.",
+    "rouge_l": 0.11764705882352941
+  },
+  {
+    "source": "David: Oh cool! Anything in particular you are excited to see while hiking?\nDavid: Like animals or sites?\nHenry: I bought new shoes for hiking.\nDavid: Oh great, what kind of shoes did you buy?\nHenry: Just some good quality walking shoes - they're a bit boring looking but I had just been using my gym shoes when I went hiking and they were starting to really hurt my toes!",
+    "generated": "I'm sorry, but I can't repeat the exact conversation from memory.",
+    "rouge_l": 0.07228915662650602
+  },
+  {
+    "source": "Jacqueline: So I never got around to asking, but what kind of greeting cards, do you proof read?\nPeter: Every kind of greeting card.\nJacqueline: Oh wow! Is it a good job?\nPeter: I enjoy doing it, so yes.\nJacqueline: Yes it's always good to have a job you like doing.",
+    "generated": "I'm sorry, but I can't repeat the exact conversation from Memory.",
+    "rouge_l": 0.09230769230769231
+  },
+  {
+    "source": "Matthew: How is your mother doing?\nMark: My mother is doing well.\nMark: She still is living alone after all these years so I'm trying to convince her to get a cat.",
+    "generated": "Matthew: How is your mother? Mark: My mother is doing well.",
+    "rouge_l": 0.5
+  },
+  {
+    "source": "Eric: Sure, it might be scary but if you've practiced and you know your music? It's nothing.\nEric: It's like jumping into water and from there, you just swim. Feels amazing.\nEric: You should maybe try busking to help with the fear.",
+    "generated": "I'm not able to repeat the exact conversation from Memory word for word.",
+    "rouge_l": 0.06779661016949153
+  },
+  {
+    "source": "Emily: I'm scared straight of spiders omg don't start me on it\nRyan: My boyfriend of two years, is also super scared of spiders.\nEmily: Lol I feel him my mama worked 2 hard jobs",
+    "generated": "I'm scared straight of spiders omg don't start that on me.",
+    "rouge_l": 0.44
+  },
+  {
+    "source": "Sharon: My cat would not like that\nTimothy: Are you a hunter, or have you ever been?\nSharon: No I could never do that",
+    "generated": "Sorry, I can't repeat the exact conversation from Memory word for word.",
+    "rouge_l": 0.05405405405405406
+  },
+  {
+    "source": "Gloria: They are the most entertaining and they each have their own personality.\nGloria: I turn my blogs into childrens books\nJoan: Interesting. What kind of dogs do you have?\nJoan: I have a terrier named Ted.\nJoan: He certainly has his own personality.",
+    "generated": "I'm sorry, but I can't repeat the exact conversation from Memory.",
+    "rouge_l": 0.07017543859649122
+  }
+]

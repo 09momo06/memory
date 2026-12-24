@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "purpose": "pipeline test only; not an effectiveness experiment",
+  "steps": 1,
+  "train_groups": 2,
+  "valid_groups": 2,
+  "original_loader_compatible": true,
+  "finite_weights": true,
+  "gradient_norm": 1.7250868082046509,
+  "consistency_err": 4.5299530029296875e-06
+}

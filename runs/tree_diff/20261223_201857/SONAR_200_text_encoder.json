@@ -1,0 +1,71 @@
+{
+  "id": "cointegrated/SONAR_200_text_encoder",
+  "sha": "29f2eac73636d1548c2cb227dbfb2772b31ebc4f",
+  "files": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "52373fe24473b1aa44333d318f578ae6bf04b49b",
+      "size": 1570
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "0e85e93544c87a182fd8d7bdf422fc80bec59370",
+      "size": 5404
+    },
+    {
+      "rfilename": "config.json",
+      "blobId": "5bd8f190943ef674378cde7740e055fe8d4135ef",
+      "size": 812
+    },
+    {
+      "rfilename": "model.safetensors",
+      "blobId": "a44f007a2c9d5f874f40ef92f1f8cf0838a5240f",
+      "size": 3064405288,
+      "lfs": {
+        "sha256": "6b9e604e8707790fcba45add46b068d4f24fd669a2beafce77d582fa4af5f5ac",
+        "size": 3064405288,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "pytorch_model.bin",
+      "blobId": "290dedf7a3eec18c925a41ba437cdacabab4b14d",
+      "size": 3064485337,
+      "lfs": {
+        "sha256": "a70a6723239f732b7eb546cc685e6e13c5bbb863ebc8dc5997cd4382fa4d972a",
+        "size": 3064485337,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "sentencepiece.bpe.model",
+      "blobId": "dc2262d3e1d375b235eb71c24119c8e73f85d4ad",
+      "size": 4852054,
+      "lfs": {
+        "sha256": "14bb8dfb35c0ffdea7bc01e56cea38b9e3d5efcdcb9c251d6b40538e1aab555a",
+        "size": 4852054,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "special_tokens_map.json",
+      "blobId": "770c6f4e25faf27bbc3878b806f2ecfb88c5169e",
+      "size": 4232
+    },
+    {
+      "rfilename": "tokenizer.json",
+      "blobId": "ff0c9559267ddeba25fce01d3431d06d710cafde",
+      "size": 17331224,
+      "lfs": {
+        "sha256": "8ac789ad7dabea44d41537822d48c516ba358374c51813e2cba78c006e150c94",
+        "size": 17331224,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "tokenizer_config.json",
+      "blobId": "f1424d3657c008568198b44be241646482e7e9f2",
+      "size": 39860
+    }
+  ]
+}

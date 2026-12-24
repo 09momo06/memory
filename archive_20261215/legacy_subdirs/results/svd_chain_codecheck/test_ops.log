@@ -1,0 +1,4 @@
+/home/lj/wtr/dmem/.conda/envs/dmem/lib/python3.10/site-packages/torch/nn/modules/transformer.py:385: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+no-restore error (Frobenius): {'merge_adj': 11.06, 'merge_fixed': 13.6, 'merge_global': 10.65, 'dct': 16.12, 'random': 24.85, 'select_fl': 24.92, 'svd': 8.93}
+all ops ok

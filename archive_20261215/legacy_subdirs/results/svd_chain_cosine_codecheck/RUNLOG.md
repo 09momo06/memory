@@ -1,0 +1,5 @@
+# 语义相似度选模更新
+
+将新增svd_chain/train.py的验证与checkpoint选择改为还原句向量和对应原句向量反标准化后的平均余弦相似度mean_cos；记录oldest_pair_cos和逐叶cos，移除候选池检索与Top-1。该指标评价SONAR向量，不包含解码再编码过程。训练损失仍为标准化空间MSE+cos，用户本次要求针对选模评价指标。
+
+更新新增模块的README与测试。6项CPU测试通过，新增测试覆盖非零mu/非均匀sigma、短批次加权及Top-1与cos冲突时按cos选模。使用独立假数据完成2步CPU全流程测试，确认checkpoint为日志中mean_cos最优者。没有改动原实验代码或已有实验输出；未使用GPU或启动正式训练。

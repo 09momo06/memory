@@ -1,0 +1,16 @@
+{
+  "lora_projections": 192,
+  "lora_params": 134217728,
+  "mask_id": 126336,
+  "mask_token": "<|mdm_mask|>",
+  "embedding_norm": 7.804096221923828,
+  "right_context_l2": 54.8551139831543,
+  "block_trace": [
+    "The_ city of France is Paris._____.__",
+    "The capital city of France is Paris."
+  ],
+  "prompt": "The capital city of France is Paris.",
+  "checkpointing": "whole_layer_non_reentrant",
+  "enc_enabled": false,
+  "hidden_size": 4096
+}

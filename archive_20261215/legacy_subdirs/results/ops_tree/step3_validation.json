@@ -1,0 +1,57 @@
+{
+  "passed": true,
+  "operators": {
+    "merge_adj": {
+      "best_step": 11000,
+      "val": 0.33272653818130493,
+      "no_restore": 0.3429650664329529,
+      "reduction_pct": 2.9852977033885475,
+      "final_line": "saved best ckpt to ckpt/ops_tree/merge_adj.pt (step 11000, val 0.3327, no-restore 0.3430, reduction 2.99%)"
+    },
+    "merge_fixed": {
+      "best_step": 6000,
+      "val": 0.37632107734680176,
+      "no_restore": 0.3947923183441162,
+      "reduction_pct": 4.678723505763404,
+      "final_line": "saved best ckpt to ckpt/ops_tree/merge_fixed.pt (step 6000, val 0.3763, no-restore 0.3948, reduction 4.68%)"
+    },
+    "merge_global": {
+      "best_step": 13000,
+      "val": 0.2806243896484375,
+      "no_restore": 0.2916209101676941,
+      "reduction_pct": 3.7708271718009305,
+      "final_line": "saved best ckpt to ckpt/ops_tree/merge_global.pt (step 13000, val 0.2806, no-restore 0.2916, reduction 3.77%)"
+    },
+    "dct": {
+      "best_step": 28500,
+      "val": 0.25595808029174805,
+      "no_restore": 0.38830041885375977,
+      "reduction_pct": 34.08246093390231,
+      "final_line": "saved best ckpt to ckpt/ops_tree/dct.pt (step 28500, val 0.2560, no-restore 0.3883, reduction 34.08%)"
+    },
+    "random": {
+      "best_step": 29999,
+      "val": 0.2700497508049011,
+      "no_restore": 0.5132299065589905,
+      "reduction_pct": 47.38230423564343,
+      "final_line": "saved best ckpt to ckpt/ops_tree/random.pt (step 29999, val 0.2700, no-restore 0.5132, reduction 47.38%)"
+    },
+    "select_fl": {
+      "best_step": 8500,
+      "val": 0.40971440076828003,
+      "no_restore": 0.5641461610794067,
+      "reduction_pct": 27.374423680495376,
+      "final_line": "saved best ckpt to ckpt/ops_tree/select_fl.pt (step 8500, val 0.4097, no-restore 0.5641, reduction 27.37%)"
+    },
+    "svd": {
+      "best_step": 29999,
+      "val": 0.1485183835029602,
+      "no_restore": 0.2245090901851654,
+      "reduction_pct": 33.84749660672151,
+      "final_line": "saved best ckpt to ckpt/ops_tree/svd.pt (step 29999, val 0.1485, no-restore 0.2245, reduction 33.85%)"
+    }
+  },
+  "steps": 30000,
+  "bs": 256,
+  "lr": 0.0003
+}

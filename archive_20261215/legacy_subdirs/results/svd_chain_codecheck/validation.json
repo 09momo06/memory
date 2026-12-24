@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "timestamp": "2026-11-24T15:18:58.123048+08:00",
+  "new_unit_tests": 5,
+  "original_ops_tests_passed": true,
+  "original_tree_tests_passed": true,
+  "original_tree_smoke_passed": true,
+  "gpu_one_update_smoke": {
+    "passed": true,
+    "purpose": "pipeline test only; not an effectiveness experiment",
+    "steps": 1,
+    "train_groups": 2,
+    "valid_groups": 2,
+    "original_loader_compatible": true,
+    "finite_weights": true,
+    "gradient_norm": 1.7250868082046509,
+    "consistency_err": 4.5299530029296875e-06
+  },
+  "existing_tracked_files_unchanged": true,
+  "full_training_started": false,
+  "source_sha256": {
+    "svd_chain/__init__.py": "dc6b1a5498426a0c45459fbbb57a143e3b0585ca6d9889132b611bdf44f32394",
+    "svd_chain/core.py": "b3a4ed0697eeb774d3e044ea04ab8bb34d4b7743e9553e1d7f077570b2de199e",
+    "svd_chain/test_training.py": "52d6081325ea4e0e40e4bcd2e9001d9efe9d455b9cb250f2726099ba302aa9ed",
+    "svd_chain/README.md": "63d4ecc84ca04cb371e36136db6ca016ee01e3aa5fc435ea2adbcc3a9664380a",
+    "svd_chain/train.py": "4548bc1d4f93991eca6eb49578011d9396a6fb9e6b01016c1d24d546a3a2b7b6",
+    "svd_chain/data.py": "ec4187db4b303995fb51f5d87de8bc134cea7f3f83aca361eded7354eca26f6f"
+  }
+}

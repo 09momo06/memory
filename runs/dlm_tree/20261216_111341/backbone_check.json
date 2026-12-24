@@ -1,0 +1,13 @@
+{
+  "mask_id": 126336,
+  "mask_token": "<|mdm_mask|>",
+  "embedding_norm": 7.804096221923828,
+  "right_context_l2": 54.8551139831543,
+  "ten_token_trace": [
+    " Paris.__<|endoftext|><|endoftext|>___<|endoftext|>",
+    " Paris.<|eot_id|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|>"
+  ],
+  "prompt": "The capital city of France is",
+  "outer_checkpoint": false,
+  "hidden_size": 4096
+}

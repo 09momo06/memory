@@ -1,0 +1,9 @@
+{
+  "started_at": "2026-11-24T15:28:02.190165+08:00",
+  "pid": 2702345,
+  "gpu_index": 2,
+  "gpu_pci": "0000:D8:00.0",
+  "command": "python -m svd_chain.train --init ckpt/ops_tree/svd.pt --steps 30000 --bs 4 --accum 4 --lr 1e-4 --run-dir results/svd_chain_v1",
+  "selection": "valid full-chain mean cosine in denormalized SONAR space",
+  "gpu_idle_reservation": false
+}

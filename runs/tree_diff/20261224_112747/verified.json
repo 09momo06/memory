@@ -1,0 +1,59 @@
+{
+  "run": "20261224_112747",
+  "rows": 175,
+  "depths": [
+    8,
+    7,
+    6,
+    5,
+    4,
+    3,
+    2,
+    1
+  ],
+  "figures": 3,
+  "limits": {
+    "test": {
+      "main": null,
+      "dps": null,
+      "small": null,
+      "det": null,
+      "chrono": null,
+      "random": null,
+      "det_chrono": null,
+      "det_random": null
+    },
+    "valid": {
+      "main": null,
+      "dps": null,
+      "small": null,
+      "det": null,
+      "chrono": null,
+      "random": null,
+      "det_chrono": null,
+      "det_random": null
+    }
+  },
+  "coverage": {
+    "test": {
+      "main": null,
+      "dps": null,
+      "small": null,
+      "det": null,
+      "chrono": null,
+      "random": null,
+      "det_chrono": null,
+      "det_random": null
+    },
+    "valid": {
+      "main": null,
+      "dps": null,
+      "small": null,
+      "det": null,
+      "chrono": null,
+      "random": null,
+      "det_chrono": null,
+      "det_random": null
+    }
+  }
+}

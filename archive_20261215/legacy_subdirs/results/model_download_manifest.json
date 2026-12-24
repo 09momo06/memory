@@ -1,0 +1,23 @@
+[
+  {
+    "url": "https://dl.fbaipublicfiles.com/SONAR/sonar_text_encoder.pt",
+    "path": "/mnt/disk2/lj/dmem/.cache/fairseq2/assets/43e937cce6a6a5cd5730cf66/sonar_text_encoder.pt",
+    "bytes": 3064513202,
+    "sha256_local": "b46ffc66abd0519ce6693797eaf8b15da9011159eae18d99900c273a54208bf7",
+    "validation": "HTTPS official asset; HTTP byte length; ZIP CRC when applicable; local SHA256 recorded"
+  },
+  {
+    "url": "https://dl.fbaipublicfiles.com/SONAR/sonar_text_decoder.pt",
+    "path": "/mnt/disk2/lj/dmem/.cache/fairseq2/assets/dd6b263a791ecff9b7dd5bff/sonar_text_decoder.pt",
+    "bytes": 4517271775,
+    "sha256_local": "20bcd4703962910c6e3c24be99082ec29f1fef6af2c0b1cf527a4cd705486aa0",
+    "validation": "HTTPS official asset; HTTP byte length; ZIP CRC when applicable; local SHA256 recorded"
+  },
+  {
+    "url": "https://dl.fbaipublicfiles.com/SONAR/sentencepiece.source.256000.model",
+    "path": "/mnt/disk2/lj/dmem/.cache/fairseq2/assets/538cc2c5593d2eec13df5a8f/sentencepiece.source.256000.model",
+    "bytes": 4852054,
+    "sha256_local": "14bb8dfb35c0ffdea7bc01e56cea38b9e3d5efcdcb9c251d6b40538e1aab555a",
+    "validation": "HTTPS official asset; HTTP byte length; ZIP CRC when applicable; local SHA256 recorded"
+  }
+]

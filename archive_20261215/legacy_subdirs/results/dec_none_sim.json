@@ -1,0 +1,1 @@
+{"name": "none_sim", "n_sent": 13536, "BLEU4": 34.0, "ROUGE_L": 50.51, "chrF": 47.71, "num_recall": 0.5696, "n_num": 79, "name_recall": 0.5102, "n_name": 2989, "speaker_acc": 0.7334, "speaker_format": 0.0014, "speaker_missing": 0.0707, "speaker_swap": 0.1642, "speaker_other": 0.0303, "n_speaker_swap": 2223}

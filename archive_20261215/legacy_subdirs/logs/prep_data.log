@@ -1,0 +1,18 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+test: 10 convs (dropped 0 short), 846 blocks, 13536 sents
+valid: 253 convs (dropped 47 short), 806 blocks, 12896 sents
+train: 8870 convs (dropped 1270 short), 28384 blocks, 454144 sents
+LoCoMo 样例：
+  Caroline: Hey Mel! Good to see you!
+  Caroline: How have you been?
+  Melanie: Hey Caroline! Good to see you!
+  Melanie: I'm swamped with the kids & work.
+  Melanie: What's up with you? Anything new?
+  Caroline: I went to a LGBTQ support group yesterday and it was so powerful.
+MSC 样例：
+  Katherine: Hello, how are you doing?
+  Angela: Goood, been sober for over a year now. You?
+  Katherine: Congratulations on the sobriety! I'm good.
+  Katherine: What is your job?
+  Angela: I own mark's mechanic and more, ever heard of it?
+  Katherine: No, I haven't. I'm a beach lifeguard, so I don't know about mechanics.

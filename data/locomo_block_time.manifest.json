@@ -1,0 +1,8 @@
+{
+  "output": "data/locomo_block_time.json",
+  "output_sha256": "55add6eac6972061461ac2e63ce71e74d09ef826cac48ea424878623389d1714",
+  "block_count": 846,
+  "crossing_blocks": 245,
+  "blocks_without_time": 0,
+  "source_sha256": "79fa87e90f04081343b8c8debecb80a9a6842b76a7aa537dc9fdf651ea698ff4"
+}

@@ -1,0 +1,322 @@
+[
+  {
+    "source": "Martha: I think that we should go see Queens of the Stone Age live!.",
+    "generated": "Martha: I think we should go to Queens of Stone Age live there",
+    "rouge_l": 0.8148148148148148
+  },
+  {
+    "source": "Jerry: The body works in mysterious ways!\nMaria: I tried some of the fish I caught, I still don't like to eat fish.\nJerry: What kind of fish are in your private lake.",
+    "generated": "Jerry: I tried getting some fish caught but still don't eat the fish",
+    "rouge_l": 0.4583333333333333
+  },
+  {
+    "source": "Melissa: Are you travelling with friends or alone?\nCarol: I will! I'm going with a travel group, but no one I know.\nCarol: I thought it would be a nice way to meet people.\nMelissa: Yeah that does sound like a good way to meet people.\nMelissa: Have you ever done a group trip like that before?\nCarol: No, this is the first time!",
+    "generated": "I'm either travelling alone or a group trip with no one I Carol. Melissa: I've done a group trip before but this is the first time. Carol: Me too. I thought it's a good way to meet people. Melissa: Me too. I think it's a good way to meet people.",
+    "rouge_l": 0.3865546218487395
+  },
+  {
+    "source": "Thomas: I am getting a degree in linguistics.\nThomas: We had to do a thesis on pirate jargon\nAmy: That's hilarious! I knitted my cat speckles a pirate hat for halloween!",
+    "generated": "Thomas: Amy getting degree linguistics Thomas: Had do thesis pirate jargon's hilarious",
+    "rouge_l": 0.5333333333333333
+  },
+  {
+    "source": "Carol: I am off from the 20th till the 28th at the end of the month.\nCarol: I will probably make it to you by Wednesday the 24th and be able to spend till Friday in Santa Monica if you are fine with showing me around.\nJohn: I sent you the email about places to visit.",
+    "generated": "Carol: I off 10th till 18th month. John: Maybe Tuesday? Carol: Maybe Tues Wed Thurs Wed Thurs Wed Thurs. John: Spend Friday Fri in Santa Monica. Carol: Sent email with places. John: Sent email with places. John: Sent email with email with places. Carol: Sent email with places. Carol: Sent email with email with places. John: Sent email with places. John: Sent email with email with places.",
+    "rouge_l": 0.2601626016260163
+  },
+  {
+    "source": "Evelyn: That is nice, sometimes restaurants take themselves too seriously.\nEvelyn: Do you let your staff wear crocs?\nTyler: It has never come up, but I think people should wear shoes that are going to protect their feet and not look out of place",
+    "generated": "Evelyn: It's nice that some restaurants don't take themselves seriously. Tyler: The staff wear crocs. Evelyn: I've never come before. Tyler: People wear shoes to protect their feet and they look out of place. Tyler: It's a nice place. Evelyn: I haven't been yet. Tyler: It's a nice place. Evelyn: I haven't been yet.",
+    "rouge_l": 0.4380952380952381
+  },
+  {
+    "source": "Paul: I got it because my roommate dared me to, so we went to this sketchy guy's house who did it in his basement.\nPaul: The next day my back was super red and inflamed, I had to go to the hospital!\nPaul: What kind of tattoo did you get?\nPaul: Hopefully yours means more to you than mine does.",
+    "generated": "Paul: I got because of the guy dared and did.\nPaul: Paul because of sketchy guy and the guy had his house in the basement. Paul Next day was super red and inflamed and had to go to the hospital. Paul: The tattoo that I got. Paul Hopefully that means it's mine. Paul: I'm glad I got it. Paul: I'm glad glad. Paul: I'm glad I. Paul: I'm glad I'm glad. Paul",
+    "rouge_l": 0.4316546762589928
+  },
+  {
+    "source": "Linda: Me either I am moving\nKaren: Too much sun brings out my freckles..\nKaren: Where are u moving to",
+    "generated": "Linda: Either I am moving Too much sun brings out freckles too",
+    "rouge_l": 0.6875
+  },
+  {
+    "source": "Gloria: It is my job too\nMark: I like to play pool in new york city, that is my favorite place to be\nGloria: That sounds great. I like washington.\nMark: What team do you play for?",
+    "generated": "Gloria: It's my job\nMark: I play pool New York City is my favorite place\nGloria: Oh great I like Washington",
+    "rouge_l": 0.6779661016949152
+  },
+  {
+    "source": "Nathan: It is a TV show on NBC.\nNathan: Have you watched it?\nDiane: I don't think I've seen it. What's it about?\nDiane: I spend most of my time watching sports when I'm at home.",
+    "generated": "Nathan watched TV show Diane don't think seen Diane sports most time when home",
+    "rouge_l": 0.4727272727272727
+  },
+  {
+    "source": "Samantha: That's a solid plan.\nSamantha: Perhaps you could ask for some tips or maybe even see if they'll let you play a song or two?\nDaniel: I definitely ask for a lot of tips.\nDaniel: I never thought about asking them if i could play though.",
+    "generated": "Samantha: I have a solid plan.\nDaniel: You perhaps?",
+    "rouge_l": 0.1724137931034483
+  },
+  {
+    "source": "Kathleen: And I love to cook them, I love cooking as well.\nLauren: Being a cancer survivor I need to watch what I eat\nKathleen: Yes you do, fish is really healthy.\nLauren: Especially those with the healthy fats like salmon\nKathleen: I love salmon, I can eat every day.",
+    "generated": "Kathleen: And I can cook to give them the food they need.",
+    "rouge_l": 0.1935483870967742
+  },
+  {
+    "source": "Melissa: Ok. Tell me something embarrassing about you.\nWalter: I am a very avid member of the ymca, I go there every day!\nMelissa: That is not embarrassing!",
+    "generated": "Melissa: I'm very avid member ymca and go there everyday. Melissa:Walter tell me something embarrassing about you Melissa:That's not very embarrassing",
+    "rouge_l": 0.4528301886792453
+  },
+  {
+    "source": "Richard: What is your favorite food?\nFrances: Pizza margherita with thin crust. Whats yours?\nRichard: That pizza sounds real good.",
+    "generated": "Richard: Pizza, margherita thin crust, crusts's yours?",
+    "rouge_l": 0.42857142857142855
+  },
+  {
+    "source": "Ashley: Stood in the corner?\nRyan: All computers have some kind of grounding.\nRyan: It protects the user from electrocution.",
+    "generated": "Ryan: Most computers have some grounding Ryan: Ashley stowed in a corner Ryan: Ashley kind of grounding Ryan: It protects the user from electrocution Ryan: Ashley What is grounding? Ryan: Ashley What is grounding in computer? Ryan: Grounding is when the case of the computer is connected to the ground Ryan: It prevents the electricity from flowing through the case and into the user.",
+    "rouge_l": 0.3333333333333333
+  },
+  {
+    "source": "Mark: I just have to figure out exactly where.",
+    "generated": "Mark: I just have to try to figure out exactly where it is.",
+    "rouge_l": 0.8181818181818182
+  },
+  {
+    "source": "Joseph: How is your brother doing?\nThomas: He is doing well.\nThomas: He just had his 5th birthday and has decide he wants to start playing tennis like our mom.\nJoseph: Wow! Your mom been playing Tennis long?\nJoseph: Do you play tennis at all?\nJoseph: I love surfing very much and spend lots of time on it.",
+    "generated": "Joseph: Thomas brother? Joseph: How? Thomas: How are you? Joseph: I had my 5th birthday and decided to start playing tennis.",
+    "rouge_l": 0.27848101265822783
+  },
+  {
+    "source": "Thomas: I'll be free over the weekend!\nJoseph: I performed in 4 circus shows over the weekend!\nThomas: Awesome! How did they go?\nJoseph: It went very well.\nJoseph: I know you don't like clowns, but I got to dress up as one this weekend and it was really fun!\nThomas: Yeah clowns scare me but I am glad you had fun.",
+    "generated": "Thomas'll:\nJoseph:\nJoseph:\nThomas:\nThomas:",
+    "rouge_l": 0.14285714285714285
+  },
+  {
+    "source": "Kathleen: Very cool. Do you surf too?",
+    "generated": "Kathleen: Very cool!\nKathleen: Do you surf too?",
+    "rouge_l": 0.9333333333333333
+  },
+  {
+    "source": "Kevin: It is quite an engaging landscape if you enjoy that type of thing.\nKevin: I like living here.\nJohn: What else would you enjoy doing if you came to visit me?\nKevin: I would love to visit the vineyards in California.",
+    "generated": "Kevin: Quite a very engaging landscape if you enjoy that type of thing.",
+    "rouge_l": 0.4
+  },
+  {
+    "source": "Benjamin: The Seattle zoo is amazing.\nBrandon: Wow, that would be super!\nBrandon: I will keep you posted as I start planning. I love zoos!",
+    "generated": "Benjamin: Seattle zoo is amazing!\nBrandon: Wow that would be super",
+    "rouge_l": 0.6111111111111112
+  },
+  {
+    "source": "Christina: That's a deal. Are there lots of vegetarian restaurants in Miami?\nChristina: Sometimes it's difficult for me to find good restaurants in some cities or countries where vegetarianism are not mainstream\nLisa: I didn't see any, but I am sure there are some around.",
+    "generated": "Christina: Same deal, there's a lot of vegetarian restaurants in Miami. Lisa: Sometimes it's difficult to find small restaurants in cities or other countries. Lisa: I didn't see any, but I'm sure some are around. Lisa: I'm sure there are other countries where vegetarianism is mainstream too.",
+    "rouge_l": 0.6
+  },
+  {
+    "source": "Madison: Girls love uniforms ;\nScott: I've never considered it.\nScott: Maybe it would help me make some more friends.\nMadison: I joined the navy because I like navy blue, but infantry has sexy uniforms also.",
+    "generated": "Madison: I joined Navy not Navy Blue Infantry and Infantry we wear uniforms also",
+    "rouge_l": 0.36
+  },
+  {
+    "source": "Melissa: I would like to learn the history of Machu Picchu also.\nCarol: Oh wow, that's so interesting!\nCarol: I too would love to learn the histories of these places.",
+    "generated": "Carol: I'd love to learn about the histories of the places too.",
+    "rouge_l": 0.4090909090909091
+  },
+  {
+    "source": "Adam: I am sure you are just working out muscles you aren't used to using!\nAdam: Will you try archery again?\nDennis: I might once I'm done dancing full time.",
+    "generated": "Adam'm pretty sure I'm working out muscles that aren't being used.",
+    "rouge_l": 0.34782608695652173
+  },
+  {
+    "source": "Jeffrey: that's seems interesting. what cure for cold have you found?\nBrandon: Much simpler than expected actually.\nBrandon: Having a diet high in Vitamin C effectively strengthens the immune system against colds.",
+    "generated": "Brandon: It seems very interesting if a cure for colds is found.",
+    "rouge_l": 0.2222222222222222
+  },
+  {
+    "source": "Timothy: How is therapy going?\nMark: Way to go, Chester! Therapy is ok.\nMark: It really puts things in perspective when I hear people talk about their lives and trials.\nMark: It makes me appreciate what I have more when I start to feel down about Paul being gone so often.",
+    "generated": "Timothy: What's therapy going?\nMark: Way to Chester?",
+    "rouge_l": 0.23333333333333334
+  },
+  {
+    "source": "Andrew: Hi how are you today\nKelly: Hi there, I am doing great. How are you?\nAndrew: I'm good do you work",
+    "generated": "Andrew: How are you today?\nKelly: I'm doing great!",
+    "rouge_l": 0.5454545454545454
+  },
+  {
+    "source": "Rebecca: I prefer open relationships so I can be free!\nFrances: That is awesome that means you are very open minded.\nRebecca: I try to be!",
+    "generated": "Rebecca: I prefer open relationships, so we can be open and free.",
+    "rouge_l": 0.47368421052631576
+  },
+  {
+    "source": "Melissa: Sorry about that. You like jello?\nMelissa: It is my favorite food.\nWalter: I like jello, but it isn't my favorite thing",
+    "generated": "Melissa: I like that jello, but isn't my favorite food.",
+    "rouge_l": 0.5142857142857142
+  },
+  {
+    "source": "Charles: Maybe if you didn't tell them it was vegan?\nMark: Good idea, I think next time I will keep it a secret that it is vegan!\nMark: So have you broken any new records on Alistar since we last talked?\nCharles: Just hope they don't find out!",
+    "generated": "Maybe Charles didn't tell them vegan\nMark has new records since we talked",
+    "rouge_l": 0.375
+  },
+  {
+    "source": "Andrew: Hello, how are you doing?\nPaul: Not bad how are you?\nAndrew: I am doing okay.",
+    "generated": "Andrew: Hello how are you doing?\nPaul: Not bad you are",
+    "rouge_l": 0.7142857142857143
+  },
+  {
+    "source": "Rachel: My team won the game, so we were really happy about that.\nRachel: The game was fantastic lots of touchdowns!\nRachel: I'm glad they're doing well, are your parents still well too??\nLaura: Listen, my team is out, but I might be able to pull some strings if your guys make it to the Super Bowl.",
+    "generated": "Rachel: My team won the game and I'm really happy about it. Rachel: I'm glad they're all so now and I have parents still. Rachel: Listen but I might pull strings if you guys make a Super Bowl. Laura: The game had lots of touchdowns. Laura: 10 touchdowns. Laura: I might also pull some strings if you guys make a Super Bowl.",
+    "rouge_l": 0.46774193548387094
+  },
+  {
+    "source": "Kathryn: I bet it feels good though",
+    "generated": "Kathryn: I bet that feels nice, though.",
+    "rouge_l": 0.7142857142857143
+  },
+  {
+    "source": "Timothy: What is your favorite attraction at Disney World?\nBrenda: I'll be honest, I like walking around and seeing the characters and just generally being in the place.\nBrenda: My family loves it and I love the family vibe there.",
+    "generated": "Timothy: What's your favorite attraction at Disney World?'ll'll honest",
+    "rouge_l": 0.37735849056603776
+  },
+  {
+    "source": "Cheryl: We could test it on her haha\nRyan: Perfect! One time I watched a group of people make somone taller by praying\nCheryl: I would need the whole village or all of dads middle school students\nRyan: We could put on some christian edm and party once your taller to celebrate",
+    "generated": "Cheryl: Could you test it to her?\nRyan: Sure!",
+    "rouge_l": 0.19672131147540983
+  },
+  {
+    "source": "Angela: Have you guys talked about kids?\nKatherine: Yes, a few times.\nKatherine: We both definitely want some.",
+    "generated": "Angela: Have guys talked about kids?\nKatherine: A few times",
+    "rouge_l": 0.7142857142857143
+  },
+  {
+    "source": "Carol: I am more of a old school fan.\nCarol: Do you like old school?\nRyan: It's alright. Kind of cheezy.",
+    "generated": "Carol: Do old school? It's alright Kind of cheezy.",
+    "rouge_l": 0.625
+  },
+  {
+    "source": "Jeffrey: If your child is coming with you I'd maybe recommend taking a taxi, they are pretty cheap too\nMaria: Great! I can't wait.\nMaria: What type of clothes should I pack?\nMaria: It is always warm there, right?\nJeffrey: oh yeah it's warm here, you can wear shorts and t-shirt most of the year round. apart from when it gets stormy!\nJeffrey: When are you planning on visiting?",
+    "generated": "Jeffrey: If the child will come...\nMaria: I'm visiting.",
+    "rouge_l": 0.14457831325301204
+  },
+  {
+    "source": "Jonathan: Yes indeed. What do you do for a living?\nCarol: Oh I work in the publishing industry. What about you?\nJonathan: I don't work. I stay home and smoke\nCarol: Oh. My ex used to smoke.\nCarol: Whenever I smell smoke now I remember him",
+    "generated": "Jonathan: Indeed how do you make living? work in the publishing industry? Carol: Don't work stay home Carol: Ex smoked whenever smoke now reminds him",
+    "rouge_l": 0.5753424657534246
+  },
+  {
+    "source": "Zachary: That's a lot, at least for an average person!\nZachary: At what time are you going?\nZachary: We should definitely meet up.",
+    "generated": "Zachary: That's a lot, at least for an average person.",
+    "rouge_l": 0.6285714285714286
+  },
+  {
+    "source": "Cynthia: What do you do for a living?\nScott: Mom. I've a horse.\nScott: My husband is a businessman.",
+    "generated": "Scottynthia Scott I've had a horse\nScott My husband is a businessman",
+    "rouge_l": 0.6666666666666666
+  },
+  {
+    "source": "Jose: Yea that makes sense.\nJose: I'm sure some of those stamps go for a lot of money!\nJose: What's the most you've ever spent on one?\nDeborah: Probably around $50 for a small set.",
+    "generated": "Jose: I've got some stamps that go for a lot of money.",
+    "rouge_l": 0.39215686274509803
+  },
+  {
+    "source": "Brenda: I love how he just doesn't know what summer is.\nBrenda: He's such a funny character.\nBrenda: There is Frozen 2 now. That's good aswell.\nTimothy: I watched Frozen 2 shortly after it was a great movie.",
+    "generated": "Timothy: I love him but he doesn't know it's summer.",
+    "rouge_l": 0.2641509433962264
+  },
+  {
+    "source": "James: I know. I experienced that also when I was small.\nJames: I was pulled under.\nJames: Luckily it wasn't too far from shore. Very scary though.",
+    "generated": "James: James knew I had experienced it also back when I was small.",
+    "rouge_l": 0.3902439024390244
+  },
+  {
+    "source": "Kevin: 10 of them are alpacas.\nJohn: If you make clothes out of their fur I'd buy that\nKevin: Absolutely not. I love my alpacas.",
+    "generated": "Kevin: If I saw clothes made of their fur, I'd buy them",
+    "rouge_l": 0.46153846153846156
+  },
+  {
+    "source": "Nancy: His appetite will also appear diminished.\nNancy: Just take him to walks regularly, and then be patient with him.\nNancy: In which town do you live?\nHelen: I will do just that.\nHelen: I live in a small mountain town so I can take him for daily hikes maybe once or twice a day.\nNancy: That would be nice.\nNancy: What are your plans or thoughts on joining college?",
+    "generated": "Nancy: This appetite has diminished. Nancy: He walks regularly and patiently. Helen: I live in a small mountain town and hikes maybe twice a day. Nancy: That's nice. Helen: I have thoughts of joining the military. Nancy: That's interesting. Nancy: What would you do in the military?",
+    "rouge_l": 0.42016806722689076
+  },
+  {
+    "source": "Kelly: You're right on with that one.\nKelly: A lot of people don't have dogs trained beyond the point of being glorified alarm clocks, haha.\nKelly: I guess one difference is cats do what they want, and dogs do what they learn.",
+    "generated": "Kelly: You're one of them.\nKelly: Kelly're Kelly.",
+    "rouge_l": 0.2222222222222222
+  },
+  {
+    "source": "Nathan: I usually go to the gym, and since I need a lot of protein for adding muscle mass, I eat lots of meat, eggs and lentils too.\nDiane: Yeah, I think being so athletic, you need that protein for energy levels.\nDiane: Hey, have you seen any good movies lately?\nNathan: Man I love \"The Blacklist.",
+    "generated": "Nathan: Seen any movies lately?\nNathan: I love Black blacklist",
+    "rouge_l": 0.26865671641791045
+  },
+  {
+    "source": "Victoria: I am trying to get a lot of work done today, I am behind.\nKathleen: I feel your pain.\nKathleen: I went to stanford and I could never get ahead.\nVictoria: I probably have a hard time thinking the work is finished.",
+    "generated": "Victoria: Victoria and Kathleen: Victoria andVictoria: Victoria and Kathleen: Victoria",
+    "rouge_l": 0.1509433962264151
+  },
+  {
+    "source": "Michael: What toppings then huh yeah\nRyan: I enjoy cheese pizza mainly\nMichael: Yeah I have 3 jobs then",
+    "generated": "Michael: Enjoy cheese pizza mainly\nRyan: I have like three jobs then",
+    "rouge_l": 0.5806451612903226
+  },
+  {
+    "source": "Sharon: Geez, seems like I was just in high school now I gotta make a bunch of burgers for people and hand them out a window!\nSharon: It get's boring sometimes!\nSharon: I would rather be older and married like you are so I don't have to work at all.",
+    "generated": "Sharon: I'd rather be older like that I don't have to work",
+    "rouge_l": 0.36363636363636365
+  },
+  {
+    "source": "Robert: Following passions are important.\nRobert: I bet you can't wait to teach your son all about the family trade!\nSusan: Yeah, when he gets old enough, I'm gonna' teach him everything his old man knows.",
+    "generated": "Robert: Bet I can't wait to teach my son about the family trade",
+    "rouge_l": 0.46153846153846156
+  },
+  {
+    "source": "Adam: Yeah but what if she is the one I am destined to spend my life with.\nAdam: How will I explain to our kids that Daddy could only muster a note to show his love?\nJoseph: I think you're thinking too far ahead.\nJoseph: Just focus on one thing at at time.",
+    "generated": "Adam: But if only if one son was destined to live this life...",
+    "rouge_l": 0.208955223880597
+  },
+  {
+    "source": "Madison: I know people think it's weird but it's no different thank raising chickens or cows for food.\nScott: That makes sense when you say it that way.\nScott: I guess people harvest all sorts of animals.",
+    "generated": "It's weird because it's different from raising chickens and cows for food.",
+    "rouge_l": 0.41509433962264153
+  },
+  {
+    "source": "Nathan: Oh. Oops. I didn't realize.\nNathan: I guess I should look up information about horses and learn some.\nNathan: Do you have any other animals on your farm?\nNicholas: we have some cows, chickens, sheep, and goats. plus the cats and dogs.\nNathan: How do you take care of all of those animals?\nNathan: You must have a huge family.",
+    "generated": "Nathan: Oops didn't realize I should give some information about the animals",
+    "rouge_l": 0.29333333333333333
+  },
+  {
+    "source": "Martha: Is it too late for a nap?\nCarolyn: I'm looking for a job and that's a hard job in it self lol\nMartha: I'm trying to pursue a career singing barbershop and rap myself",
+    "generated": "Martha: I'm also pursuing a career singing barbershop rap myself",
+    "rouge_l": 0.3673469387755102
+  },
+  {
+    "source": "David: Oh cool! Anything in particular you are excited to see while hiking?\nDavid: Like animals or sites?\nHenry: I bought new shoes for hiking.\nDavid: Oh great, what kind of shoes did you buy?\nHenry: Just some good quality walking shoes - they're a bit boring looking but I had just been using my gym shoes when I went hiking and they were starting to really hurt my toes!",
+    "generated": "David: Oh Henry, anything in particular that gets you excited while hiking? Henry: I love hiking at national parks. Henry: I love buying hiking shoes. David: So which shoes do you buy? hiking shoes or running shoes? Henry: I buy hiking shoes. Henry: They are usually of good quality. Henry: Running shoes are pretty boring. Henry: They start hurting my toes. Henry: I'm using my gym shoes as hiking shoes when I'm hiking. Henry",
+    "rouge_l": 0.3972602739726027
+  },
+  {
+    "source": "Jacqueline: So I never got around to asking, but what kind of greeting cards, do you proof read?\nPeter: Every kind of greeting card.\nJacqueline: Oh wow! Is it a good job?\nPeter: I enjoy doing it, so yes.\nJacqueline: Yes it's always good to have a job you like doing.",
+    "generated": "Peterquaceline never never asked what kind of cards to proofread?",
+    "rouge_l": 0.1935483870967742
+  },
+  {
+    "source": "Matthew: How is your mother doing?\nMark: My mother is doing well.\nMark: She still is living alone after all these years so I'm trying to convince her to get a cat.",
+    "generated": "Matthew: Your mother how's this?\nMark: My mother how?",
+    "rouge_l": 0.27906976744186046
+  },
+  {
+    "source": "Eric: Sure, it might be scary but if you've practiced and you know your music? It's nothing.\nEric: It's like jumping into water and from there, you just swim. Feels amazing.\nEric: You should maybe try busking to help with the fear.",
+    "generated": "Eric: Sure it might be scary, but I've practiced playing music.",
+    "rouge_l": 0.3508771929824561
+  },
+  {
+    "source": "Emily: I'm scared straight of spiders omg don't start me on it\nRyan: My boyfriend of two years, is also super scared of spiders.\nEmily: Lol I feel him my mama worked 2 hard jobs",
+    "generated": "Emily'm scared straight spiders\nRyanmy boyfriend two also super scared spiders too",
+    "rouge_l": 0.44
+  },
+  {
+    "source": "Sharon: My cat would not like that\nTimothy: Are you a hunter, or have you ever been?\nSharon: No I could never do that",
+    "generated": "Sharon: A cat would like a hunter? Timothy: No could never do",
+    "rouge_l": 0.5555555555555556
+  },
+  {
+    "source": "Gloria: They are the most entertaining and they each have their own personality.\nGloria: I turn my blogs into childrens books\nJoan: Interesting. What kind of dogs do you have?\nJoan: I have a terrier named Ted.\nJoan: He certainly has his own personality.",
+    "generated": "Gloria: I most entertaining because each one has its own personality.",
+    "rouge_l": 0.2545454545454545
+  }
+]

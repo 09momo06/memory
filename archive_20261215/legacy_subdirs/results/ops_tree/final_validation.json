@@ -1,0 +1,171 @@
+{
+  "passed": true,
+  "timestamp": "2026-11-23T16:04:37.921297+08:00",
+  "ranked": [
+    {
+      "op": "svd",
+      "single": 0.9652,
+      "balanced": 0.6855,
+      "chain": 0.6105,
+      "by_depth": {
+        "1": 0.9662,
+        "2": 0.643,
+        "3": 0.4997
+      },
+      "gains_pp": {
+        "single": 6.47,
+        "balanced": 5.1,
+        "chain": 4.06
+      },
+      "m1": 0.4922,
+      "m2": 0.5072,
+      "m2_minus_m1_pp": 1.5,
+      "BLEU4": 12.75,
+      "name_recall": 0.6491,
+      "speaker_swap": 0.0538,
+      "drop_1_to_3_pp": 46.65
+    },
+    {
+      "op": "dct",
+      "single": 0.974,
+      "balanced": 0.4641,
+      "chain": 0.4701,
+      "by_depth": {
+        "1": 0.9748,
+        "2": 0.4628,
+        "3": 0.2223
+      },
+      "gains_pp": {
+        "single": 7.31,
+        "balanced": 5.18,
+        "chain": 4.44
+      },
+      "m1": 0.4417,
+      "m2": 0.003,
+      "m2_minus_m1_pp": -43.87,
+      "BLEU4": 15.13,
+      "name_recall": 0.2575,
+      "speaker_swap": 0.268,
+      "drop_1_to_3_pp": 75.25
+    },
+    {
+      "op": "random",
+      "single": 0.9404,
+      "balanced": 0.476,
+      "chain": 0.4071,
+      "by_depth": {
+        "1": 0.941,
+        "2": 0.4596,
+        "3": 0.1453
+      },
+      "gains_pp": {
+        "single": 7.68,
+        "balanced": 1.06,
+        "chain": 1.6
+      },
+      "m1": 0.128,
+      "m2": 0.1626,
+      "m2_minus_m1_pp": 3.46,
+      "BLEU4": 2.56,
+      "name_recall": 0.0393,
+      "speaker_swap": 0.2037,
+      "drop_1_to_3_pp": 79.57
+    },
+    {
+      "op": "merge_fixed",
+      "single": 0.6447,
+      "balanced": 0.2487,
+      "chain": 0.2629,
+      "by_depth": {
+        "1": 0.6452,
+        "2": 0.2476,
+        "3": 0.0808
+      },
+      "gains_pp": {
+        "single": 15.03,
+        "balanced": 1.23,
+        "chain": 3.96
+      },
+      "m1": 0.0817,
+      "m2": 0.0799,
+      "m2_minus_m1_pp": -0.18,
+      "BLEU4": 2.5,
+      "name_recall": 0.1003,
+      "speaker_swap": 0.372,
+      "drop_1_to_3_pp": 56.44
+    },
+    {
+      "op": "select_fl",
+      "single": 0.5004,
+      "balanced": 0.2517,
+      "chain": 0.251,
+      "by_depth": {
+        "1": 0.501,
+        "2": 0.2648,
+        "3": 0.0918
+      },
+      "gains_pp": {
+        "single": 0.3,
+        "balanced": 0.25,
+        "chain": 0.23
+      },
+      "m1": 0.0775,
+      "m2": 0.1061,
+      "m2_minus_m1_pp": 2.86,
+      "BLEU4": 10.17,
+      "name_recall": 0.1111,
+      "speaker_swap": 0.2449,
+      "drop_1_to_3_pp": 40.92
+    },
+    {
+      "op": "merge_adj",
+      "single": 0.5153,
+      "balanced": 0.2394,
+      "chain": 0.2433,
+      "by_depth": {
+        "1": 0.5145,
+        "2": 0.2375,
+        "3": 0.1159
+      },
+      "gains_pp": {
+        "single": 3.19,
+        "balanced": 1.54,
+        "chain": 1.41
+      },
+      "m1": 0.1346,
+      "m2": 0.0971,
+      "m2_minus_m1_pp": -3.75,
+      "BLEU4": 11.04,
+      "name_recall": 0.1382,
+      "speaker_swap": 0.2695,
+      "drop_1_to_3_pp": 39.86
+    },
+    {
+      "op": "merge_global",
+      "single": 0.5008,
+      "balanced": 0.2309,
+      "chain": 0.2375,
+      "by_depth": {
+        "1": 0.5013,
+        "2": 0.22,
+        "3": 0.1351
+      },
+      "gains_pp": {
+        "single": 2.22,
+        "balanced": 1.0,
+        "chain": 0.82
+      },
+      "m1": 0.1421,
+      "m2": 0.128,
+      "m2_minus_m1_pp": -1.41,
+      "BLEU4": 16.25,
+      "name_recall": 0.2236,
+      "speaker_swap": 0.1995,
+      "drop_1_to_3_pp": 36.62
+    }
+  ],
+  "smallest_1_to_3_drop": "merge_global",
+  "protected_files_unchanged": 213,
+  "source_unchanged": true,
+  "optional_decodes_executed": false
+}

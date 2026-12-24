@@ -1,0 +1,43 @@
+{
+  "run_id": "20261216_165603",
+  "stage0_preflight": {
+    "status": "FAIL",
+    "started_at": 1797411363.2908401,
+    "reason": "probe failed\n\nLoading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]\nLoading checkpoint shards:  17%|█▋        | 1/6 [00:00<00:03,  1.54it/s]\nLoading checkpoint shards:  33%|███▎      | 2/6 [00:01<00:02,  1.34it/s]\nLoading checkpoint shards:  50%|█████     | 3/6 [00:02<00:02,  1.19it/s]\nLoading checkpoint shards:  67%|██████▋   | 4/6 [00:03<00:01,  1.31it/s]\nLoading checkpoint shards:  83%|████████▎ | 5/6 [00:03<00:00,  1.24it/s]\nLoading checkpoint shards: 100%|██████████| 6/6 [00:04<00:00,  1.41it/s]\nLoading checkpoint shards: 100%|██████████| 6/6 [00:04<00:00,  1.35it/s]\nTraceback (most recent call last):\n  File \"/mnt/disk2/lj/dmem/.conda/envs/dmem_dlm/lib/python3.10/runpy.py\", line 196, in _run_module_as_main\n    return _run_code(code, main_globals, None,\n  File \"/mnt/disk2/lj/dmem/.conda/envs/dmem_dlm/lib/python3.10/runpy.py\", line 86, in _run_code\n    exec(code, run_globals)\n  File \"/mnt/disk2/lj/dmem/improvements/dlm_tree_v1/run.py\", line 246, in <module>\n    main()\n  File \"/mnt/disk2/lj/dmem/improvements/dlm_tree_v1/run.py\", line 176, in main\n    return worker(run,args.worker)\n  File \"/mnt/disk2/lj/dmem/improvements/dlm_tree_v1/run.py\", line 66, in worker\n    probe(run,dlm)\n  File \"/mnt/disk2/lj/dmem/.conda/envs/dmem_dlm/lib/python3.10/site-packages/torch/utils/_contextlib.py\", line 116, in decorate_context\n    return func(*args, **kwargs)\n  File \"/mnt/disk2/lj/dmem/improvements/dlm_tree_v1/dlm_backbone.py\", line 281, in probe\n    if not (math.isfinite(delta) and delta>0 and dlm.norm>0 and tokens[-1].strip()\nNameError: name 'math' is not defined\n",
+    "elapsed_s": 66.76232099533081,
+    "gpu_peak_bytes": 16129445376,
+    "sha256": {
+      "backbone_check.json": "c24521a3820a775c37781bc3223921943f15cc897fb0fd59fd8e5cdf1e59e4eb",
+      "cpu_smoke.log": "64c553635c8ffffb5253ef2b8d57bd6e76133971f948b86d268b32e10fef2670",
+      "device_config.json": "fcc168145e31d4cf42cb6104fd699b4abafee7c7ae32886479262c2b7d3508a6",
+      "env.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "env.peak.json": "4677308607e3cd914a385657c4f82fe5d6453f2c586bf5a12e83a80a3e25a85c",
+      "environment.json": "f8594612642b91e505d6a9ee3d9386fb3729600adc8ccd4abc2f9defa7cd68a3",
+      "model_hashes.json": "76c6f290ba4567a9dc681a23d4abe9d24a755ea40560a16e16da16ced1ebd534",
+      "models.json": "fe5f7a5b706097add276f897f0d169196fffe2a71d7aa7cf5ee39bac32b309c0",
+      "old_env_before.sha256": "ebe95a4bb1206868fad6dcd375971ce8f94ca12295720be82f5e0fa6559fcf64",
+      "probe.log": "ca6be6f2e2e9e24a66670067261281cbf90c9c44ea7e2bd2e7bf9c62aedb1ca6",
+      "probe.peak.json": "5fab92097df3b3070e75622cb5d4f677a67322f0d35c3f2f47780ebe33ae765c",
+      "protected_hashes.json": "42c2b0b0e3762ac3bb13afdf27a164a30d0b5072d2afa7e472a587734c3298b0",
+      "protected_hashes_before.json": "42c2b0b0e3762ac3bb13afdf27a164a30d0b5072d2afa7e472a587734c3298b0",
+      "report.md": "9e550511560803fc01168840493f65dff4494df0480b0d879ee1bc6bb823797f",
+      "stage0_preflight_error.log": "0da3b5e60d362b3d17e629d7052fac110d9e6aa49868f4faf356cdba6ce99023"
+    },
+    "source_sha256": {
+      "improvements/dlm_tree_v1/__init__.py": "60752d973edb8ea775fafbc348ab56028c9997e596df76fd1fb05d1bc67b9bc8",
+      "improvements/dlm_tree_v1/config.py": "3057f25ebb7389a1a0ae017811f4807e7275e132fea3379358cdb4d030c33745",
+      "improvements/dlm_tree_v1/dlm_backbone.py": "62b6e95fdfe33757e5928392fc707bb1fbf9093c92995d36e8fd4277b5bcdbcc",
+      "improvements/dlm_tree_v1/fetch.py": "62561d8e44d8bf599299a579ef101aa6d267d0df070e861416471d424f3a99f8",
+      "improvements/dlm_tree_v1/filter_chunk.py": "8322dd875ff1b83b1fff8df8fca76a88d26eab14633d4d13dbe4d704539bdaef",
+      "improvements/dlm_tree_v1/models.py": "f119f242c6aa6d21a2f372faad00d7259f9b0b623e3c88c223ee5461cf5d0385",
+      "improvements/dlm_tree_v1/qa_reader.py": "c6b07a5ef12d8ad5acc99249c874345b95e1251ee110ec3467e93881757c85d7",
+      "improvements/dlm_tree_v1/recall_eval.py": "43cb7f1c9087482e45e6830a2f2b2ed99e6cf243036602ec99c1725bf8b4a5a3",
+      "improvements/dlm_tree_v1/report.py": "507d7c6b109e0a2167ae4110dda2e79548c8331e7cf3f5f5eb5559ad8df482be",
+      "improvements/dlm_tree_v1/run.py": "5c0bab5c2ed0cbede0be3f99161f13370a1a449fb67e5b42b20c3711c734d082",
+      "improvements/dlm_tree_v1/tests/test_smoke.py": "62ea6f3aeec819e6d96fc11be370e45b994bf479acc560ce778cd0acd9801033",
+      "improvements/dlm_tree_v1/train.py": "199887d66b46cdee413a07c40804e5d035dd97f9739b168603d9399fec68096c",
+      "improvements/dlm_tree_v1/tree_algo.py": "13af8286f7f2632882efe9bfdf0404c9d7637d3d5e508bf58b0c5cfd64886bd7",
+      "improvements/dlm_tree_v1/verify_stop.py": "033af9d271105bc5d5e0634c588f6dfb129ce39e0bd6fe0bfad117acebff078d"
+    }
+  }
+}

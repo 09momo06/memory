@@ -1,0 +1,11 @@
+test_filter (improvements.dlm_tree_v1.tests.test_smoke.Smoke) ... ok
+test_gradient (improvements.dlm_tree_v1.tests.test_smoke.Smoke) ... ok
+test_joint_loss (improvements.dlm_tree_v1.tests.test_smoke.Smoke) ... ok
+test_shapes_and_depth (improvements.dlm_tree_v1.tests.test_smoke.Smoke) ... ok
+test_storage (improvements.dlm_tree_v1.tests.test_smoke.Smoke) ... ok
+test_stream (improvements.dlm_tree_v1.tests.test_smoke.Smoke) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 1.534s
+
+OK

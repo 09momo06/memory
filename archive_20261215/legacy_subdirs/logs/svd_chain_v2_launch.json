@@ -1,0 +1,11 @@
+{
+  "started_at": "2026-11-24T15:46:31.441330+08:00",
+  "pid": 2759700,
+  "gpu_index": 2,
+  "gpu_pci": "0000:D8:00.0",
+  "command": "python -m svd_chain.train --init ckpt/ops_tree/svd.pt --steps 30000 --bs 16 --accum 1 --lr 1e-4 --run-dir results/svd_chain_v2",
+  "selection": "valid full-chain mean cosine in denormalized SONAR space",
+  "effective_trees_per_update": 16,
+  "speedup_note": "same effective batch as v1 (bs*accum=16) via bs=16 accum=1",
+  "gpu_idle_reservation": false
+}

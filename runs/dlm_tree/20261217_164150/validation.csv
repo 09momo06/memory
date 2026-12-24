@@ -1,0 +1,2 @@
+split_leaf_cos,once_leaf_cos,route_top2,valid_leaves,valid_queries,valid_conversations,length_mae,restored_length_mae,query,full_mask_rouge_l,avg_generated_words,generated_blocks
+0.9585593228290479,0.9546933741619189,0.9908120924718435,2400,3374,253,1.2229468057900401,1.3423859651883443,"MSC train-centered frozen MSC block semantic, internal beam 4, final top 2",0.740139953114387,39.025,200

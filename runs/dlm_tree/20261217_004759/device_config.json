@@ -1,0 +1,29 @@
+[
+  {
+    "task": "env",
+    "at": 1797439703.2295766,
+    "snapshot": "0, 7693\n1, 7201\n2, 57201\n",
+    "index": 2,
+    "free_mib": 57201,
+    "mode": "bf16",
+    "gradient_checkpointing": true
+  },
+  {
+    "task": "probe",
+    "at": 1797439740.4730575,
+    "snapshot": "0, 48649\n1, 48129\n2, 57199\n",
+    "index": 2,
+    "free_mib": 57199,
+    "mode": "bf16",
+    "gradient_checkpointing": true
+  },
+  {
+    "task": "train",
+    "at": 1797439861.346233,
+    "snapshot": "0, 32179\n1, 32145\n2, 57313\n",
+    "index": 2,
+    "free_mib": 57313,
+    "mode": "bf16",
+    "gradient_checkpointing": true
+  }
+]

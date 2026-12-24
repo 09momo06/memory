@@ -1,0 +1,1 @@
+{"name": "ops_select_fl_cold", "n_sent": 13536, "BLEU4": 44.26, "ROUGE_L": 52.74, "chrF": 53.25, "num_recall": 0.6962, "n_num": 79, "name_recall": 0.5139, "n_name": 2989, "speaker_acc": 0.5943, "speaker_format": 0.003, "speaker_missing": 0.0816, "speaker_swap": 0.1297, "speaker_other": 0.1914, "n_speaker_swap": 1755}

@@ -1,0 +1,26 @@
+{
+  "seed": 0,
+  "width": 256,
+  "layers": 4,
+  "steps": 1,
+  "context": true,
+  "lr": 0.0002,
+  "text_weight": 0.05,
+  "gamma": 1.0,
+  "max_updates": 1964,
+  "max_training_gpu_seconds": 1750,
+  "microbatch": 8,
+  "milestones": [
+    25,
+    50,
+    100,
+    200,
+    400,
+    800,
+    1200,
+    1600,
+    1964
+  ],
+  "text_seed": 4501,
+  "policy": "critical"
+}

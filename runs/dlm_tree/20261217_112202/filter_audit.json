@@ -1,0 +1,25 @@
+{
+  "sentences": 13536,
+  "kept": 13530,
+  "removed_rate": 0.00044326241134751143,
+  "evidence": 8065,
+  "evidence_kept": 8063,
+  "retention": 0.9997520148791073,
+  "unique_retention": 0.9997478567826525,
+  "events": 3682,
+  "chitchat_pool_count": 3000,
+  "attempts": [
+    {
+      "sentences": 13536,
+      "kept": 13530,
+      "removed_rate": 0.00044326241134751143,
+      "evidence": 8065,
+      "evidence_kept": 8063,
+      "retention": 0.9997520148791073,
+      "unique_retention": 0.9997478567826525,
+      "events": 3682,
+      "chitchat_pool_count": 3000
+    }
+  ],
+  "passed": true
+}

@@ -1,0 +1,52 @@
+{
+  "total": 1986,
+  "excluded_empty_mapped_evidence": [
+    "c00_q030",
+    "c00_q037",
+    "c00_q046",
+    "c04_q177",
+    "c06_q149",
+    "c06_q189",
+    "c08_q031",
+    "c08_q038",
+    "c08_q046",
+    "c09_q039",
+    "c09_q042",
+    "c09_q069"
+  ],
+  "empty_raw_evidence": [
+    "c00_q030",
+    "c00_q046",
+    "c09_q039",
+    "c09_q042"
+  ],
+  "categories": {
+    "1": 282,
+    "2": 321,
+    "3": 96,
+    "4": 841,
+    "5": 446
+  },
+  "eligible": 1974,
+  "splits": "all 10 conversations, final evaluation only",
+  "fact": "micro mean of per-question F1, EM, ROUGE-L for categories 1..4",
+  "adversarial": "category 5 exact refusal rate only",
+  "temperature": 0,
+  "do_sample": false,
+  "recall": "fraction of gold sentence IDs in retrieved events, before Reader",
+  "semantic": "cosine of mean final DLM hidden states of recall vs evidence",
+  "date_format": "[Session Date: DATE]",
+  "oracle": "top 2 raw blocks by frozen DLM cosine",
+  "depth": [
+    1,
+    2,
+    3
+  ],
+  "steps": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "beam": 2
+}

@@ -6,16 +6,34 @@
 /.venv/
 /venv/
 
-# Experimental data, checkpoints, outputs and historical logs
-/data/
+# Legacy scratch directories, duplicate archived data, and archived old run trees
 /data_fake*/
 /ckpt/
 /ckpt_fake*/
 /results/
 /results_fake*/
 /logs/
+/archive_20261215/old_runs/
+/archive_20261215/legacy_subdirs/pca_project/data/
+/archive_20261215/old_improvements/dmem_followup_20261208/
+/data/ops/
+/data/svd_chain_v1/
 
-# Large generated assets; transfer separately from Git
+# Transient runtime caches, large intermediate jsonl dumps, and checkpoints inside runs/
+runs/**/checkpoints/
+runs/**/cuda_cache/
+runs/**/triton/
+runs/**/mpl/
+runs/**/tmp*/
+runs/**/train.jsonl
+runs/**/valid.jsonl
+runs/**/recalled_memories/
+runs/**/*download*.log
+runs/**/modelscope.log
+runs/**/wheel-*.log
+*.lock
+
+# Large binary tensors, weights and archives; transfer or regenerate separately
 *.npy
 *.npz
 *.pt
@@ -40,6 +58,7 @@
 *.key
 id_rsa*
 id_ed25519*
+*github-memory*
 credentials.json
 token.json
 /.vscode/

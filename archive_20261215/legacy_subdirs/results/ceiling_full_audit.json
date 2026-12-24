@@ -1,0 +1,123 @@
+{
+  "n_pairs": 13626,
+  "numeric_hits": 77,
+  "numeric_total": 79,
+  "name_hits": 2967,
+  "name_total": 3014,
+  "numeric_recall_misses": [
+    {
+      "global_index": 5735,
+      "conversation_index": 4,
+      "sentence_index": 887,
+      "in_existing_block_test": true,
+      "ref": "John: Yeah, last year I had a basketball game where we were trailing big time in the 4th quarter.",
+      "hyp": "John: Yeah, last year I had a basketball game where we were lagging big time in the fourth quarter.",
+      "missing_numbers": [
+        "4"
+      ],
+      "review": "4th rendered as fourth; numeric value preserved"
+    },
+    {
+      "global_index": 6131,
+      "conversation_index": 4,
+      "sentence_index": 1283,
+      "in_existing_block_test": true,
+      "ref": "John: My favorite was when we were down 10 in the 4th and I hit the buzzer-beater shot to win.",
+      "hyp": "John: My favorite was when we were down 10 in the fourth and I hit the buzzer-shot to win.",
+      "missing_numbers": [
+        "4"
+      ],
+      "review": "4th rendered as fourth; numeric value preserved"
+    }
+  ],
+  "n_speaker_mismatches": 2216,
+  "speaker_categories": {
+    "missing_or_nonstandard_prefix": 1942,
+    "case_or_quote_format": 17,
+    "same_conversation_speaker_swaps": 7,
+    "john_to_jon_spelling_change": 116,
+    "other_name_abbreviation_spelling_or_prefix_changes": 134
+  },
+  "same_conversation_speaker_swap_examples": [
+    {
+      "global_index": 2054,
+      "conversation_index": 2,
+      "sentence_index": 146,
+      "in_existing_block_test": true,
+      "ref": "Maria: Oh John, that sounds tough.",
+      "hyp": "John: Oh John, that sounds hard.",
+      "ref_speaker": "Maria",
+      "hyp_speaker": "John",
+      "kind": "another_speaker_same_conversation"
+    },
+    {
+      "global_index": 4050,
+      "conversation_index": 3,
+      "sentence_index": 533,
+      "in_existing_block_test": true,
+      "ref": "Nate: Sorry to hear that, Joanna.",
+      "hyp": "Joanna: Sorry to hear that, Joanna.",
+      "ref_speaker": "Nate",
+      "hyp_speaker": "Joanna",
+      "kind": "another_speaker_same_conversation"
+    },
+    {
+      "global_index": 7507,
+      "conversation_index": 5,
+      "sentence_index": 1031,
+      "in_existing_block_test": true,
+      "ref": "Andrew: That's such a lovely picture, Audrey!",
+      "hyp": "Audrey: That is such a lovely picture, Audrey!",
+      "ref_speaker": "Andrew",
+      "hyp_speaker": "Audrey",
+      "kind": "another_speaker_same_conversation"
+    },
+    {
+      "global_index": 8251,
+      "conversation_index": 6,
+      "sentence_index": 240,
+      "in_existing_block_test": true,
+      "ref": "James: Hey John! Long time no chat - I adopted a pup from a shelter in Stamford last week and my days have been so much happier with him in the fam.",
+      "hyp": "John: Hey John! Long no talk- - I adopted a puppy from a shelter in Stamford last week and my days have been much happier with him in the family.",
+      "ref_speaker": "James",
+      "hyp_speaker": "John",
+      "kind": "another_speaker_same_conversation"
+    },
+    {
+      "global_index": 9596,
+      "conversation_index": 7,
+      "sentence_index": 38,
+      "in_existing_block_test": true,
+      "ref": "Jolene: Sorry to hear about your dad, Deborah.",
+      "hyp": "Deborah: Sorry to hear about your dad, Deborah.",
+      "ref_speaker": "Jolene",
+      "hyp_speaker": "Deborah",
+      "kind": "another_speaker_same_conversation"
+    },
+    {
+      "global_index": 12669,
+      "conversation_index": 9,
+      "sentence_index": 566,
+      "in_existing_block_test": true,
+      "ref": "Dave: Your car looks great, Calvin!",
+      "hyp": "Calvin: Your car looks great, Calvin!",
+      "ref_speaker": "Dave",
+      "hyp_speaker": "Calvin",
+      "kind": "another_speaker_same_conversation"
+    },
+    {
+      "global_index": 12729,
+      "conversation_index": 9,
+      "sentence_index": 626,
+      "in_existing_block_test": true,
+      "ref": "Calvin: Thanks for the offer, Dave.",
+      "hyp": "Dave: Thanks for the offer, Dave.",
+      "ref_speaker": "Calvin",
+      "hyp_speaker": "Dave",
+      "kind": "another_speaker_same_conversation"
+    }
+  ],
+  "interpretation": "John->Jon is a spelling change; matching a name elsewhere in the dataset is not evidence of cross-conversation memory contamination.",
+  "verified_all_10_conversations": true,
+  "verified_all_tail_sentences": true
+}

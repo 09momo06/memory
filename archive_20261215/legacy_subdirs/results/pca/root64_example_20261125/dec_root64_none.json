@@ -1,0 +1,1 @@
+{"name": "root64_none", "n_sent": 64, "BLEU4": 34.9, "ROUGE_L": 66.84, "chrF": 55.24, "num_recall": 0.0, "n_num": 1, "name_recall": 0.6, "n_name": 15, "speaker_acc": 0.7656, "speaker_format": 0.0156, "speaker_missing": 0.0625, "speaker_swap": 0.0312, "speaker_other": 0.125, "n_speaker_swap": 2}

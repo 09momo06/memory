@@ -1,0 +1,194 @@
+{
+  "passed": true,
+  "files": {
+    "data/ops/train_P_merge_adj.npy": {
+      "shape": [
+        28384,
+        9,
+        16,
+        16
+      ],
+      "dtype": "float32"
+    },
+    "data/ops/train_P_merge_fixed.npy": {
+      "shape": [
+        28384,
+        9,
+        16,
+        16
+      ],
+      "dtype": "float32"
+    },
+    "data/ops/train_P_merge_global.npy": {
+      "shape": [
+        28384,
+        9,
+        16,
+        16
+      ],
+      "dtype": "float32"
+    },
+    "data/ops/train_P_dct.npy": {
+      "shape": [
+        28384,
+        9,
+        16,
+        16
+      ],
+      "dtype": "float32"
+    },
+    "data/ops/train_P_random.npy": {
+      "shape": [
+        28384,
+        9,
+        16,
+        16
+      ],
+      "dtype": "float32"
+    },
+    "data/ops/train_P_select_fl.npy": {
+      "shape": [
+        28384,
+        9,
+        16,
+        16
+      ],
+      "dtype": "float32"
+    },
+    "data/ops/train_P_svd.npy": {
+      "shape": [
+        28384,
+        9,
+        16,
+        16
+      ],
+      "dtype": "float32"
+    },
+    "data/ops/valid_P_merge_adj.npy": {
+      "shape": [
+        806,
+        9,
+        16,
+        16
+      ],
+      "dtype": "float32"
+    },
+    "data/ops/valid_P_merge_fixed.npy": {
+      "shape": [
+        806,
+        9,
+        16,
+        16
+      ],
+      "dtype": "float32"
+    },
+    "data/ops/valid_P_merge_global.npy": {
+      "shape": [
+        806,
+        9,
+        16,
+        16
+      ],
+      "dtype": "float32"
+    },
+    "data/ops/valid_P_dct.npy": {
+      "shape": [
+        806,
+        9,
+        16,
+        16
+      ],
+      "dtype": "float32"
+    },
+    "data/ops/valid_P_random.npy": {
+      "shape": [
+        806,
+        9,
+        16,
+        16
+      ],
+      "dtype": "float32"
+    },
+    "data/ops/valid_P_select_fl.npy": {
+      "shape": [
+        806,
+        9,
+        16,
+        16
+      ],
+      "dtype": "float32"
+    },
+    "data/ops/valid_P_svd.npy": {
+      "shape": [
+        806,
+        9,
+        16,
+        16
+      ],
+      "dtype": "float32"
+    },
+    "data/ops/test_P_merge_adj.npy": {
+      "shape": [
+        846,
+        9,
+        16,
+        16
+      ],
+      "dtype": "float32"
+    },
+    "data/ops/test_P_merge_fixed.npy": {
+      "shape": [
+        846,
+        9,
+        16,
+        16
+      ],
+      "dtype": "float32"
+    },
+    "data/ops/test_P_merge_global.npy": {
+      "shape": [
+        846,
+        9,
+        16,
+        16
+      ],
+      "dtype": "float32"
+    },
+    "data/ops/test_P_dct.npy": {
+      "shape": [
+        846,
+        9,
+        16,
+        16
+      ],
+      "dtype": "float32"
+    },
+    "data/ops/test_P_random.npy": {
+      "shape": [
+        846,
+        9,
+        16,
+        16
+      ],
+      "dtype": "float32"
+    },
+    "data/ops/test_P_select_fl.npy": {
+      "shape": [
+        846,
+        9,
+        16,
+        16
+      ],
+      "dtype": "float32"
+    },
+    "data/ops/test_P_svd.npy": {
+      "shape": [
+        846,
+        9,
+        16,
+        16
+      ],
+      "dtype": "float32"
+    }
+  }
+}

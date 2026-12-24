@@ -1,0 +1,27 @@
+Traceback (most recent call last):
+  File "/mnt/disk2/lj/dmem/improvements/dlm_tree_v1/run.py", line 216, in main
+    execute(run,stage)
+  File "/mnt/disk2/lj/dmem/improvements/dlm_tree_v1/run.py", line 112, in execute
+    child('train')
+  File "/mnt/disk2/lj/dmem/improvements/dlm_tree_v1/run.py", line 88, in child
+    raise RuntimeError(task+' failed\n'+(run/f'{task}.log').read_text()[-2200:])
+RuntimeError: train failed
+09175491333, 'gate_bias': -0.560865581035614, 'elapsed_s': 2389.2441455761436}
+{'step': 3000, 'nll': 5.6961572563608085, 'zero_nll': 5.8796316461531, 'reduction': 0.031205082364697878, 'salient_nll': 5.611832706877832, 'zero_salient_nll': 5.880518564644897, 'salient_reduction': 0.045690844236504824, 'salient_min': 0.75, 'masked': 9504, 'salient_masked': 1655, 'semantic': 0.48447726130485536, 'rouge_l': 0.022817354741196293, 'blocks': 200, 'pairwise_z_cos': 0.020942281931638718, 'slot_norm': 7.918035507202148}
+Traceback (most recent call last):
+  File "/mnt/disk2/lj/dmem/.conda/envs/dmem_dlm/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/mnt/disk2/lj/dmem/.conda/envs/dmem_dlm/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/mnt/disk2/lj/dmem/improvements/dlm_tree_v1/run.py", line 246, in <module>
+    main()
+  File "/mnt/disk2/lj/dmem/improvements/dlm_tree_v1/run.py", line 176, in main
+    return worker(run,args.worker)
+  File "/mnt/disk2/lj/dmem/improvements/dlm_tree_v1/run.py", line 69, in worker
+    train(run,dlm,nf4)
+  File "/mnt/disk2/lj/dmem/improvements/dlm_tree_v1/train.py", line 419, in train
+    stop('Phase A quality gate failed. Phase B not started.')
+  File "/mnt/disk2/lj/dmem/improvements/dlm_tree_v1/train.py", line 344, in stop
+    raise RuntimeError(reason+' '+str(gate))
+RuntimeError: Phase A quality gate failed. Phase B not started. {'passed': False, 'phase_a': 3000, 'actual_phase_b_steps': 0, 'phase_b_target': 3000, 'early_time_cap_triggered': False, 'frozen': '7111bff6fa4fa7b9e69b0575ec4ec637fd5f1d2666433d51b826bb9dc4ca6878', 'threshold': 0.15, 'one_step': 0, 'batch_a': 16, 'batch_b': 64, 'precision': 'bf16', 'salient_min': 0.75, 'required': {'nll_drop_or_salient_min': 0.15, 'pairwise_z_cos_exclusive_max': 0.65, 'rouge_l_min': 0.18, 'split_leaf_cos_min': 0.7, 'route_top2_min': 0.4}, 'elapsed_s': 2444.01274789311, 'nll_drop': 0.031205082364697878, 'salient_nll_drop': 0.045690844236504824, 'pairwise_z_cos': 0.020942281931638718, 'rouge_l': 0.022817354741196293, 'phase_a_pass': False, 'reason': 'Phase A quality gate failed. Phase B not started.'}
+
