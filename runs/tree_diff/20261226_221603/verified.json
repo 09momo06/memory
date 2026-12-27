@@ -1,0 +1,34 @@
+{
+  "run": "20261226_221603",
+  "rows": 248,
+  "new": 120,
+  "imported": 128,
+  "calibration_rows": 40,
+  "limits": {
+    "test": {
+      "prior": null,
+      "linear": 2,
+      "base": 1,
+      "det": 2,
+      "flow": 2,
+      "full": 3,
+      "old_flow": 1,
+      "old_full": 2
+    },
+    "valid": {
+      "prior": null,
+      "linear": 2,
+      "base": 2,
+      "det": 3,
+      "flow": 3,
+      "full": 3,
+      "old_flow": 1,
+      "old_full": 2
+    }
+  },
+  "figures": [
+    "fig1_depth_limit_with_pca_yardstick.png",
+    "fig2_flow_steps_and_dps.png",
+    "fig3_topology_gain_curve.png"
+  ]
+}

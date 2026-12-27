@@ -1,0 +1,29 @@
+{
+  "run": "20261224_230542",
+  "rows": 216,
+  "new": 200,
+  "imported": 16,
+  "limits": {
+    "test": {
+      "prior": null,
+      "linear": 2,
+      "base": 1,
+      "det": 2,
+      "flow": 1,
+      "full": 2
+    },
+    "valid": {
+      "prior": null,
+      "linear": 2,
+      "base": 2,
+      "det": 3,
+      "flow": 1,
+      "full": 2
+    }
+  },
+  "figures": [
+    "fig1_depth_limit_with_pca_yardstick.png",
+    "fig2_flow_steps_and_dps.png",
+    "fig3_topology_gain_curve.png"
+  ]
+}

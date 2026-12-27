@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "split": "valid",
+  "depth": 3,
+  "trees": 100,
+  "reference": 0.8509131669998169,
+  "centered_slot_cos": 0.8509131669998169,
+  "raw_sonar_cos": 0.8775951266288757,
+  "norm_mse": 0.31476685404777527,
+  "all_slot_mse": 0.24091865122318268,
+  "pool_top1_acc": 1.0,
+  "pool_top5_acc": 1.0,
+  "slot_count_acc": 0.9749999642372131,
+  "slot_count_mae": 0.02499999850988388
+}

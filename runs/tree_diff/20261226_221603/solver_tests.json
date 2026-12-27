@@ -1,0 +1,27 @@
+{
+  "1": {
+    "evaluations": 1,
+    "dps_steps": 1,
+    "max_error": 0.0
+  },
+  "5": {
+    "evaluations": 9,
+    "dps_steps": 5,
+    "max_error": 0.0
+  },
+  "10": {
+    "evaluations": 19,
+    "dps_steps": 10,
+    "max_error": 2.384185791015625e-07
+  },
+  "20": {
+    "evaluations": 39,
+    "dps_steps": 20,
+    "max_error": 0.0
+  },
+  "50": {
+    "evaluations": 99,
+    "dps_steps": 50,
+    "max_error": 0.0
+  }
+}

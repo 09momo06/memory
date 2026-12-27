@@ -1,0 +1,2298 @@
+{
+  "ids": [
+    610,
+    1522,
+    347,
+    15,
+    2535,
+    3483,
+    352,
+    1109,
+    606,
+    3848,
+    3478,
+    1124,
+    12,
+    11,
+    3849,
+    2060,
+    2540,
+    2549,
+    1517,
+    1119,
+    1111,
+    1532,
+    2546,
+    1123,
+    2052,
+    2542,
+    600,
+    1120,
+    3484,
+    2,
+    607,
+    2547,
+    2046,
+    18,
+    3486,
+    7,
+    1117,
+    3485,
+    1107,
+    3034,
+    2050,
+    613,
+    3037,
+    349,
+    3835,
+    2045,
+    1529,
+    2545,
+    2543,
+    1519,
+    1533,
+    3841,
+    1118,
+    1525,
+    3042,
+    351,
+    595,
+    2550,
+    3839,
+    1530,
+    1125,
+    14,
+    3474,
+    3834,
+    1524,
+    3845,
+    2057,
+    3482,
+    2056,
+    8,
+    2061,
+    3471,
+    3479,
+    2049,
+    3467,
+    3045,
+    2548,
+    10,
+    603,
+    2043,
+    611,
+    3036,
+    338,
+    17,
+    3033,
+    2539,
+    3481,
+    1515,
+    2054,
+    612,
+    2541,
+    339,
+    3843,
+    1108,
+    3035,
+    348,
+    3833,
+    2536,
+    342,
+    2062,
+    1521,
+    3039,
+    604,
+    3052,
+    1112,
+    1528,
+    3040,
+    3048,
+    1527,
+    3049,
+    3477,
+    3043,
+    335,
+    1531,
+    0,
+    9,
+    3050,
+    2051,
+    3041,
+    346,
+    599,
+    1,
+    3831,
+    3468,
+    3850,
+    4,
+    594,
+    3847,
+    597,
+    2537,
+    3469,
+    343,
+    608,
+    3842,
+    2551,
+    3470,
+    3047,
+    1116,
+    350,
+    340,
+    3476,
+    353,
+    3832,
+    1122,
+    3472,
+    3051,
+    3,
+    336,
+    1126,
+    337,
+    16,
+    3046,
+    3840,
+    3844,
+    1516,
+    3846,
+    19,
+    3044,
+    1114,
+    601,
+    2058,
+    2534,
+    344,
+    1523,
+    1121,
+    2044,
+    2047,
+    609,
+    2055,
+    1110,
+    3837,
+    354,
+    1514,
+    596,
+    3838,
+    605,
+    1113,
+    2544,
+    3038,
+    341,
+    598,
+    2538,
+    2552,
+    602,
+    3836,
+    3480,
+    2048,
+    2533,
+    1520,
+    1115,
+    3475,
+    345,
+    13,
+    3473,
+    5,
+    1518,
+    1526,
+    2053,
+    2059,
+    6
+  ],
+  "window_starts": [
+    0,
+    4,
+    8,
+    12,
+    16,
+    335,
+    339,
+    343,
+    347,
+    351,
+    594,
+    598,
+    602,
+    606,
+    610,
+    1107,
+    1111,
+    1115,
+    1119,
+    1123,
+    1514,
+    1518,
+    1522,
+    1526,
+    1530,
+    2043,
+    2047,
+    2051,
+    2055,
+    2059,
+    2533,
+    2537,
+    2541,
+    2545,
+    2549,
+    3033,
+    3037,
+    3041,
+    3045,
+    3049,
+    3467,
+    3471,
+    3475,
+    3479,
+    3483,
+    3831,
+    3835,
+    3839,
+    3843,
+    3847
+  ],
+  "original_slots": [
+    [
+      "Maria: Yeah, John. It's amazing how even minor tweaks to the system can make a big difference for lots of people.",
+      "Maria: I'm really impressed with your enthusiasm and commitment to it!",
+      "John: Thanks, Maria. Your encouragement means a lot to me.",
+      "John: It's true that with effort and support, we can make a real difference in our community."
+    ],
+    [
+      "Tim: Last week I talked to my friend who is a fan of Harry Potter and we're figuring out ideas, so it's been great to get lost in that magical world!"
+    ],
+    [
+      "Gina: Wow, it looks great!",
+      "Gina: What dances do you practice?",
+      "Gina: Got any projects planned?"
+    ],
+    [
+      "Melanie: Thanks, Caroline. It's still a work in progress, but I'm doing my best."
+    ],
+    [
+      "John: What game are you currently enjoying the most?"
+    ],
+    [
+      "Sam: Do you have any tips for starting the process?"
+    ],
+    [
+      "Jon: Hey Gina! Whoa, your store looks great!",
+      "Jon: All your hard work really paid off - congrats!",
+      "Jon: Must be awesome to see your stuff on display.",
+      "Gina: Thanks a bunch! It's awesome seeing my vision happen."
+    ],
+    [
+      "Joanna: Wow, great job! What was is called?",
+      "Nate: The game was called Counter-Strike: Global Offensive, and me and my team had a blast to the very end!",
+      "Joanna: Cool, Nate! Sounds like a fun experience, even if I'm not into games.",
+      "Nate: It was! How about you?"
+    ],
+    [
+      "John: Hi Maria! It's been an interesting ride so far."
+    ],
+    [
+      "Calvin: Like a rockstar behind the wheel! Thanks, man!"
+    ],
+    [
+      "Evan: Since we last talked, lots has been happening!",
+      "Evan: Last weekend, I took my family on a road trip to Jasper. It was amazing!",
+      "Evan: We drove through the Icefields Parkway and the glaciers and lakes were gorgeous.",
+      "Evan: I got a shot of a glacier, check it out!"
+    ],
+    [
+      "Nate: I like having some of these little ones around to keep me calm when things are super important and I'm nervous.",
+      "Joanna: Awww! How long have you had them?",
+      "Nate: I've had them for 3 years now and they bring me tons of joy!",
+      "Joanna: They sure lookl like they do! Adorable!"
+    ],
+    [
+      "Melanie: Thanks, Caroline! The event was really thought-provoking."
+    ],
+    [
+      "Melanie: I ran a charity race for mental health last Saturday – it was really rewarding.",
+      "Melanie: Really made me think about taking care of our minds.",
+      "Caroline: That charity race sounds great, Mel!",
+      "Caroline: Making a difference & raising awareness for mental health is super rewarding - I'm really proud of you for taking part!"
+    ],
+    [
+      "Dave: Wow, Calvin! Owning something like this must feel amazing.",
+      "Dave: Is this your first one?",
+      "Dave: Show me a pic! What's it called?",
+      "Calvin: Woohoo! I finally got myself this beauty."
+    ],
+    [
+      "Audrey: It took her a few days to get used to the other dogs, but now they're awesome friends.",
+      "Audrey: They love playing and exploring the house - so cute!",
+      "Andrew: That's awesome! Is Pepper adjusting well to her?",
+      "Audrey: Pepper took a bit to get used to her, but now they're always together!"
+    ],
+    [
+      "John: I did a bit of coding in HTML and CSS a few years back.",
+      "John: Thought I'd refresh those skills in this course.",
+      "John: What languages do you like most and any projects you've done?",
+      "James: I've worked with Python and C++."
+    ],
+    [
+      "James: Creating something and seeing it come to life gives me a great sense of accomplishment.",
+      "James: It's an amazing feeling.",
+      "James: I write down all my goals in a notebook.",
+      "James: It's very satisfying to check off each one when it's done."
+    ],
+    [
+      "Tim: Cool! What position are you playing for the team?",
+      "Tim: Any exciting games coming up?",
+      "John: I'm a shooting guard for the team and our season opener is next week - so excited!",
+      "Tim: Cool! Have any goals in mind?"
+    ],
+    [
+      "Joanna: Crazy things happened to me!",
+      "Nate: What's been going on? You sound excited!",
+      "Joanna: Woo! I finally finished my first full screenplay and printed it last Friday.",
+      "Joanna: I've been working on for a while, such a relief to have it all done!"
+    ],
+    [
+      "Joanna: Cool, Nate! So we both have similar interests.",
+      "Joanna: What type of movies do you like best?",
+      "Nate: I love action and sci-fi movies, the effects are so cool!",
+      "Nate: What about you, what's your favorite genre?"
+    ],
+    [
+      "John: Thanks! I'm really excited about this new journey!",
+      "John: I'm currently considering sports brands like Nike and Under Armour.",
+      "John: It would be great to collaborate with brands that are related to sports.",
+      "John: However, I'm also open to exploring other brands that align with my values and interests."
+    ],
+    [
+      "James: Max and Daisy. Will be actually cool to build an app for dog walking and pet care.",
+      "James: The goal is to connect pet owners with reliable dog walkers and provide helpful information on pet care.",
+      "John: Sounds good, James! Bet that app would find a lot of buyers.",
+      "John: What sets it apart from other existing apps?"
+    ],
+    [
+      "Nate: Rock on and I hope they love it!",
+      "Joanna: Thanks Nate! A mix of emotions for sure.",
+      "Joanna: Hopefully, it leads to positive feedback and new opportunities.",
+      "Nate: Yeah, for sure. Hoping for the best!"
+    ],
+    [
+      "Audrey: It must be awesome to see them up close.",
+      "Andrew: Haven't specifically gone out for bird-watching, but I do spot them when I hike.",
+      "Audrey: Nice, spotting pretty birds while hiking must be great.",
+      "Audrey: Do you have any favorite hiking spots?"
+    ],
+    [
+      "James: Here is one example.",
+      "John: That mod looks amazing!",
+      "John: The graphics are awesome."
+    ],
+    [
+      "John: Growing up, I saw how lack of education and crumbling infrastructure affected my neighborhood.",
+      "John: I don't want future generations to go through that, so I think schools and infrastructure should be funded properly.",
+      "John: Here's a pic of a school last year, after they got the funding.",
+      "Maria: Looks good! How did the extra funding help with building the school?"
+    ],
+    [
+      "Nate: Wow, that sounds awesome! What's it about?",
+      "Nate: Glad it's all down!",
+      "Joanna: Thanks, Nate! It's a mix of drama and romance!",
+      "Nate: Wow, that's amazing! How do you feel now that it's finished?"
+    ],
+    [
+      "Evan: Yeah, what worked for me was finding a fitness routine I really enjoy.",
+      "Evan: It's my go-to, I love the feeling of being healthy and strong.",
+      "Evan: Making it fun and finding little ways to make smarter choices in my diet really added up.",
+      "Evan: Don't forget, you got this!"
+    ],
+    [
+      "Melanie: Wow, that's cool, Caroline!",
+      "Melanie: What happened that was so awesome?",
+      "Melanie: Did you hear any inspiring stories?",
+      "Caroline: The transgender stories were so inspiring!"
+    ],
+    [
+      "John: I've been networking with some people to get their input.",
+      "Maria: That's awesome, John! Networking is great for gaining new perspectives and insights.",
+      "Maria: Have you had any interesting conversations or revelations so far?",
+      "John: I just talked to someone who shared some amazing stories."
+    ],
+    [
+      "James: Thanks, John! The personal touch really sets it apart.",
+      "James: Users can add their pup's preferences/needs - just like they were customizing it for them.",
+      "James: Making it unique for each owner and pup.",
+      "John: Your pup is gonna love it."
+    ],
+    [
+      "Andrew: That's awesome! Have you always wanted a dog, even with living in the city?"
+    ],
+    [
+      "Caroline: I'm truly grateful for all the support I've got from friends and mentors.",
+      "Caroline: Now the hard work starts to turn my dream into a reality.",
+      "Caroline: And here's one of the adoption agencies I'm looking into.",
+      "Caroline: It's a lot to take in, but I'm feeling hopeful and optimistic."
+    ],
+    [
+      "Evan: It gives you the freedom to explore colors and textures and express feelings.",
+      "Evan: I've been doing it for a few years now and it helps me find peace.",
+      "Evan: But unfortunately it won't help you with your weight problem, besides painting I recommend exercising!",
+      "Sam: Thanks, Evan! Appreciate the encouragement."
+    ],
+    [
+      "Caroline: Thanks, Melanie! That's really sweet.",
+      "Caroline: Is this your own painting?",
+      "Melanie: Yeah, I painted that lake sunrise last year!",
+      "Melanie: It's special to me."
+    ],
+    [
+      "Joanna: I even went out and got a physical copy!",
+      "Nate: Sounds cool! Have you seen it a lot? sounds like you know the movie well!",
+      "Joanna: A few times. It's one of my favorites!",
+      "Joanna: I really like the idea and the acting."
+    ],
+    [
+      "Sam: Thanks, Evan. Like you said, I've been looking for a hobby to stay motivated.",
+      "Sam: I've been thinking about trying painting.",
+      "Sam: Do you think it will help me de-stress?",
+      "Evan: Of course, Sam! Painting is a great way to relieve stress and be creative."
+    ],
+    [
+      "Joanna: I've been working on a project lately - it's been pretty cool.",
+      "Joanna: What about you - any fun projects or hobbies?"
+    ],
+    [
+      "Jolene: Hi Deb! Good to meet you!",
+      "Jolene: Yeah, my week's been busy.",
+      "Jolene: I finished an electrical engineering project last week - took a lot of work, but it's done now.",
+      "Jolene: Anything fun happening for you?"
+    ],
+    [
+      "Audrey: Do you have a favorite animal?",
+      "Andrew: I've always been awed by birds.",
+      "Andrew: Their power to soar and explore new spots is amazing.",
+      "Audrey: Yeah, birds are amazing!"
+    ],
+    [
+      "Maria: Wow, John, that's a great pic!",
+      "Maria: Your family looks so cheerful and loving.",
+      "Maria: It's wonderful to have such a supportive and loving family.",
+      "John: Thanks, Maria. They really help me stay centered."
+    ],
+    [
+      "Jolene: My mother also passed away last year.",
+      "Jolene: This is my room in her house, I also have many memories there.",
+      "Jolene: Is there anything special about it you remember?"
+    ],
+    [
+      "Gina: Wow, it looks awesome!",
+      "Gina: Are they yours at the festival? They're so graceful!",
+      "Jon: Yeah, they're the ones performing at the festival!",
+      "Jon: They've been practicing hard and will definitely impress with their grace and skill."
+    ],
+    [
+      "Dave: Wow! Congrats on the big change!",
+      "Dave: What inspired you to start this journey?",
+      "Calvin: I'm so excited to learn about Japanese culture and get a chance to expand.",
+      "Dave: Wow, Calvin, learning about new cultures is awesome!"
+    ],
+    [
+      "Andrew: Cute little guys! What are their names and how long have you had them?",
+      "Audrey: I've had them for 3 years!",
+      "Audrey: Their names are Pepper, Precious and Panda.",
+      "Audrey: I can't live without my little ones!"
+    ],
+    [
+      "John: It's cool to connect with others who share your passion.",
+      "John: On a different note, exciting things are happening--I'm exploring endorsement opportunities.",
+      "John: Thinking about the possibilities pumps me up.",
+      "John: It would be amazing to work with brands and do something special."
+    ],
+    [
+      "James: For example, we could write some kind of application for dogs.",
+      "James: By the way, my dogs.",
+      "John: Aww, they're adorable! What are the names of your pets?",
+      "John: And what are your plans for the app?"
+    ],
+    [
+      "John: What other programming languages have you worked with?",
+      "James: I haven’t worked with any other programming languages, but I hope to work in the future.",
+      "John: Maybe in the future we will develop mobile applications together?"
+    ],
+    [
+      "John: Been practicing hard and gonna make it happen."
+    ],
+    [
+      "John: There are so many options out there, and I can't wait to see where this takes me!",
+      "Tim: That's awesome! It's gotta be a rush having all these options.",
+      "Tim: Can't wait to see which brands you choose to work with - gonna be great!",
+      "John: Thanks! Exciting times ahead!"
+    ],
+    [
+      "Dave: What are your plans for the trip?",
+      "Calvin: I'm planning to explore the city, try out different local cuisines, and perhaps collaborate with musicians in the area.",
+      "Dave: Sounds great! Collaborating with local musicians would be an amazing experience.",
+      "Dave: How long are you planning to stay in Japan?"
+    ],
+    [
+      "Nate: Cool! I'll definitely check it out.",
+      "Nate: Thanks for the recommendation!",
+      "Joanna: No problem, Nate! Let me know if you like it!",
+      "Joanna: Hey Nate! Haven't talked in a few days."
+    ],
+    [
+      "John: Wow! Have you been to any places related to it?",
+      "Tim: I went to a place in London a few years ago - it was like walking into a Harry Potter movie!",
+      "Tim: I also went on a tour which was amazing.",
+      "Tim: Have you been to any of the real Potter places?"
+    ],
+    [
+      "Deborah: One of my goals is to keep teaching yoga and supporting my community.",
+      "Deborah: I'm passionate about helping people find peace and joy through it.",
+      "Jolene: What inspired you to go down this route?",
+      "Deborah: Yoga helped me find peace during a rough time, and now I'm passionate about sharing that with others."
+    ],
+    [
+      "Gina: Things have been hectic lately.",
+      "Gina: I just launched an ad campaign for my clothing store in hopes of growing the business.",
+      "Gina: Starting my own store and taking risks is both scary and rewarding.",
+      "Gina: I'm excited to see where it takes me!"
+    ],
+    [
+      "John: Anything exciting happening for you?"
+    ],
+    [
+      "John: What are you working on that has you feeling so accomplished?"
+    ],
+    [
+      "Calvin: I'm heading there next month."
+    ],
+    [
+      "John: It's so rewarding to have my hard work pay off like this."
+    ],
+    [
+      "Nate: Thanks! The turtles might be small, but both sure have big personalities."
+    ],
+    [
+      "Caroline: Great that you're prioritizing self-care.",
+      "Melanie: Yeah, it's tough. So I'm carving out some me-time each day - running, reading, or playing my violin - which refreshes me and helps me stay present for my fam!",
+      "Caroline: That's great, Mel! Taking time for yourself is so important.",
+      "Caroline: You're doing an awesome job looking after yourself and your family!"
+    ],
+    [
+      "Evan: I started doing this a few years back.",
+      "Sam: Wow, that's impressive! How did you get into watercolor painting?",
+      "Evan: My friend got me into it and gave me some advice, and I was hooked right away!",
+      "Sam: Wow! I hope I can find something I'm as passionate about as you are with watercolor painting."
+    ],
+    [
+      "Dave: Anything exciting happening in your life lately?",
+      "Calvin: That event sounds great!",
+      "Calvin: Something really exciting happened to me - I just had a big life change!",
+      "Calvin: Here's my new mansion - pretty cool huh?"
+    ],
+    [
+      "Tim: It's great to see fans coming together for this."
+    ],
+    [
+      "Calvin: I'll definitely check it out when I'm back. Appreciate the tip!"
+    ],
+    [
+      "Audrey: Thanks! I know right? She's so cute!"
+    ],
+    [
+      "Evan: It's tough when we have to confront our own health challenges.",
+      "Evan: Remember, it's never too late to make positive changes for a healthier lifestyle.",
+      "Evan: Is there anything I can do to support you in this journey?",
+      "Sam: Thanks, Evan. Breaking old habits isn't easy."
+    ],
+    [
+      "Audrey: We adopted another puppy called Pixie. She's SO cute!",
+      "Audrey: Isn't she just the cutest?",
+      "Andrew: That's awesome! Pixie is so cute!",
+      "Andrew: Did you ever check out that hiking spot we talked about last time?"
+    ],
+    [
+      "Caroline: Wow, Melanie! The colors really blend nicely.",
+      "Caroline: Painting looks like a great outlet for expressing yourself.",
+      "Melanie: Thanks, Caroline! Painting's a fun way to express my feelings and get creative.",
+      "Melanie: It's a great way to relax after a long day."
+    ],
+    [
+      "Andrew: I'm considering getting a dog too, but it can be challenging finding a dog-friendly place in the city.",
+      "Andrew: Do you have any tips on finding such a place?",
+      "Audrey: We used websites that helped us find a place that allowed dogs.",
+      "Audrey: They had filters that made it super easy."
+    ],
+    [
+      "Sam: It's definitely a great memory.",
+      "Evan: What other hobbies have you found for yourself?",
+      "Sam: Nothing so far, but I was thinking about trying painting.",
+      "Sam: Do you have any hobbies you love?"
+    ],
+    [
+      "Sam: Hey Evan, looks amazing!",
+      "Sam: I've never been to Jasper, but it looks breathtaking.",
+      "Sam: Tell me more about your road trip. Was it relaxing?",
+      "Evan: Hey Sam, thanks for asking!"
+    ],
+    [
+      "Audrey: Do you have any pets?",
+      "Andrew: No, no pets right now.",
+      "Andrew: But I do love animals.",
+      "Audrey: Animals are truly amazing."
+    ],
+    [
+      "Sam: What's new since we last met? Anything cool happening?"
+    ],
+    [
+      "Jolene: Losing a parent is tough - how's it going for you and your family?"
+    ],
+    [
+      "John: Speaking of personal touches, what motivates you to work on your programming projects?"
+    ],
+    [
+      "Melanie: Hey Caroline, since we last chatted, I've had a lot of things happening to me."
+    ],
+    [
+      "Maria: What's your next move in politics?",
+      "John: I'm gonna chat with local leaders and organizations, get support and gather ideas for my next move.",
+      "Maria: Sounds good, John. Let's get support and great ideas from local leaders and organizations.",
+      "Maria: Keep me posted on how your campaign is going."
+    ],
+    [
+      "Audrey: Hey Andrew! Good to see ya!",
+      "Audrey: What's been up since we last talked?",
+      "Andrew: Hey Audrey! So, I started a new job as a Financial Analyst last week - it's been quite a change from my previous job. How about you? Anything interesting happening?",
+      "Audrey: Congrats on the new job!"
+    ],
+    [
+      "Maria: You got this, John!",
+      "Maria: I believe in your power to make a positive difference.",
+      "Maria: Your passion inspires me.",
+      "Maria: Keep going - I'm here for you."
+    ],
+    [
+      "Deborah: This is our last photo together.",
+      "Jolene: Sorry about your loss, Deb."
+    ],
+    [
+      "Gina: Wow Jon, same here!"
+    ],
+    [
+      "Melanie: Wow, Caroline! That's awesome!",
+      "Melanie: Taking in kids in need - you're so kind.",
+      "Melanie: Your future family is gonna be so lucky to have you!",
+      "Caroline: Thanks, Mel! My goal is to give kids a loving home."
+    ],
+    [
+      "Deborah: How's your week going? Anything fun happened?"
+    ],
+    [
+      "James: Programming is an awesome skill.",
+      "James: I tried it out one in college and now it`s all my life.",
+      "James: Good luck in the class!",
+      "James: Do you have any coding experience?"
+    ],
+    [
+      "Evan: Is there anything I can do to help?",
+      "Sam: Thanks, Evan. Appreciate the offer, but had a check-up with my doctor a few days ago and, yikes, the weight wasn't great.",
+      "Sam: It was pretty eye-opening.",
+      "Evan: That must have been a challenging experience, Sam."
+    ],
+    [
+      "Tim: Anything interesting happening for you?"
+    ],
+    [
+      "Audrey: Cool, gonna give it a try.",
+      "Audrey: Thanks for the suggestion!",
+      "Andrew: No problem! Let me know how you like it. Have fun hiking!",
+      "Audrey: Thanks! I'll let you know."
+    ],
+    [
+      "John: Thanks a lot, Maria.",
+      "John: Your help is really motivating and makes me more determined.",
+      "John: Here's a pic of my family - they're the reason why I never give up.",
+      "John: Their love gives me strength."
+    ],
+    [
+      "James: I've built a website and also created some game mods."
+    ],
+    [
+      "Gina: Dance is pretty much my go-to for stress relief."
+    ],
+    [
+      "Dave: I've been spending lots of time at this beautiful park lately - so calming.",
+      "Dave: Have you been there before?",
+      "Calvin: No, I've never been in that park."
+    ],
+    [
+      "Nate: I won my first video game tournament last week - so exciting!",
+      "Joanna: Wow Nate! Congrats on winning!",
+      "Joanna: Tell me more - what game was it?",
+      "Nate: Thanks! it's a team shooter game."
+    ],
+    [
+      "Deborah: Congrats! Last week I visited a place that holds a lot of memories for me.",
+      "Deborah: It was my mother`s old house.",
+      "Jolene: Why does it hold such special memories for you?",
+      "Deborah: It was full of memories, she passed away a few years ago."
+    ],
+    [
+      "Jon: Thanks! I rehearsed with a small group of dancers after work.",
+      "Jon: We do all kinds of dances, from contemporary to hip-hop.",
+      "Jon: We've got some cool projects in the works.",
+      "Jon: Finishing up choreography to perform at a nearby festival next month. Can't wait!"
+    ],
+    [
+      "Dave: It was super inspiring. What about you?"
+    ],
+    [
+      "James: I'm totally into The Witcher 3 right now."
+    ],
+    [
+      "Gina: Sounds great, Jon! Next Friday works. Let's boogie!",
+      "Jon: Wow, I'm excited too!",
+      "Jon: This is gonna be great!",
+      "Gina: Wow! What did you get?"
+    ],
+    [
+      "Audrey: Found a perfect spot thanks to them!",
+      "Andrew: Wow, that's so cool!",
+      "Andrew: I'll give those websites a try, thanks for the info!"
+    ],
+    [
+      "John: Things are going well!",
+      "John: The team has been really nice and I'm having fun.",
+      "John: How's your fan project coming along?",
+      "Tim: It's been going well!"
+    ],
+    [
+      "Jolene: Staying connected is super important."
+    ],
+    [
+      "John: Got it! Thanks, Maria. I definitely will.",
+      "Maria: Hey John, been a few days since we chatted.",
+      "Maria: In the meantime, I donated my old car to a homeless shelter I volunteer at yesterday.",
+      "Maria: How's the campaign going?"
+    ],
+    [
+      "Deborah: I go there now and then for my mom, who passed away."
+    ],
+    [
+      "Joanna: I'm all about dramas and romcoms.",
+      "Joanna: I love getting immersed in the feelings and plots."
+    ],
+    [
+      "John: Wow, great to hear that you had a blast talking books!"
+    ],
+    [
+      "Jolene: Do you have something to remember her by?",
+      "Jolene: This pendant reminds me of my mother, she gave it to me in 2010 in Paris.",
+      "Deborah: Yes, I also have a pendant that reminds me of my mother.",
+      "Deborah: And what is special for you about your jewelry?"
+    ],
+    [
+      "Deborah: Being there for each other has made us both happy."
+    ],
+    [
+      "Tim: It's a really fun experience.",
+      "Tim: Let me know if you need any tips for visiting. Bye!",
+      "Tim: Last night I joined a fantasy literature forum and had a great talk about my fave books.",
+      "Tim: It was so enriching!"
+    ],
+    [
+      "Deborah: Look what letter I received yesterday!",
+      "Jolene: What touching words! Who is this letter from?",
+      "Deborah: The group members sent this to me!",
+      "Deborah: They thanked me for the positive influence I had on them."
+    ],
+    [
+      "Evan: Take it easy, Evan!",
+      "Evan: Can't wait to see you.",
+      "Evan: Have a good one!",
+      "Evan: Hey Sam, good to hear from you!"
+    ],
+    [
+      "Jolene: It is truly inspiring!",
+      "Deborah: Gotta run, bye!",
+      "Jolene: Looking forward to the next chat!",
+      "Deborah: Hey Jolene, sorry to tell you this but my dad passed away two days ago."
+    ],
+    [
+      "Jon: Lost my job as a banker yesterday, so I'm gonna take a shot at starting my own business."
+    ],
+    [
+      "Tim: Wow, that's awesome! Congrats - you must be so stoked!",
+      "Tim: Which brands are you looking to link up with?"
+    ],
+    [
+      "Melanie: I'm swamped with the kids & work."
+    ],
+    [
+      "Caroline: Totally agree, Mel. Relaxing and expressing ourselves is key.",
+      "Caroline: Well, I'm off to go do some research.",
+      "Melanie: Yep, Caroline. Taking care of ourselves is vital.",
+      "Melanie: I'm off to go swimming with the kids."
+    ],
+    [
+      "Deborah: Those moments remind me why I'm so passionate about yoga."
+    ],
+    [
+      "Audrey: I can imagine it feels incredible to soar and see the world from up high.",
+      "Audrey: Do you have a favorite type of bird?",
+      "Andrew: Eagles have always mesmerized me; they're so strong and graceful!",
+      "Audrey: Yeah they're beautiful. Do you go bird-watching?"
+    ],
+    [
+      "Jolene: It has a special symbol on it that represents freedom for me.",
+      "Jolene: It's a nice reminder to go for my goals and not get held back.",
+      "Deborah: It should really give you strength and energy!",
+      "Jolene: Do you have goals?"
+    ],
+    [
+      "Jon: Check my ideal dance studio by the water.",
+      "Gina: Cool setup! Man, you can't deny that view!",
+      "Gina: Got time to rehearse with a biz and a new store?",
+      "Jon: Hopefully, we will find a place like this that will inspire us!"
+    ],
+    [
+      "John: I'm passionate about improving education and infrastructure in our community.",
+      "John: Those are my main focuses.",
+      "Maria: Wow, John! It's great to hear that.",
+      "Maria: Could you tell me what got you interested in those topics?"
+    ],
+    [
+      "Caroline: I went to a LGBTQ support group yesterday and it was so powerful."
+    ],
+    [
+      "Calvin: How's it going since we talked?",
+      "Dave: Things have been going well since we last talked."
+    ],
+    [
+      "Evan: Yeah, I just got back from a trip with my family in my new Prius.",
+      "Sam: Wow, not bad, what happened to the old one?",
+      "Sam: Where'd you go, by the way?",
+      "Evan: My old prius broke down, decided to get it repaired and sell it."
+    ],
+    [
+      "Calvin: Here's a pic from yesterday when I took it for a ride.",
+      "Calvin: Can't believe I'm actually driving it.",
+      "Calvin: Definitely what I deserve after all this hard work.",
+      "Calvin: Every time I step in, it's like an adrenaline rush!"
+    ],
+    [
+      "Melanie: Wow, love that painting!",
+      "Melanie: So cool you found such a helpful group.",
+      "Melanie: What's it done for you?",
+      "Caroline: The support group has made me feel accepted and given me courage to embrace myself."
+    ],
+    [
+      "John: Just got back from a family road trip yesterday, it was fun!"
+    ],
+    [
+      "Calvin: I just got a new car and it's amazing!",
+      "Calvin: Finally owning a luxury car was a dream come true and I'm so stoked.",
+      "Dave: Woohoo, Calvin! Congrats on the new car! How's it driving?",
+      "Calvin: Nice car! It's an amazing ride - super smooth and real powerful."
+    ],
+    [
+      "John: Woah, Maria, that sounds cool!",
+      "John: I'm doing kickboxing and it's giving me so much energy.",
+      "Maria: Cool, John. Kickboxing is a perfect way to stay in shape and de-stress.",
+      "Maria: Do you have any goals you're working towards?"
+    ],
+    [
+      "James: The story and atmosphere are amazing.",
+      "James: Have you tried it yet?",
+      "John: Haven't played it yet, but I hear it's awesome.",
+      "John: Gonna give it a go."
+    ],
+    [
+      "Evan: Glad you asked, we went to Rockies, check it out.",
+      "Sam: Wow! Looks amazing. When did you get to go there?",
+      "Evan: We all hiked the trails last week - the views were amazing!",
+      "Sam: Wow, that's cool. I love hiking, but it's been ages since I've done it."
+    ],
+    [
+      "Jon: Woah, that pic's from when my dance crew took home first in a local comp last year.",
+      "Jon: It was amazing up on that stage!",
+      "Jon: I'm super keen to spread that intensity with other peeps.",
+      "Jon: Gina, you ever been in any dance comps or shows?"
+    ],
+    [
+      "John: It really fired up my passion to make education better in our area.",
+      "Maria: Wow, John! Hearing that can really make an impact and get us fired up to make a difference.",
+      "Maria: It's great to hear that you're feeling motivated to make improvements to our community's education!",
+      "John: Definitely, Maria. Investing in our future generations is key, giving them the right tools for success."
+    ],
+    [
+      "Calvin: I'm gonna be in Japan for a few months then off to Boston! I can't wait!",
+      "Dave: That's great, can't wait for you to return from your trip."
+    ],
+    [
+      "James: I'm working on something I've wanted to do since I was a kid.",
+      "James: Even as a child, I made some sketches of the main character.",
+      "James: Back then I was just drawing comics, but now I want to turn it into a computer game.",
+      "James: It's a project that has me really excited."
+    ],
+    [
+      "Sam: I did this hike with my dad way back when I was ten.",
+      "Sam: Going hiking together was great fun, and really special for us.",
+      "Evan: Aww, that's cute. How far did you two hike?",
+      "Sam: We hiked a good distance - quite a feat for me back then."
+    ],
+    [
+      "Jolene: They were a beautiful couple!",
+      "Deborah: My husband and I are trying to be as good a family as my parents were!",
+      "Jolene: What do you value in your relationship?",
+      "Deborah: It is love, and openness that have kept us close all these years."
+    ],
+    [
+      "Joanna: I first watched it around 3 years ago."
+    ],
+    [
+      "Gina: Wow, they look great!",
+      "Gina: Can't wait to see them rock the festival. Gonna be awesome!",
+      "Jon: Yeah, awesome! Glad to be part of it."
+    ],
+    [
+      "Gina: Got any fave styles?",
+      "Jon: Cool, Gina! I love all dances, but contemporary is my top pick.",
+      "Jon: It's so expressive and powerful! What's your fave?",
+      "Gina: Yeah, me too! Contemporary dance is so expressive and graceful - it really speaks to me."
+    ],
+    [
+      "Sam: Thanks, Evan! I'm excited to try new things, should be fun!",
+      "Evan: No worries, Sam! Super pumped for you!",
+      "Evan: Let's catch up soon and see how you're enjoying your new hobbies!",
+      "Sam: Yeah, I'll keep you posted. See you soon!"
+    ],
+    [
+      "Gina: How's the dance studio going?",
+      "Gina: Did you find the right spot?",
+      "Jon: Hey Gina! Thanks for asking."
+    ],
+    [
+      "Dave: I attended this awesome event recently.",
+      "Dave: It was like a car lover's paradise!",
+      "Dave: They had so many classic cars on show, I was in awe.",
+      "Dave: I even had the opportunity to speak with some of the owners and hear their fascinating stories."
+    ],
+    [
+      "Joanna: Woohoo, Nate! I'm feeling a rollercoaster of emotions - relief, excitement, some anxiety - over finishing this project.",
+      "Joanna: Now I'm gonna submit it to some film festivals and (hopefully) get producers and directors to check it out. Here's hoping!",
+      "Nate: Congrats, Joanna! That sounds like a wild experience."
+    ],
+    [
+      "Evan: Cool idea, Sam! I love it.",
+      "Evan: Have you tried it before?",
+      "Sam: Not yet, but I'm keen to give it a go.",
+      "Sam: It looks like a nice way to chill and get creative."
+    ],
+    [
+      "Jolene: Where do you most often do yoga?",
+      "Deborah: This is one of the places where I do it.",
+      "Jolene: Where is it?",
+      "Deborah: That's my old home."
+    ],
+    [
+      "Caroline: I was so happy and thankful for all the support."
+    ],
+    [
+      "Gina: Sorry about your job Jon, but starting your own business sounds awesome!",
+      "Gina: Unfortunately, I also lost my job at Door Dash this month.",
+      "Gina: What business are you thinking of?"
+    ],
+    [
+      "Nate: I really reccomend having something like these little guys for times of stress.",
+      "Joanna: Good idea, Nate! I'll think about it and maybe get pets of my own soon if I can find any I'm not allergic to."
+    ],
+    [
+      "Jon: I'm starting a dance studio 'cause I'm passionate about dancing and it'd be great to share it with others.",
+      "Gina: That's cool, Jon! What got you into this biz?",
+      "Jon: I've been into dancing since I was a kid and it's been my passion and escape.",
+      "Jon: I wanna start a dance studio so I can teach others the joy that dancing brings me."
+    ],
+    [
+      "Melanie: My kids are so excited about summer break!",
+      "Melanie: We're thinking about going camping next month.",
+      "Melanie: Any fun plans for the summer?",
+      "Caroline: Researching adoption agencies — it's been a dream to have a family and give a loving home to kids who need it."
+    ],
+    [
+      "Deborah: Even though it's hard, it's comforting to look back on the great memories.",
+      "Deborah: We looked at the family album.",
+      "Deborah: Photos give me peace during difficult times.",
+      "Deborah: This is my parents' wedding in 1993."
+    ],
+    [
+      "Calvin: I'll be staying in such a nice place while I'm there.",
+      "Dave: That looks cozy! Where'd you find a place to stay there?",
+      "Calvin: Wow, my agent found me this awesome place, so thankful!",
+      "Dave: Awesome! Having a place to stay is key."
+    ],
+    [
+      "Calvin: Looks like a chill spot."
+    ],
+    [
+      "John: That's great! I just signed with a new team - excited for the season!",
+      "Tim: Woohoo! Congrats on the new team.",
+      "Tim: Which team did you sign with?",
+      "John: The Minnesota Wolves! I can't wait to play with them!"
+    ],
+    [
+      "Dave: Cool! Enjoy your trip!",
+      "Dave: Let me know if you need any more recommendations. Have fun!",
+      "Calvin: Thanks, Dave! If I need any help, I'll be sure to let you know. Stay safe!",
+      "Calvin: Hey Dave, been a few days, so I wanted to let you in on some cool news."
+    ],
+    [
+      "Melanie: Wow, that agency looks great!"
+    ],
+    [
+      "Deborah: It's been really tough on us all - his sudden death left us all kinda shell-shocked.",
+      "Deborah: I'm trying to channel my grief by spending more time with family and cherishing the memories.",
+      "Deborah: These moments remind me to live life fully.",
+      "Jolene: Sorry to hear about your dad, Deborah."
+    ],
+    [
+      "Joanna: Yeah, totally! Have you seen this romantic drama that's all about memory and relationships?"
+    ],
+    [
+      "John: It enabled needed repairs and renovations, making the learning environment safer and more modern for students.",
+      "Maria: Wow John, it really made a difference for schools and students!"
+    ],
+    [
+      "Audrey: Pixie's been keeping us busy, so I haven't had a chance to check out that hiking spot yet."
+    ],
+    [
+      "John: I want to ask you, what motivates you?",
+      "James: Hey John! Video games give me tons of joy and excitement, so they keep me motivated!",
+      "John: Cool, James! I'm a big video game fan too.",
+      "John: They help me relax after a long day."
+    ],
+    [
+      "Gina: I used to compete in a few dance competitions and shows - my fav memory was when my team won first place at a regionals at age fifteen.",
+      "Gina: It was an awesome feeling of accomplishment!",
+      "Jon: Wow! Winning first place is amazing!"
+    ],
+    [
+      "John: That's great! Loving it when people are passionate about their work.",
+      "John: What kind of collaborations are you involved in for the fan project?",
+      "John: I love talking to people about my sneaker collection.",
+      "Tim: Thanks! We'll be discussing various aspects of the Harry Potter universe, like characters, spells, and magical creatures."
+    ],
+    [
+      "Nate: Do you have any new plans for it?"
+    ],
+    [
+      "Audrey: So I got these new collars and tags for my dogs - so cute!",
+      "Andrew: Thanks! That sounds cute.",
+      "Andrew: Can I see a picture?",
+      "Audrey: Sure! See them with their new collars, cute right?"
+    ],
+    [
+      "Andrew: Can they still go on adventures?",
+      "Audrey: Absolutely! They're city dogs and we explore all the time.",
+      "Audrey: They love trying out new parks and trails.",
+      "Audrey: We go on adventures together very often."
+    ],
+    [
+      "John: It's the foundation of progress and opportunity."
+    ],
+    [
+      "Audrey: Have a good one!",
+      "Andrew: Take care and have a good one! See ya!",
+      "Audrey: Hey Andrew, I got a surprise for you!"
+    ],
+    [
+      "Nate: Do you have any hobbies you love?",
+      "Joanna: Yeah! Besides writing, I also enjoy reading, watching movies, and exploring nature.",
+      "Joanna: Anything else you enjoy doing, Nate?",
+      "Nate: Playing video games and watching movies are my main hobbies."
+    ],
+    [
+      "Dave: Can't wait to hear all about it!"
+    ],
+    [
+      "Jon: I'm on the hunt for the ideal spot for my dance studio and it's been quite a journey!",
+      "Jon: I've been looking at different places and picturing how the space would look.",
+      "Jon: I even found a place with great natural light!",
+      "Jon: Oh, I've been to Paris yesterday!"
+    ],
+    [
+      "Tim: Been discussing collaborations for a Harry Potter fan project I am working on - super excited!"
+    ],
+    [
+      "Maria: Been busy volunteering at the homeless shelter and keeping fit.",
+      "Maria: Just started doing aerial yoga, it's great.",
+      "Maria: Have you tried any other cool workout classes?"
+    ],
+    [
+      "Dave: When are you leaving?"
+    ],
+    [
+      "Maria: I'm keen to hearabout it."
+    ],
+    [
+      "Nate: Wow, movies can be so powerful!",
+      "Nate: Do you have any recommendations for me?"
+    ],
+    [
+      "John: Do you like the idea?",
+      "James: It would be cool!"
+    ],
+    [
+      "Deborah: My mom's house had a special bench near the window.",
+      "Deborah: She loved to sit there every morning and take in the view.",
+      "Deborah: I come to sit here sometimes, it helps me stay connected to her."
+    ],
+    [
+      "Jon: Wow, great idea! Let's go to a dance class, it'll be so much fun!",
+      "Gina: Yeah! Let's explore some new dance moves.",
+      "Gina: We should plan a dance session soon!",
+      "Jon: Yeah definitely! Wanna see my moves next Fri? Can't wait!"
+    ],
+    [
+      "John: Yeah Maria, I'm really hoping to get into local politics.",
+      "John: I love helping the community and making it a better place.",
+      "Maria: Woohoo, John! That's awesome!",
+      "Maria: Any specific areas you want to tackle?"
+    ],
+    [
+      "John: BTW, just signed up for a programming class.",
+      "John: Have you ever done any programming?"
+    ],
+    [
+      "John: Wow, James! That's amazing.",
+      "John: What made you decide to work on it and create your own game?",
+      "James: I'm always excited to combine my favorite passions: gaming and storytelling.",
+      "James: It's great creating my own project and bringing my ideas to life, plus the challenge is really enjoyable!"
+    ],
+    [
+      "Maria: It must have been great to be involved."
+    ],
+    [
+      "Dave: Have you ever been to Japan?",
+      "Calvin: Never been there before.",
+      "Calvin: Fascinated by the traditions and can't wait to get a taste of the culture.",
+      "Dave: Wow, Japan sounds amazing."
+    ],
+    [
+      "Evan: It was great - fresh air, peacefulness and a cozy cabin surrounded by mountains and forests made it feel like a real retreat.",
+      "Sam: That sounds great, Evan!",
+      "Sam: It's so important to take time for ourselves and find peace, especially after a hard week. Mine's been tough.",
+      "Evan: Sorry to hear that, Sam."
+    ],
+    [
+      "Andrew: Wow, sounds like they make life so awesome!",
+      "Andrew: Kinda jealous of all those fun outings with them.",
+      "Audrey: They really do! It's great how much happiness they bring."
+    ],
+    [
+      "John: Hey! Glad to finally talk to you."
+    ],
+    [
+      "Tim: Sounds good! What challenges have you encountered during your pre-season training?",
+      "John: Fitting into the new team's style of play was a challenge during pre-season.",
+      "Tim: That sounds rough. How are things going with the new team?"
+    ],
+    [
+      "Joanna: It's such a good one.",
+      "Nate: Oh cool! I might check that one out some time soon!",
+      "Nate: I do love watching classics.",
+      "Joanna: Yep, that movie is awesome."
+    ],
+    [
+      "Evan: You'll find it, just keep trying new things until something sparks your excitement."
+    ],
+    [
+      "Jon: What dance were you doing?",
+      "Gina: Thanks! We just did a contemporary piece called \"Finding Freedom.",
+      "Gina: It was really emotional and powerful.",
+      "Jon: Wow, that must've been great!"
+    ],
+    [
+      "Melanie: I'm starting to realize that self-care is really important.",
+      "Melanie: It's a journey for me, but when I look after myself, I'm able to better look after my family.",
+      "Caroline: I totally agree, Melanie.",
+      "Caroline: Taking care of ourselves is so important - even if it's not always easy."
+    ],
+    [
+      "Evan: Yep, it's a great stress-buster."
+    ],
+    [
+      "Melanie: That's really cool. You've got guts. What now?",
+      "Caroline: Gonna continue my edu and check out career options, which is pretty exciting!",
+      "Melanie: Wow, Caroline! What kinda jobs are you thinkin' of?",
+      "Melanie: Anything that stands out?"
+    ],
+    [
+      "John: Yeah, my goal is to improve my shooting percentage."
+    ],
+    [
+      "Tim: I'd love to explore them someday!",
+      "John: No, but it sounds fun!",
+      "John: Going to those places is definitely on my to-do list.",
+      "Tim: Definitely add it to your list!"
+    ],
+    [
+      "Andrew: Fox Hollow is a great trail to hike on weekends; the views are awesome!"
+    ],
+    [
+      "Andrew: A puppy really takes some work.",
+      "Andrew: Has she settled in okay?",
+      "Andrew: Is she getting along with the other pups?",
+      "Audrey: Pixie's fitting in great!"
+    ],
+    [
+      "Caroline: I'm keen on counseling or working in mental health - I'd love to support those with similar issues.",
+      "Melanie: You'd be a great counselor!",
+      "Melanie: Your empathy and understanding will really help the people you work with.",
+      "Melanie: By the way, take a look at this."
+    ]
+  ],
+  "decoded_slots": [
+    [
+      "Maria: Yeah, amazing how even the slightest adjustments for many things can make a difference for people.",
+      "Maria: I really am interested in your enthusiasm and for it!",
+      "John: Well, thanks for the encouragement. It really does me some good.",
+      "John: It is true that with effort and exchange, we can make a difference in the community."
+    ],
+    [
+      "Chris: I was just talking to my friend Tony and I thought I'd be in a weird place.",
+      ""
+    ],
+    [
+      "Lisa: Wow, it looks great!",
+      "Lisa: Do you have any plans?"
+    ],
+    [
+      "Kelly: Thank you.It's not just yet, but I'm doing it.I'm doing it.",
+      "?",
+      "!"
+    ],
+    [
+      "John: What kind of game is you enjoying most right now?",
+      "2 to"
+    ],
+    [
+      "Daisy: Do you have any tips for starting the process?",
+      "3"
+    ],
+    [
+      "JD: Wow, Jane, your store looks great!",
+      "Jon: Well, your work has paid off. Congratulations!",
+      "Jon: I'm sure it's fun to see your stuff being displayed.",
+      "Lisa: Wow. Thank you so much. It's great to see my vision."
+    ],
+    [
+      "Nate: It was the \"Foreclosure: World Race\" and I had it and I enjoyed it the whole way!",
+      "Yeah! sounds: It's a fun thing to do, though I don't like games."
+    ],
+    [
+      "Maria: Bye! Really has been a good ride already.",
+      "July"
+    ],
+    [
+      "- It's a rocker off the road! Thank you!",
+      "2"
+    ],
+    [
+      "EN: Since the last time I worked, we've seen a lot!",
+      "Evan: Yeah. Last week with my kids we took on a trip to the fatherland with Jack. We were awesome!",
+      "I: We drove the Ice Parkway and the glaciers were beautiful."
+    ],
+    [
+      "Diane: I like to have little ones with me when they're quiet about being anxious in the future.",
+      "I-I like having some little ones around me when they're stressed out for me crazy.",
+      "Joan: They certainly do look like them! Charming!"
+    ],
+    [
+      "Kelly: Thank you! Brown: It was really an uplifting thought.",
+      "!"
+    ],
+    [
+      "I did a charity talk for the real thing last week and it was really, really helpful.",
+      "Betty: I really did think about taking care of my eyes.",
+      "That sweetness show sounds great, fine!"
+    ],
+    [
+      "Wow! Whew! Having a thing like that must feel amazing.",
+      "Uh! Uh! Uh! I'm already got a nice one.",
+      "What's his name?",
+      "Uh! LOL! I've finally gotten my own, this beautiful."
+    ],
+    [
+      "She'd need to get a few days to eat with the dogs, but they're new friends.",
+      "-Oh, that's awesome! Is beef adjusting to her?",
+      "She's had a little bit of time to get used to her, but they're new friends."
+    ],
+    [
+      "John: I did a bit of coding on HTML and cPanel a few years back.",
+      "John: What types of art do you like most and any projects you've done?",
+      "John: I've been working out a little bit in Python and I've been working out a little bit in Python and I've been working out a little bit in Python and I've been working out a little bit in Python and I've been working out a little bit in Python and I"
+    ],
+    [
+      "James: I get to see something and I get to feel it.",
+      "James: It's very satisfying to check out each one when it's done.",
+      "James: I write down my plans in a notepad.",
+      "James: It's happy to check every one when it's done."
+    ],
+    [
+      "Andrew: Cool! What kind of position are you playing at?",
+      "Anthony: Any exciting games to come?",
+      "John: I'm shooting for the wing, and the session of the next season is ahead; it's very exciting!",
+      "Tim: Awesome! What kind of position are you playing at?"
+    ],
+    [
+      "Ethel: Are you feeling excited?",
+      "Joan!:Oh! I finally finished my first script and printed it Friday.",
+      "Joan: I've been working for a while that's how it's done me!"
+    ],
+    [
+      "Yeah well! We both have similar interests.",
+      "Joan: What type of movies do you like most?",
+      "NYE: And what, your favorite genre?"
+    ],
+    [
+      "John: I'd be happy to collaborate with great designers and designers.",
+      "John: I'm currently considering sports brands like Nike and Airbed.",
+      "John: It's gonna be great to collaborate with brands that are related to sports.",
+      "John: Well, I am also willing to explore other brands that are in line with my interests."
+    ],
+    [
+      "James: Great. Daisy: It's really cool to have a game as well as making for doggy walking or pet nursing.",
+      "James: It's best to find an animal companion to guide them to a dog and to provide them with an animal-friendly diet.",
+      "John: I bet that would buy a lot of sales.",
+      "John: What is it that distinguishes you from other existing apps?"
+    ],
+    [
+      "Dean: Believe it or not I hope they like it!",
+      "Joan: Well, I hope it brings with it positive insights and bring new opportunities."
+    ],
+    [
+      "Audrey: Easy, seeing wildlife as long as you can.",
+      "Andrew: Not exactly gone to birdwatching but I do see them when I go for walks.",
+      "Ashley: Sure good, to look at beautiful birds while hiking, it must be great.",
+      "Do you have any favorite hiking trails?"
+    ],
+    [
+      "John: That's a great one.",
+      "JB: That ass looks awesome!",
+      "John: The designs are awesome!"
+    ],
+    [
+      "John: I grew up from hearing life and seeing low architecture sabotage my neighborhood.",
+      "John: I don't want to have the next generation to go and that's why I think schools should be funded.",
+      "Maria: Good! How does the extra money help with the training of the school?"
+    ],
+    [
+      "Wow! That sounds awesome! what's for?",
+      "Nice! It's a good one got rounds!",
+      "Nate: Hey, thanks! It's a mix of drama and romance!"
+    ],
+    [
+      "Yeah. It did me the job of finding out what a fun diet I really did for me.",
+      "Annek: I'm love my it, I love it's feeling health and being healthy."
+    ],
+    [
+      "Wow, that's cool, wow!",
+      "Carrie: The,uh,romantic tweets were so powerful!",
+      "Belle: Did you hear any stories inspiring?"
+    ],
+    [
+      "John: I've been searching in some people to get their input.",
+      "Maria: That's great! Companies are great for developing new perspectives.",
+      "Maria: Have you had any fun yet and information already?",
+      "John: I just talked to someone who saw some amazing stories."
+    ],
+    [
+      "James: Thank you. Baby, it's the real thing that makes it unique!",
+      "James: You can also give the opinions of your pets likes and dislikes just like they do.",
+      "John: Your puppy will love it."
+    ],
+    [
+      "Andrew: That's awesome! Have you always wanted a dog even though you had to live in the city?",
+      "",
+      "Not"
+    ],
+    [
+      "Caroline: I'm really glad my parents gave me all the support and the mentors.",
+      "Caroline: Now with hard work to begin to make my dream real.",
+      "Kelly: Hey. Hey. It's one of the nurses I'm consulting on.",
+      "Carolyn: It's a lot to take in, but I'm feeling upbeat and optimistic:"
+    ],
+    [
+      "\"Ennie: I've been working it for a while and it helps me find peace.",
+      "Annek: Well you're not badly off with the pain either so I'd rather do it with exercise than painting!",
+      "Thank you for it. - Thank you. - Thank you."
+    ],
+    [
+      "Carol: ! Thank you very much. That's very kind.",
+      "Caroline: Is this your painting?",
+      "I: Yeah, I painted the lake sunset last year!",
+      "Betty: It's: It's special to me."
+    ],
+    [
+      "Ted: sounds awesome! Do I look like it much? You know it well!",
+      "Joan: Some time. It's one of my favourites!",
+      "Joan: I really like the idea and the playfulness."
+    ],
+    [
+      "Ellen: Yeah, thank you. Since I've been thinking I've been thinking I've been thinking I've been thinking I've been thinking I've been thinking I've been thinking I've been thinking I've been thinking I've been thinking I've been thinking",
+      "I've been thinking of trying painting.",
+      "Shan: Do you think it would help me get off stress?",
+      "ENT: Sure! Painting is a great way to relax and get rid of stress."
+    ],
+    [
+      "Joan: I've been working on a recent project, it's been incredibly cool.",
+      "Joan: What about you, any fun projects or hobbies?"
+    ],
+    [
+      "Hi Debby! Nice to meet you.",
+      "Yeah: Yeah, my week was busy.",
+      "Julie: Anything fun to do for you?"
+    ],
+    [
+      "Audrey: Do you have an animal favorite?",
+      "Andrew: I've always been fascinated by birds.",
+      "Yeah, birds are amazing!"
+    ],
+    [
+      "Maria: Wow, that is a great picture!",
+      "Maria: Your family seems so happy and loving.",
+      "Maria: It is wonderful to have such a supportive and loving family.",
+      "MR: Thank you. They really help me to keep focus."
+    ],
+    [
+      "Jac: My mother also died last year.",
+      "J:She's my place on her house and I have many of those.",
+      "Jillian: Is there anything special that you remember?"
+    ],
+    [
+      "Linda: Are they yours at the festival? They're graceful!",
+      "Jon: Yes, they are that performing at the festival!",
+      "Jon: They have been rehearsing it and will surely be impressed with their talents."
+    ],
+    [
+      "Quinn: It's rave, learning about the culture and being able to expand.",
+      "Kevin: I'm happy it's how I'm learning about the culture and starting to get an opportunity.",
+      "Kehyn: I am so excited to learn Japanese and to get a chance to develop.",
+      "Wow, Christmas is great for learning new cultures!"
+    ],
+    [
+      "Andrew: Sweetie names. How old are they and how long you have them?",
+      "I've got them for three years!",
+      "Adderley: Their names are peppers, and Pandy.",
+      "Audrey: I can't live without my little ones!"
+    ],
+    [
+      "John: It's cool to meet people who share your passion.",
+      "J: But different, exciting things: I'm exploring opportunities.",
+      "John: It makes me think of the things that I can do.",
+      "John: It'd be awesome to work with brands and do something special."
+    ],
+    [
+      "James: Well, we could do some kind of application for dogs.",
+      "John: By the way, my dogs.",
+      "John: Oh! are lovely! What are their names? What are your pets?",
+      "John: So what are your plans for the app?"
+    ],
+    [
+      "John: What other programming languages have you worked on?",
+      "James: I haven't worked in any other texting software but I hope to work in any future."
+    ],
+    [
+      "John: I'm practicing hard and it's gonna make it.",
+      "2 .",
+      "The !"
+    ],
+    [
+      "John: There are a lot of options, and I'm afraid to know where I'll go!",
+      "Tony: It's great! It must be awesome to have all the options.",
+      "James: I'm gonna be surprised to see who you plan to work with! It's awesome!",
+      "Jon: Good! We have many exciting times!"
+    ],
+    [
+      "Carter: How long are you planning to be in Japan?",
+      "Keith: I'm gonna be trying to explore the land, try some local cuisine, and possibly co-operate with some local people.",
+      "Hey, I'm sorry to hear that.",
+      "Dave: How long do you plan to be in the country?"
+    ],
+    [
+      "awesome! cool i will definitely check it out.",
+      "Helen: Thank you for the recommendation!",
+      "No! Nate: I'll tell you what I'll do.",
+      "Hey! Nate I haven't talked in a while. Some days."
+    ],
+    [
+      "John: Oh! Have you been to any of things worth seeing?",
+      "Tim: I went to a few places in London and it was like going to a movie.",
+      "Tim: Yes. I did a few times in a place that looked like a lot of Harry Potter movies!",
+      "Tim: Have you? Have you been to any of Peter's actual places?"
+    ],
+    [
+      "Deborah: My other goal is to continue teaching yoga and to support my community.",
+      "Julie: What did you inspire to go the way?",
+      "Deborah: Iowa: I found a way to live in peace, and I love it."
+    ],
+    [
+      "Lisa: It's been busy lately.",
+      "LISA: I just started a marketing campaign for my clothes plant so that I would grow to the job.",
+      "Julie: I'm excited to see to it I'll get!"
+    ],
+    [
+      "John: Any exciting going on for you?",
+      "!"
+    ],
+    [
+      "John: What are you working on that you feel so accomplished?",
+      "[ ]"
+    ],
+    [
+      "Kevin: I'm going to go there next month."
+    ],
+    [
+      "John: It's so satisfying that my hard work pays off."
+    ],
+    [
+      "Diane: They're lucky to be alive."
+    ],
+    [
+      "Caroline: It's good that you're making it about self-care.",
+      "Shirley: Yes, I am happy! Sometimes I have to work hard to get through the day and read, and I use my time to get up to the water, which makes me feel good about myself.",
+      "Carol: Yeah! It's great! I take time for yourself to be feeling special.",
+      "Rachel: You're doing good work caring for yourself and your family!"
+    ],
+    [
+      "Evan: I've been doing this for a few years.",
+      "Evan: My friend got me some and suggested something, and I already had a favor!",
+      "Angel: Wow! I hope I can have something like that I am interested in as well as you are about aquarel painting!"
+    ],
+    [
+      "Kevin: That event sounds great!",
+      "Kevin: It was a really exciting thing I had just had, and it had just brought me a whole new life!",
+      "- Kevin: You know, I've got a new place to live in, it's pretty cool, huh?"
+    ],
+    [
+      "Patrick: It's great to see fans get together for this.",
+      "2"
+    ],
+    [
+      "Calvin: I'll definitely go through it when I'm back. Thanks for the tip!",
+      "2",
+      ""
+    ],
+    [
+      "Hey! Thank you! I know, it's so cute!",
+      "2",
+      "4"
+    ],
+    [
+      "It's tough it's me having to face my own health challenges.",
+      "Evan: It's never too late to make a change for a better life.",
+      "Evan: Can I do anything to help you for my journey?",
+      "Evan: It's easy. It's easy. It's not easy."
+    ],
+    [
+      "We've got a doggy named Pixie, she's so cute!",
+      "Oh, she's just so cute?",
+      "Andrew: It's very cool, Pussy is cute!",
+      "You've ever seen the hike we talked about last time?"
+    ],
+    [
+      "Caroline: Wow! Melanie: Wow! The colors are really beautiful.",
+      "Caroline: Aww. (Laughter) (Applause) (Laughter) (Laughter)"
+    ],
+    [
+      "Andrew: I'm also thinking of getting a dog, but it's hard to find a dog-friendly place in the city.",
+      "Andrew: I do want to get a dog too, but it's hard to find a place in the city.",
+      "Andrew: I'm also working for a dog, but we find it easy to find a dog.",
+      "(Harry) They had filters that made it super easy."
+    ],
+    [
+      "Ellen: Do you have any other hobbies you like to have?",
+      "- What other hobbies do you have to do?",
+      "Ellen: What other hobbies have you made your own?"
+    ],
+    [
+      "Hey, Eve, is awesome!",
+      "JAM: I've never been to Aspen, but it's awesome.",
+      "Herman: So talk about your trip on the road? Was it uncomfortable?"
+    ],
+    [
+      "Ashley: Do you have any pets?",
+      "Andrew: No, no pets at the moment.",
+      "Andrew: But I do love animals.",
+      "Audrey: Animals are really amazing."
+    ],
+    [
+      "What's up with any new you've had? Any cool stuff?",
+      "Other"
+    ],
+    [
+      "Julie: Ailing mother is hard, what is it like for your family?",
+      "2"
+    ],
+    [
+      "John: From your touching, what do you work on for programming?",
+      "2."
+    ],
+    [
+      "(Kelly) Hey, hello, after I've been here, I've had a lot going on.",
+      "2",
+      ""
+    ],
+    [
+      "Maria: What are your next move in politics?",
+      "John: I'm going to go search in creative people and meet up with and get some guidance for my next move.",
+      "Maria: That's good. We'll get some people's advice and strong ideas from local organizations.",
+      "Maria: I'll keep you updated on how your campaign goes."
+    ],
+    [
+      "Hey! Andrew! Glad to see you!",
+      "Uh... what's been going on since we last talked?",
+      "Andrew: Oh! I just got a new job as a financial analyst this past week, so it's a bit of an adventure. What about you?",
+      "Gladys: Congratulations on the new job!"
+    ],
+    [
+      "Maria: You get it, you know!",
+      "Maria: I believe in your power to make a positive difference.",
+      "Maria: Your passion inspires me.",
+      "Maria: You wait I am for you."
+    ],
+    [
+      "Deborah: This is our first photo together.",
+      "Debriefs for your, Deb.",
+      ""
+    ],
+    [
+      "JON: Wow, Jon: Yeah, me too, there you go.",
+      "Use",
+      ""
+    ],
+    [
+      "Kelly: Wow, Wow, that is awesome!",
+      "Betty: Getting out of homes for kids, you are so kind.",
+      "Your employees' parents are going to be so lucky to have you!",
+      "Caroline: Uh, thanks. My, it's the parents."
+    ],
+    [
+      "Deborah: How's your week? Had anything fun?",
+      "2",
+      ""
+    ],
+    [
+      "James: Programming is a wonderful skill.",
+      "James: I tried one on in the college and by now it's all my life.",
+      "James: Good luck in the class!",
+      "James: Do you have any experience coding?"
+    ],
+    [
+      "Ann: Can't you do anything to help me?",
+      "It was quite an opening mind.",
+      "That must've been an exciting experience, Sam."
+    ],
+    [
+      "Tim: Anything interesting going on?",
+      "2",
+      "2"
+    ],
+    [
+      "Uh. Cool, I'm going to try it.",
+      "Ashley: Thank you for the suggestion!",
+      "ERB: Happy! Can you give it a chance? You like the hike!",
+      "Audrey: Thank you. I'll let you know!"
+    ],
+    [
+      "John: My mother and I have a daughter. That's my mom.",
+      "John: Your help is really encouraging and I am more determined.",
+      "John: I do have the family and it's me. It's me. It's me. It's me.",
+      "Jon: Their love gives me strength."
+    ],
+    [
+      "James: I build a website and also created some game mods."
+    ],
+    [
+      "Sara: The dance I mostly go for pain relief.",
+      "Other"
+    ],
+    [
+      "Edwards: I've just been going to this wonderful park in recent times, it's so calming.",
+      "Andrew: Have you been there before?",
+      "Calvin: No, I've never been to the park.",
+      "and"
+    ],
+    [
+      "Diane: I just won the first video game tournament on my own, and it's very exciting!",
+      "Wow! Congratulations to you on winning!",
+      "Joan: Tell me... what game was it?",
+      "Nate: Thank you. It's a team shooting game."
+    ],
+    [
+      "Deborah: Happy! Last week I visited a place that gave me many memories.",
+      "Deborah: It was my mother's old house.",
+      "Jolene: Why is it so special to you?",
+      "Deborah: It was plenty of memories, she was off some years ago."
+    ],
+    [
+      "Danny: No. Thank you. I did a little work on the dance floor with a couple of dancers.",
+      "John: We're doing all kinds of dances, we dance tops, like hip-hop.",
+      "Jon: We're having some cool projects in the works."
+    ],
+    [
+      "(Brian) It was an awesome inspiration. What about you?",
+      "6",
+      "!"
+    ],
+    [
+      "James: I'm totally into The Witcher right now.",
+      ""
+    ],
+    [
+      "David: Yeah, that's really up to me!",
+      "Jon: It's going to be awesome!",
+      "GT: Sound great. Lucky this is gonna be go!"
+    ],
+    [
+      "Oh! Find the perfect place thanks to them!",
+      "Andrew: Wow, that is so awesome!",
+      "Andrew: I'll try those page some, please for the info!"
+    ],
+    [
+      "John: It's going well!",
+      "John: The company is really nice and I'm having fun.",
+      "Brad: It's going well!"
+    ],
+    [
+      "Jolene: Staying in touch is super important."
+    ],
+    [
+      "John: Hey, honey, one day we hadn't talked recently.",
+      "Maria: Now, I replaced an old car with a new one for my home and I volunteered to do it.",
+      "Maria: How's the campaign going?"
+    ],
+    [
+      "?"
+    ],
+    [
+      "Jann: I like drama and rom-coms.",
+      "Joan: I like to be immersed in the thoughts and the plots.",
+      "Act"
+    ],
+    [
+      "John: Wow! It's great that you've gotten to talk books!",
+      "II"
+    ],
+    [
+      "Julie: Do you have anything to remind you of?",
+      "Julie: The one in the skull. It reminds me of me, she gave it to me.",
+      "Jolene: A nephew reminds me of me.",
+      "Deborah: What is something special in your jewelry?"
+    ],
+    [
+      "Deborah: We being together is making us both happy.",
+      "!"
+    ],
+    [
+      "Tim: It's a really enjoyable experience.",
+      "TED: Well, I was at a fantasy game show and had a great deal of interest in my favorite books.",
+      "Tim: It was so rewarding!"
+    ],
+    [
+      "Deborah: Hey! Look at this!",
+      "That's very sweet! Which letter is it?",
+      "Deborah: They gave me the gift.",
+      "Deborah: I thanked them that I gave them a positive influence."
+    ],
+    [
+      "(Evening music playing)",
+      "I can't wait to see you.",
+      "Anne: Have a good one!",
+      "Hey, Sam, good to hear you!"
+    ],
+    [
+      "Julie: It is truly inspiring!",
+      "Deborah: I gotta run, now! Bye!",
+      "(Jolene) I'm looking forward to the next chat!",
+      "Julie: Hi, sorry I tell you this but my father died two days ago."
+    ],
+    [
+      "John: I left my job at the bank today, so I'm going to try to get a job."
+    ],
+    [
+      "Tony: Wow! Amazing! You must be happy to hear that!",
+      "Tyler: What are the types of brands you are addressing to?"
+    ],
+    [
+      "I'm being overwhelmed with work and kids.",
+      "!"
+    ],
+    [
+      "Kelly: I agree. Absolutely and relaxation is what helps us and express ourselves.",
+      "Carol: Well, I'm going to do some searching.",
+      "Kelly: Yeah. Oh, and you know, caring for ourselves is vital.",
+      "Kelly: I'm going to go swimming with the kids."
+    ],
+    [
+      "Deborah: The moments made me realize why I am so passionate about yoga.",
+      "2",
+      "2"
+    ],
+    [
+      "It's amazing to me to be able to see it and to be able to see it.",
+      "Ashley: Do you have a favorite type of bird?",
+      "Andrew: Eagles I have always been enchanted, they are so strong and graceful!",
+      "Audrey: I think it's amazing to feel it's walking up and seeing the sky."
+    ],
+    [
+      "JULI: It's a special image on it that I feel for me.",
+      "Jolly: It's a good premise to put on the plan and not to delay.",
+      "Deborah: It should be giving you strength!",
+      "Juliene: Do you have any goals?"
+    ],
+    [
+      "Jon: I'll check my ideal dancing studio off the waters.",
+      "Wow! Great job! There is not to mention that look!",
+      "Uh, did you have a practice for a makeup and a new store?",
+      "Jon: No. I guess we'll see a place like this for us to have inspiration!"
+    ],
+    [
+      "John: I'm passionate about improving education in our community.",
+      "John: That's what I'm mainly focused on.",
+      "Maria: Wow! Wow John! It's great to hear that.",
+      "Maria: Can you tell me what made you interested in those subjects?"
+    ],
+    [
+      "Carolyn: I went to a L.L.C.E.T. friendship last week and it was awesome.",
+      "",
+      ""
+    ],
+    [
+      "How's it going on since we talked?",
+      "Edwards: It's been going well as we last talked.",
+      "French"
+    ],
+    [
+      "- Yes I'm just gone on a trip with my family in my new",
+      "Wow. No bad, how was it that the old one?",
+      "(Laughter) Yeah, I just went home with my family on my new one.",
+      "Alan: Brown My new grandfather's broken down I decided to try and sell it and get it."
+    ],
+    [
+      "Kelvin: Uh, it's definitely the one I get after all the work.",
+      "Adrian: Ickin' up every time, it's like an adrenaline rush!"
+    ],
+    [
+      "Wow! Wow! I like that painting!",
+      "BEA: Wow. cool that you found such a helpful group.",
+      "Carolyn: I'm getting out of my house. I'm getting out of my house. I'm getting out of my house."
+    ],
+    [
+      "John: Just returned from church trip yesterday! We were fun!",
+      "",
+      ""
+    ],
+    [
+      "Kyle: I just got a new car and it's amazing!",
+      "Calvin: I'm actually a dream car owner having a dream car and it's a dream car and it's a dream car and it's a dream car and it's a dream car and it's a dream car and it's a dream car and it's a dream car",
+      "Wow!:D Congratulations, how's the car going?",
+      "Karl: Quickly a dream car that's got me so excited."
+    ],
+    [
+      "Maria: Wow, wow, that sounds cool!",
+      "I: I'm doing kickboxing and it gives me so much energy.",
+      "Maria: Cool. It's like kick-boxing to get in shape and keep it off.",
+      "Maria: Do you have any models that you are working towards?"
+    ],
+    [
+      "James: The story and the atmosphere is amazing.",
+      "James: Have you tried it already?",
+      "John: I've not yet played it, but I hear it's great.",
+      "James: John: We'll give it a try."
+    ],
+    [
+      "Glad you heard, we went to Rocky's. Check it out.",
+      "SW: Wow. It's great. I like walking but I've been going somewhere.",
+      "Ann: We'd gone up the hills every day this week!",
+      "CPW: It's great. I love doing hiking but I've done that for years."
+    ],
+    [
+      "John: Wow. That's, from the dance that our coach took place I personally got a chance.",
+      "Jon: It was great on the stage!",
+      "Jon: I'm keenly keen to be feeding that up to other's peeps.",
+      "Jon: Hi, have you ever been in any dance or dance classes?"
+    ],
+    [
+      "John: It really got my passion to help my education in my area.",
+      "Maria: Wow! (laughter) Seeing that can really make you want to spread the word.",
+      "John: Yeah. Absolutely; our mission in marrying the future generations is to give them the tools to build the successful ones."
+    ],
+    [
+      "I'll be in Boston for a few months and then I'll be in Boston for a few months and then I'll be in Boston for a couple of months and then I'll be in Boston for a couple of months and then I'll be in Boston for a couple of months and then",
+      "Aaron: That's great, I can't wait to get off your trip."
+    ],
+    [
+      "James: When I was a kid, I even did some sketches of the protagonist.",
+      "James: Now I just used to draw comics, but I do want to build a game for it.",
+      "James: It's a project that I'm really excited about."
+    ],
+    [
+      "I: Went on a hike with my dad once when I was 10 years old.",
+      "Mom: Travelling for a long time was really fun and it's very special for us.",
+      "Oh, that's sweet. How far did you guys go?",
+      "Sam: I walked a long hike for a time that was pretty much me."
+    ],
+    [
+      "Deborah: I am trying to be as good a parent as my parents!",
+      "Julie: What do you love in your relationship?",
+      "Debra: The love and being close have kept us very close all year."
+    ],
+    [
+      "Joan: I first watched it about 3 years ago.",
+      "2",
+      "?"
+    ],
+    [
+      "Jon: Yeah. Yeah. It's great I was happy to be in it.",
+      "Jon: Yeah! It's wonderful! I'm glad to have done it."
+    ],
+    [
+      "Lisa: Do you have any favourite styles?",
+      "Jon: Great! I like all kinds of dances, but I prefer the traditional ones.",
+      "Jon: It's coming up very strongly! Which is your favorite?",
+      "Sara: Yes! I am now too dance has a very expressive, it really feels like it."
+    ],
+    [
+      "Ethan! I'm happy, I'm looking forward to try new things, would be funny!",
+      "Oh no, sorry! Sam: I'm super excited for you!",
+      "Yeah. I'll keep you up to date. See you soon."
+    ],
+    [
+      "How's the dance studio going?",
+      "Lisa: Did you get the good place for?",
+      "Greg: Hey, Gary, thanks for asking."
+    ],
+    [
+      "Derek: I had a recent great event.",
+      "Karen: It's like an animal-caring paradise!",
+      "They had so many classic cars on display, I was amazed."
+    ],
+    [
+      "Joan: I feel like I'm doing a lot of work.",
+      "Joan: I'll let me get to one of the movies for that and get the producers to check it out and I'll be waiting for it.",
+      "Jabba! Congratulations! It sounds like a wild experience.",
+      "3"
+    ],
+    [
+      "- Hey, I like it.",
+      "No. Not yet, but I'm keen to try it.",
+      "Uh, not yet, but I'm keen to try it.",
+      "SWAM: It looks like a nice way to relax and get creative."
+    ],
+    [
+      "Julie: Where do you most often do yoga?",
+      "Deborah: It's one we do it to me.",
+      "Julie: Where do you do it?",
+      "Deborah: That's my old home."
+    ],
+    [
+      "Carolyn: I was so happy and thankful for all the support.",
+      "",
+      "5",
+      ""
+    ],
+    [
+      "Lisa: I'm sorry about your job, but doing my job looks great!",
+      "Linda: Uh, no. I'm also lost my job at the Porter's this afternoon.",
+      "Lynda: Yeah, I'm sorry I lost my job at the Darn job too this week.",
+      ""
+    ],
+    [
+      "I'd really like to have something for those kind of times of stress.",
+      "Yeah! Feel me! I'll think about it and maybe get me some pets for me if I don't have any allergens I might be able to get naughty!"
+    ],
+    [
+      "John: I'm studying dance. I'm studying dance. I'm studying dance. I'm studying dance.",
+      "That's awesome! Where did you get into this business?",
+      "J: I'm starting to have a dance for myself to learn dance and I'd love to be able to do it.",
+      "Jon: Well, I'm just starting to prepare for a dance class and I'm interested in dancing and I'm interested in dancing and I'm interested in dancing and I'm interested in dancing and I'm interested in dancing and I'm interested in dancing"
+    ],
+    [
+      "Evelyn: My children are so excited for the summer vacation!",
+      "We're thinking about going on a camping trip next month.",
+      "Weeny: We're thinking of going for camping next month."
+    ],
+    [
+      "Deborah: But it is hard, it is encouraging to look back on great memories.",
+      "Deborah: We looked at the family album.",
+      "Deborah: Pictures of me give me peace in bad times.",
+      "Deborah: It's my parents' wedding and it's my parents' wedding."
+    ],
+    [
+      "Kevin: I'm gonna be staying a nice place while I'm there.",
+      "That's cute! Where did you get a place to stay?",
+      "Kevin: Oh, my assistant found me this awesome place, thank you so much!",
+      "Kevin: Oh, my ex can find me a place that's happy!"
+    ],
+    [
+      "Calvin: It looks like a chill spot.",
+      ""
+    ],
+    [
+      "John: It's awesome! I just signed up for an opening party for the season!",
+      "TTuber! Congratulations to the new team.",
+      "Tim: Which team did you sign up for?",
+      "John: I can't wait to play with them!"
+    ],
+    [
+      "Hard! Have a good trip!",
+      "\"Herb: Let me know d any further recommendations. Have fun!"
+    ],
+    [
+      "Betty: Wow, that agency looks great!"
+    ],
+    [
+      "Deborah: It's been very difficult our own death it's all been a shock to me.",
+      "Deborah: I try to spend my depression on myself to spend time with my family and remembers.",
+      "Deborah: These are my days to feel like I'm living life to the fullest.",
+      "I'm sorry to hear about your dad, Deb."
+    ],
+    [
+      "Yeah? Hasn't you already seen the special fantasy that's about memory and the issues?",
+      ""
+    ],
+    [
+      "John: They. Repaired the training, made it easier and more convenient for the students to be able to do it.",
+      "Maria: Wow! juju, it really did give good to schools and the students!"
+    ],
+    [
+      "Olivia: We've got the party busy too, so I've been able to see the hike.",
+      "■",
+      "and"
+    ],
+    [
+      "John: I want to ask you, what does it motivate you?",
+      "John: Hey! Video games give me a lot of fun, and they make me eager!",
+      "John: Cool! I'm also a lot of video games fan.",
+      "John: It helps me relax after a long day."
+    ],
+    [
+      "Tina: I am, I like, playing at dance competitions and at some of the competitive dances. My own experience is that my first-time was at the state level in the state.",
+      "Lily: It was an awesome feeling of accomplishment!",
+      "Jon: Whoa! It's a great thing to win!"
+    ],
+    [
+      "John: It's awesome! I love it when people are passionate about their work.",
+      "John: What kind of collaborations are you doing with the fan project?",
+      "John: I like talking about my skating collections."
+    ],
+    [
+      "Nate: You got any new plans for it?"
+    ],
+    [
+      "Audrey: I got my cute little tags and a new one for me. They're so cute!",
+      "Oh, you sure you see them wearing the new necklaces?",
+      "-Oh, they see them on the new necklaces, cute?"
+    ],
+    [
+      "Andrew: They can still go on adventures?",
+      "Yeah! They're definitely dog dogs we're exploring all the time.",
+      "Audrey: They like to try new trails and new grounds.",
+      "Audrey: We're going on adventures together a lot."
+    ],
+    [
+      "J: It's the foundation for progress and opportunity."
+    ],
+    [
+      "Audrey: Have a good one!",
+      "Hey! Andrew, I have a surprise for you!"
+    ],
+    [
+      "Nancy: Do you have any hobbies that you like?",
+      "Joan: Yes, I do! I also like to read books and enjoy watching movies and exploring the world!",
+      "Nancy: Playing games and watching movies are my favorite hobbies."
+    ],
+    [
+      "I can't wait to hear all about it!",
+      "",
+      "",
+      "2"
+    ],
+    [
+      "Jon: I'm just looking for a decent place for my dancing studio - it's a long walk!",
+      "Jon: I've been looking at different places, and I'd imagine the place would look like that.",
+      "Jon: I actually found a place that is clean and has a lot of sunshine!",
+      "Jon: Yes, I have been to Paris yesterday."
+    ],
+    [
+      "Peter: I've been working on a fan project for a Harry potter project that I'm super excited about!",
+      "?"
+    ],
+    [
+      "Maria: Been on a volunteer at a nursing home and keeping the abilities.",
+      "Maria: Just started doing yoga air, it's great.",
+      "Maria: Did you try any cool exercises on training?"
+    ],
+    [
+      "Where do you go? When do you leave?",
+      ""
+    ],
+    [
+      "Maria: I'm eager to hear about it.",
+      "5",
+      "!"
+    ],
+    [
+      "Wayne: Wow, movies can be very powerful!",
+      "You've got any recommendations for me?",
+      "5"
+    ],
+    [
+      "John: Do you like that idea?",
+      "James: It would be cool!",
+      "2"
+    ],
+    [
+      "Deborah: My mother's house had a pretty room near the window.",
+      "Deborah: I love it she used to sit there every morning and admire the scenery.",
+      "Deborah: I get to sit here sometime, it makes me stay with her."
+    ],
+    [
+      "Yeah! Let's look at some new dance moves.",
+      "I'll have to plan a dance session soon!"
+    ],
+    [
+      "Joseph: Yeah, yeah, I really wish I was getting into local politics.",
+      "John: I love helping the community and making it a better place.",
+      "Wow! wow: John: Wow: John: Wow: John: Wow: John: Wow: John:",
+      "Maria: Are there any specifics you want to try?"
+    ],
+    [
+      "J: Oh, by the way, I just enrolled for a course of programming.",
+      "John: Have you ever been a programmer?",
+      "?"
+    ],
+    [
+      "James: Wow! James: Wow! James: Wow! It is awesome.",
+      "John: Why did you decide to start doing it and make your own game?",
+      "James: I. I always like to enjoy my favorite passions making games.",
+      "James: It's great to create my own ideas and realize my own plans, and it's also really fun for us!"
+    ],
+    [
+      "Maria: It must have been nice to be involved in."
+    ],
+    [
+      "Have you ever been to Japan?",
+      "Kevin: Never been in there before.",
+      "Kevin: I'm excited the impressions and are eager to get a taste of the culture.",
+      "Dave: Wow, Japan sounds really wonderful."
+    ],
+    [
+      "Evan: Yeah. It was very nice, the cold air and the houses being surrounded and a shelter in the mountains that feels like a cave and it's surrounded by a bush.",
+      "Evan: It sounds great!",
+      "AF: It was awesome the clean air and the warm weather and the feeling of being in a cave and the feeling of being outside the city and the feeling of being in the rain.",
+      "- I'm sorry to hear, tom:"
+    ],
+    [
+      "I'm kind of jealous of all the fun outings with them.",
+      "Audrey: Really they do! It's how much they bring joy!"
+    ],
+    [
+      "!"
+    ],
+    [
+      "Tim: Awesome! What have you encountered in the pre-season training?",
+      "Tim: That sounds interesting. How are things going with the new crew?"
+    ],
+    [
+      "I'm: I really like watching classics.",
+      "Yeah. That movie is awesome."
+    ],
+    [
+      "3"
+    ],
+    [
+      "Jon: What kind of dance were you dancing?",
+      "Lisa! Okay! We just did a contemporary thing called \"Developing the Speech\".",
+      "Lisa: It was really touchy and powerful.",
+      "Jon: Wow, that must've sounded great!"
+    ],
+    [
+      "Emily: I'm seeing that I'm doing a lot of research.",
+      "Megan: It's hard on me, but as I take care of myself I can better take care of my parents.",
+      "Melanie: I'm a little busy, but I take care of myself.",
+      "Karen: Being self-sufficient is not easy."
+    ],
+    [
+      "Yeah, it's a great stress buffer.",
+      "",
+      "Very"
+    ],
+    [
+      "BWAY: Very cool. You got guts. What? What?",
+      "! I'll be going on my UC and looking at some career plans, that's exciting!",
+      "Caroline: Wow, what jobs you think? What work?"
+    ],
+    [
+      "John: Yes, my goal is to increase my shooting rate.",
+      "",
+      "5"
+    ],
+    [
+      "Matthew: Ah! I would love to explore them!",
+      "Tim: It certainly is to be added to your list!",
+      "John: To go to those is definitely on my to do list.",
+      "Tim: I sure will add it to your list!"
+    ],
+    [
+      "Anthony: Wonderful crownwalk is weekend trekking in the mountains, it's gorgeous view!",
+      "!",
+      ""
+    ],
+    [
+      "Andrew: Puppy is really takes a lot of work.",
+      "Andrew: Has she settled in well?",
+      "Is she getting along with the other puppies?",
+      "-Ozzy is pecking in great!"
+    ],
+    [
+      "Caroline: I-I'd like to work with counseling and I'd like to be able to talk to people. I'd like to be able to talk to people and I'd like to be able to talk to people and I'd like to talk to people and I'd like",
+      "Evelyn: You would be a great counselor!",
+      "BTW: By the way, check out this."
+    ]
+  ],
+  "metrics": {
+    "id": "test_D2_k5",
+    "split": "test",
+    "depth": 2,
+    "variant": "k5",
+    "chunk": "dp",
+    "tree": "semantic",
+    "trees": 50,
+    "leaves": 200,
+    "pool": 4294,
+    "sentences_mean": 11.9399995803833,
+    "texts": 200,
+    "centered_slot_cos": 0.6105653047561646,
+    "raw_sonar_cos": 0.6950116157531738,
+    "norm_mse": 0.688066303730011,
+    "all_slot_mse": 0.8065279722213745,
+    "pool_top1_acc": 1.0,
+    "pool_top5_acc": 1.0,
+    "slot_count_acc": 0.4749999940395355,
+    "slot_count_mae": 0.6800000071525574,
+    "sonar_rougeL": 0.5055638167156906,
+    "sonar_bleu4": 25.968614956946194,
+    "number_recall": 0.16666666666666666,
+    "number_total": 6,
+    "number_hits": 1,
+    "entity_recall": 0.46904761904761905,
+    "entity_total": 420,
+    "entity_hits": 197,
+    "tau": 0.25,
+    "eta": 0.0,
+    "steps": 5
+  }
+}

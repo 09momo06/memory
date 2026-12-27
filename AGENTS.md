@@ -6,13 +6,13 @@
 
 ---
 
-# 当前主线任务导航（2026-12-24 更新）
+# 当前主线任务导航（2026-12-26 更新）
 
-1. **当前唯一主执行规范**：请直接阅读并严格执行根目录下的 `AGENT_STEP1_1_TREE_DIFF_修复执行书.md`（对 Step 1 初版 `20261223_201857` 的同主题多句切块与冷桥接扩散 `Cold-Bridge DiffAE` 精准修正实验）。
+1. **当前唯一主执行规范**：请直接阅读并严格执行根目录下的 `AGENT_STEP1_2B_FLOW_SCALE_FIX_执行书.md`（Step 1.2b 收官修复版：修正 Stage 2 残差噪声单维尺度 `÷32` Bug 与 `x_1` 参数化条件流匹配精修）。
 2. **新代码与新实验输出位置**：
-   - 新增代码统一写在 `improvements/tree_diff_v1_1/`（可复用 `.cache/models/sonar_hf/` 中已下载的 SONAR 模型，无需重复下载）；
+   - 新增代码统一写在 `improvements/tree_diff_v1_2b/`；
    - 运行产物统一写在新的 `runs/tree_diff/<NEW_RUN_ID>/`；
-   - Python 环境统一使用 `/home/wentr/wtr/dmem/.conda/envs/dmem_dlm/bin/python`；
-   - `data/` 为共享数据集与预计算 `SONAR` 向量资产（只读复用）。
+   - **直接只读复用** `runs/tree_diff/20261224_230542/` 中已验证完毕的 `pca.pt`、`kl.pt`、`trees/`、`linear.json`、Stage 1 最优潜树 `checkpoints/best_haar_tree.pt` 及确定性精修基线 `checkpoints/det12.pt`（无需重跑 Stage 1 或 `det12`！仅重训修正尺度后的 `flow12` 与 `flow6` 并完成评测）；
+   - Python 环境统一使用 `/home/wentr/wtr/dmem/.conda/envs/dmem_dlm/bin/python`。
 3. **历史归档与前序阶段保护**：
-   - `archive_20261215/`、`improvements/dlm_tree_v1/`、`runs/dlm_tree/`、`improvements/tree_diff_v1/` 以及前序诊断结果 `runs/tree_diff/20261223_201857/` 均为只读备查资产，**不要修改、覆盖或删除其中的文件**。
+   - `data/`、`archive_20261215/`、`improvements/dlm_tree_v1/`、`improvements/tree_diff_v1/`、`improvements/tree_diff_v1_1/`、`improvements/tree_diff_v1_2/` 及所有既有 `runs/` 子目录（含 `20261224_230542`）均为只读保护资产，**不要修改、覆盖或删除其中的文件**。

@@ -1,0 +1,13 @@
+{
+  "required": "best_score > step0_score + 0.04",
+  "passed": false,
+  "gain": 0.033446987469991085,
+  "selected_step": 22500,
+  "updates": 25000,
+  "stage2_updates": 0,
+  "planned_params": {
+    "flow12": 371065344,
+    "flow6": 190139904,
+    "det12": 371065344
+  }
+}

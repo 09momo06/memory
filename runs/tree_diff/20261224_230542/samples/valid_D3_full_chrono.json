@@ -1,0 +1,2376 @@
+{
+  "ids": [
+    56,
+    88,
+    32,
+    15,
+    122,
+    176,
+    37,
+    62,
+    52,
+    197,
+    171,
+    77,
+    12,
+    11,
+    198,
+    117,
+    127,
+    136,
+    83,
+    72,
+    64,
+    98,
+    133,
+    76,
+    109,
+    129,
+    46,
+    73,
+    177,
+    2,
+    53,
+    134,
+    103,
+    18,
+    179,
+    7,
+    70,
+    178,
+    60,
+    141,
+    107,
+    59,
+    144,
+    34,
+    184,
+    102,
+    95,
+    132,
+    130,
+    85,
+    99,
+    190,
+    71,
+    91,
+    149,
+    36,
+    41,
+    137,
+    188,
+    96,
+    78,
+    14,
+    167,
+    183,
+    90,
+    194,
+    114,
+    175,
+    113,
+    8,
+    118,
+    164,
+    172,
+    106,
+    160,
+    152,
+    135,
+    10,
+    49,
+    100,
+    57,
+    143,
+    23,
+    17,
+    140,
+    126,
+    174,
+    81,
+    111,
+    58,
+    128,
+    24,
+    192,
+    61,
+    142,
+    33,
+    182,
+    123,
+    27,
+    119,
+    87,
+    146,
+    50,
+    159,
+    65,
+    94,
+    147,
+    155,
+    93,
+    156,
+    170,
+    150,
+    20,
+    97,
+    0,
+    9,
+    157,
+    108,
+    148,
+    31,
+    45,
+    1,
+    180,
+    161,
+    199,
+    4,
+    40,
+    196,
+    43,
+    124,
+    162,
+    28,
+    54,
+    191,
+    138,
+    163,
+    154,
+    69,
+    35,
+    25,
+    169,
+    38,
+    181,
+    75,
+    165,
+    158,
+    3,
+    21,
+    79,
+    22,
+    16,
+    153,
+    189,
+    193,
+    82,
+    195,
+    19,
+    151,
+    67,
+    47,
+    115,
+    121,
+    29,
+    89,
+    74,
+    101,
+    104,
+    55,
+    112,
+    63,
+    186,
+    39,
+    80,
+    42,
+    187,
+    51,
+    66,
+    131,
+    145,
+    26,
+    44,
+    125,
+    139,
+    48,
+    185,
+    173,
+    105,
+    120,
+    86,
+    68,
+    168,
+    30,
+    13,
+    166,
+    5,
+    84,
+    92,
+    110,
+    116,
+    6
+  ],
+  "window_starts": [
+    0,
+    8,
+    16,
+    24,
+    32,
+    40,
+    48,
+    56,
+    64,
+    72,
+    80,
+    88,
+    96,
+    104,
+    112,
+    120,
+    128,
+    136,
+    144,
+    152,
+    160,
+    168,
+    176,
+    184,
+    192,
+    200,
+    208,
+    216,
+    224,
+    232,
+    240,
+    248,
+    256,
+    264,
+    272,
+    280,
+    288,
+    296,
+    304,
+    312,
+    320,
+    328,
+    336,
+    344,
+    352,
+    360,
+    368,
+    376,
+    384,
+    392,
+    400,
+    408,
+    416,
+    424,
+    432,
+    440,
+    448,
+    456,
+    464,
+    472,
+    480,
+    488,
+    496,
+    504,
+    512,
+    520,
+    528,
+    536,
+    544,
+    552,
+    560,
+    568,
+    576,
+    584,
+    592,
+    600,
+    608,
+    616,
+    624,
+    632,
+    640,
+    648,
+    656,
+    664,
+    672,
+    680,
+    688,
+    696,
+    704,
+    712,
+    720,
+    728,
+    736,
+    744,
+    752,
+    760,
+    768,
+    776,
+    784,
+    792
+  ],
+  "original_slots": [
+    [
+      "Henry: Colorado Springs is pretty ugly but the scenery just outside the city past Manitou is incredible.",
+      "Paul: Yeah I'd like to explore the area but it's hard focusing on getting ready for my baby.",
+      "Henry: I understand. Where does the rest of your family live.",
+      "Henry: Will they make it for the birth?"
+    ],
+    [
+      "Jack: Great, thank you. Are you from the country or city?",
+      "Mark: I am from florida.",
+      "Mark: I hate the traffic here.",
+      "Jack: I bet. I am from the country."
+    ],
+    [
+      "Katherine: My father worked at a radio station and proposed to her at a time he knew she would be listening, and asked her to call in to respond."
+    ],
+    [
+      "Katherine: That's not a bad idea.",
+      "Katherine: I know she would prefer something simple, probably, but her best friend probably knows better than I do!",
+      "Katherine: I don't make a lot of money as a lifeguard, but cost really isn't a problem for me."
+    ],
+    [
+      "Melissa: Ll, came up with it while singing in the shower",
+      "Carol: Oh a musician too, huh?",
+      "Melissa: Yees, I was told it was because I have bright red hair lol"
+    ],
+    [
+      "Evelyn: People are mostly ok.",
+      "Evelyn: A few minor injuries but everyone got out in time, no broken bones or, god forbid, deaths.",
+      "Evelyn: I might try to get out of this line of work soon, these kind of incidents just keep happening"
+    ],
+    [
+      "Angela: Brianna for a girl and Greyson if it's a boy."
+    ],
+    [
+      "Scott: I'm good and how are you?"
+    ],
+    [
+      "Henry: That would be difficult."
+    ],
+    [
+      "Evelyn: I think it depends on the subject.",
+      "Evelyn: I think some subjects are easier with a group and some are easier on my own.",
+      "Evelyn: Do you have time for any other activities besides school and work right now?"
+    ],
+    [
+      "Katherine: First year, I just moved here with my best friend for school too.",
+      "Evelyn: Its great to have friends."
+    ],
+    [
+      "Patrick: They are wonderful, thanks for asking.",
+      "Patrick: They are so helpful and take great care of me.",
+      "Ryan: do they enjoy gardening as well?",
+      "Patrick: They sure do! They taught me everything I know!"
+    ],
+    [
+      "Angela: Woooooo! That is extremely exciting."
+    ],
+    [
+      "Katherine: Well you've clearly paid plenty of attention! Lucky lady, lol.",
+      "Angela: Yup and looking forward to our little one to be a lucky father to as well.",
+      "Katherine: I'm going to start shopping for a ring next week."
+    ],
+    [
+      "Katherine: You mean like sleeping and eating? Barely.",
+      "Katherine: Anything else just feels like more work!",
+      "Katherine: I don't even keep house very well right now.",
+      "Katherine: Hopefully there will be time to clean after the semester ends."
+    ],
+    [
+      "Melissa: Hey! Its going good.",
+      "Melissa: Nothing much plotting to take over the world lol you?"
+    ],
+    [
+      "Carol: Hiking for me is like a meditation, a time for reflection and being able to take in nature."
+    ],
+    [
+      "Melissa: I think it might be cool while we are hiking around to learn how the place came about.",
+      "Melissa: I do know that scientist are always studying the Galapagos Islands.",
+      "Carol: Perhaps learning about the histories of world is a good start to your plan for world domination.",
+      "Carol: I wonder what makes the Galapagos Islands so alluring for scientists...I guess we can travel and find out!"
+    ],
+    [
+      "Patrick: If I can drive.",
+      "Patrick: I might prefer to have my sisters watch her and take a flight."
+    ],
+    [
+      "Patrick: I do not. I reside with my sisters and they help provide my needs.",
+      "Ryan: That's nice. What do you do for fun?",
+      "Patrick: I love watching movies and cleaning my house.",
+      "Ryan: Packing the suv and staying at our place in the mountains is fun for me."
+    ],
+    [
+      "Kathleen: Nothing, I play. It does get old at times.",
+      "Kathleen: I would rather read.",
+      "Scott: What do you like to read?",
+      "Kathleen: Currently, I've an interest in chinese history."
+    ],
+    [
+      "Jack: That sounds fun! I'll give it a listen."
+    ],
+    [
+      "Carol: That's great to hear, I know hiking is not your favorite, but I would love to do a little backpacking and hiking before we take the helicopter!",
+      "Carol: Sure you're down for that?",
+      "Melissa: Do I need to work out or condition before we go?",
+      "Carol: That would probably be best; practicing cardio would help us hike faster!"
+    ],
+    [
+      "Ryan: no that is true. how are your sisters?"
+    ],
+    [
+      "Jack: Anyways, I was doing my beads the other day and found an episode of the Maron podcast with one of my favorite authors so I figured I'd listen while I worked.",
+      "Jack: Such an interesting new media!",
+      "Jack: I like the long conversations they get to have.",
+      "Mark: I honestly prefer the shorter podcasts that last no more than like 10 to 15 minutes and have crazy things on them."
+    ],
+    [
+      "Carol: I will! I'm going with a travel group, but no one I know.",
+      "Carol: I thought it would be a nice way to meet people.",
+      "Melissa: Yeah that does sound like a good way to meet people.",
+      "Melissa: Have you ever done a group trip like that before?"
+    ],
+    [
+      "Paul: Hi there! I'm an army wife.",
+      "Paul: What do you do for a living?",
+      "Henry: Hello, I want to be a farm vet when I'm finished with high school.",
+      "Paul: I live out in the country."
+    ],
+    [
+      "Patrick: I did alot of gardening and reading.",
+      "Ryan: that's great! i haven't been able to get out in the garden as much as i'd like to lately.",
+      "Patrick: I noticed Jacksonville has been getting a lot of rain, so I can see why that would keep you out of the garden."
+    ],
+    [
+      "Katherine: I'm so sorry to hear that, but I'm glad everyone is mostly okay.",
+      "Katherine: Have you thought about going back to school?",
+      "Katherine: It's tough to work and to go to school, but I hope it will be very rewarding."
+    ],
+    [
+      "Katherine: What are your hobbies? I do karate.",
+      "Angela: I read baby books because we got one in the oven.",
+      "Katherine: Congratulations! I'm in a relationship, but no kids yet.",
+      "Angela: Lucky, I feel more stressed since I can't drink away the nerves!"
+    ],
+    [
+      "Henry: Have you named the baby yet?",
+      "Paul: We found out the sex of the baby!",
+      "Henry: That's great! Are you going to tell me?",
+      "Paul: Yes, it's going to be a baby boy."
+    ],
+    [
+      "Carol: No matter the speed hiking calms me though.",
+      "Carol: Where else have you wanted to travel?",
+      "Carol: For me, definitely the Galapagos Islands!",
+      "Melissa: I heard that the Galapagos is the least touch by man place on earth."
+    ],
+    [
+      "Mark: I can only imagine the pain you experience.",
+      "Mark: Yes, I give myself the insulin shots, which has taken a lot of practice to do correctly and without any pain.",
+      "Jack: My fibromyalgia started acting up today.",
+      "Mark: Oh no, that is horrible."
+    ],
+    [
+      "Angela: Yeah, that's the tough part.",
+      "Angela: Maybe something simple for that too?"
+    ],
+    [
+      "Katherine: That's a good idea too, I hadn't thought about it but a change of industries might just be right for you.",
+      "Katherine: I don't have a lot of free time between my job and schooling, but it's going well, thank you.",
+      "Katherine: It's frustrating to not have much time to do the things I would like to do anymore."
+    ],
+    [
+      "Katherine: A few years now.",
+      "Katherine: Which seems like a long time but I'm still only a beginner!",
+      "Katherine: I sure wish I knew a thing or two about cars.",
+      "Katherine: Would be real handy."
+    ],
+    [
+      "Ryan: Do you have pets?"
+    ],
+    [
+      "Evelyn: Yeah, it's just been so long that I'm not sure it'd work for me.",
+      "Evelyn: I'll think about it for sure.",
+      "Evelyn: But I might end up doing a similar job that has less hazards, maybe construction or outdoor work.",
+      "Evelyn: How's school going for you?"
+    ],
+    [
+      "Paul: Any day now. I have my bags packed for the hospital!",
+      "Paul: I'm really scared but ready to meet my boy."
+    ],
+    [
+      "Thomas: That is so cool.",
+      "Thomas: Have you seen lions?",
+      "Joseph: Tons of them. They are my favorite animal.",
+      "Thomas: Nice! Do you like your job?"
+    ],
+    [
+      "Jack: That makes sense. Well I could get a prescription for something stronger but I don't want to become dependent on any prescription pain killers.",
+      "Jack: I've seen too many horror stories.",
+      "Mark: Oh yeah. That is true.",
+      "Mark: Maybe you could just get one for when it gets really bad and only use Ibuprofen when it is just kind of bad?"
+    ],
+    [
+      "Henry: I have lost the last game, but it was close game.",
+      "Henry: I don't feel bad about it. I had fun.",
+      "Henry: And you, when the baby is due ?"
+    ],
+    [
+      "Joseph: I am not that scary.",
+      "Joseph: I love country music!",
+      "Joseph: Keith urban is my man!",
+      "Thomas: I just know of it. He scares me."
+    ],
+    [
+      "Katherine: How many more weeks until your wife gives birth?",
+      "Katherine: Do you have the nursery ready?",
+      "Angela: She's due any day now.",
+      "Angela: The nursery is not quite ready but it's fine cause they baby will be with us for a few months in a bassinet."
+    ],
+    [
+      "Katherine: I guess you just have to pick yourself up and move on in that scenario."
+    ],
+    [
+      "Mark: That's good that it's under control."
+    ],
+    [
+      "Mark: Wow, you have quite an extended family over there.",
+      "Mark: It will be nice to visit the place where you grew up, I bet.",
+      "Mark: I have an old friend who lives in Tennessee, and we plan to share a 2-bedroom apartment there.",
+      "Jack: It's always so nice to visit. That sounds good!"
+    ],
+    [
+      "Carol: My parents surprised me with a ticket to a helicopter view of Machu Picchu this Summer!",
+      "Carol: I know you love traveling and are my close friend so, want to come along?",
+      "Melissa: I would! Machu Picchu is a bucket list kind of hike.",
+      "Melissa: Do you think I could make it?"
+    ],
+    [
+      "Carol: No, this is the first time!",
+      "Carol: Besides, local meetup groups, I tend to do things alone or with close friends.",
+      "Carol: It's definitely out of my comfort zone!",
+      "Carol: Do you have any advice?"
+    ],
+    [
+      "Helen: Awesome. I wish my mom was still alive.",
+      "Cynthia: My husband is old, 20 years older than myself.",
+      "Helen: Wow. I am not married.",
+      "Helen: It was just my mom and I until she died."
+    ],
+    [
+      "Jack: What kind of sweets do you enjoy?",
+      "Jack: Do you have to be careful with your sugar intake as you are diabetic?",
+      "Mark: I love chocolate chip cookies, Flipz pretzels, gummy bears, chocolate cake, and really anything sweet.",
+      "Mark: I do have to watch what I eat, or my blood sugar could spike and I would go into diabetic shock."
+    ],
+    [
+      "Katherine: Wow, that sounds like a pretty lucrative field to get into.",
+      "Katherine: Will your work experience at the mine help you with it?",
+      "Evelyn: Yes, it most definitely will.",
+      "Evelyn: Especially when it comes to knowing the schematics and machinery that we use in the mine."
+    ],
+    [
+      "Patrick: I've a dog. Do you have any?",
+      "Ryan: I love dogs! I've two labradors and a chihuahua.",
+      "Patrick: Awesome. I have a pitbull.",
+      "Ryan: Do you have any kids?"
+    ],
+    [
+      "Jack: Indeed. Where are you from?"
+    ],
+    [
+      "Joseph: That's great. By the way, what's your favorite One Direction song?",
+      "Thomas: Not this week because I was grounded!",
+      "Joseph: Oh no! Why were you grounded?"
+    ],
+    [
+      "Katherine: Do you have any names picked out for the baby yet?"
+    ],
+    [
+      "Angela: No preference for either of us.",
+      "Angela: We just want a healthy baby.",
+      "Angela: So when is your girlfriends birthday party?",
+      "Angela: Are you nervous about popping the question?"
+    ],
+    [
+      "Joseph: Hello friend! Do you like surfing?",
+      "Joseph: Cause I sure do!"
+    ],
+    [
+      "Evelyn: Not from my company, I'll have to file for unemployment benefits.",
+      "Evelyn: I'm going to take this time to look into school as well.",
+      "Katherine: Ouch, I guess you can take this as the sign you needed to get a new job though.",
+      "Katherine: Any ideas what you want to study?"
+    ],
+    [
+      "Jack: It's always good to move in with someone you like rather than a stranger."
+    ],
+    [
+      "Patrick: It's a bonding hobby that we all share."
+    ],
+    [
+      "Angela: I had it easy.",
+      "Angela: My wife basically told me what to get.",
+      "Angela: Maybe you can ask one of her friends if she's brought it up?"
+    ],
+    [
+      "Thomas: I tried tennis once in the off season and didn't like it.",
+      "Joseph: That's cool your mom has been playing for along time.",
+      "Joseph: Im not much of a tennis player myself.",
+      "Thomas: Yeah, she been in tournaments and won."
+    ],
+    [
+      "Katherine: Obviously, bar work isn't nearly as stressful as your job, but you do occasionally run into some very rude customers.",
+      "Katherine: On the whole, I really can't wait to get stuck into my nursing and get out of the bar.",
+      "Evelyn: Makes sense, I was a waiter a long time ago and even though some customers were perfectly polite, it was always the rude interactions that stuck with me",
+      "Katherine: Exactly! You can spend your whole shift with the nicest customers, but one person can ruin your entire workday."
+    ],
+    [
+      "Mark: That is nice. I love reading and listening to podcasts. You?",
+      "Jack: Reading is a love of mine too!",
+      "Jack: I also write my own patterns and do beadwork",
+      "Mark: Very cool! Sounds like fun and relaxing."
+    ],
+    [
+      "Katherine: I'd like it better if I didn't have to work, too.",
+      "Katherine: Would much rather focus on school. How about you?",
+      "Katherine: Will you work while taking classes?"
+    ],
+    [
+      "Mark: I have a dexcom and it keeps up with what I need it to."
+    ],
+    [
+      "Katherine: Why do you not like mining?",
+      "Evelyn: Today, a wall almost collapsed on me and my crew.",
+      "Evelyn: The danger is one of the reasons I really don't like the mining field.",
+      "Katherine: Wow, I've never had anything like that happen to me at my bar. Is everyone okay?"
+    ],
+    [
+      "Jack: Looked like a real hastle with all the finger pricking.",
+      "Jack: She had a seizure at my 7th birthday party, it was really scary.",
+      "Mark: Oh I bet that was.",
+      "Mark: I don't have to prick my finger."
+    ],
+    [
+      "Angela: Learning the basics with anything is your starting point.",
+      "Angela: Like air filter changes, rotae/change a tire or oil changes.",
+      "Angela: They are simple enough to get your confidence built up."
+    ],
+    [
+      "Carol: Haha just plotting my next adventure.",
+      "Melissa: Awesome! What type of adventures are you into?",
+      "Carol: Any adventure that takes me away from my parents house.",
+      "Carol: I live for traveling."
+    ],
+    [
+      "Thomas: Yes, I feel bad the other kid was hurt.",
+      "Thomas: He broke his leg riding his bike.",
+      "Thomas: I'm glad he didn't get hurt on the field that would have been bad.",
+      "Joseph: How is your brother doing?"
+    ],
+    [
+      "Evelyn: I hope you look after each other that's very important",
+      "Katherine: So true! So what do you do for a living?",
+      "Evelyn: I'm in mining but I hate it.",
+      "Evelyn: What is your field of interest"
+    ],
+    [
+      "Jack: How has the apartment hunt been going?",
+      "Mark: I have not really been working on finding a place yet, I have to wait until my friend is ready to go look since I am not close enough to go places personally.",
+      "Mark: She will video chat when we start looking so I can see the places with her.",
+      "Mark: Is there nothing other than Ibuprofen that can help you?"
+    ],
+    [
+      "Thomas: Is it hard to pick up?"
+    ],
+    [
+      "Thomas: I'll be free over the weekend!",
+      "Joseph: I performed in 4 circus shows over the weekend!",
+      "Thomas: Awesome! How did they go?",
+      "Joseph: It went very well."
+    ],
+    [
+      "Melissa: I would like to learn the history of Machu Picchu also.",
+      "Carol: Oh wow, that's so interesting!",
+      "Carol: I too would love to learn the histories of these places.",
+      "Carol: I know you're quite the intellectual, so I'm sure you're more into that than I am."
+    ],
+    [
+      "Katherine: Aren't you the romantic?!",
+      "Katherine: You're full of ideas.",
+      "Katherine: You should be a proposal planner, haha.",
+      "Angela: Haha yeah my wife has had me watch the Proposal, wedding planner and what ever other wedding movie out there."
+    ],
+    [
+      "Paul: I'd love to try that!"
+    ],
+    [
+      "Jack: Oh no ! Has that happened before!",
+      "Jack: Sweets are so delicious it would be hard to cut them out of your diet completely.",
+      "Mark: It hasn't happened in many years, thankfully.",
+      "Mark: Is your fibromyalgia under control?"
+    ],
+    [
+      "Paul: In the country like me.",
+      "Paul: Yes, they'll be there.",
+      "Paul: I like the country.",
+      "Henry: The country where? Like Kansas, Virginia, Tennessee?"
+    ],
+    [
+      "Thomas: My fave is one direction."
+    ],
+    [
+      "Katherine: I'm delighted everyone agreed to go along."
+    ],
+    [
+      "Katherine: Her birthday is in a few months, and I was thinking of having a surprise party with all her friends and family there.",
+      "Katherine: I figured that could be a good night to do it, but I still haven't decided on HOW I'm going to do it."
+    ],
+    [
+      "Thomas: No my mom isn't around much.",
+      "Thomas: She plays tennis for money.",
+      "Joseph: Same with my mother.",
+      "Joseph: With her teaching, and me traveling with the circus."
+    ],
+    [
+      "Melissa: I've never been there, I don't like hiking that much because it takes too long.",
+      "Melissa: I much prefer taking a car or a helicopter.",
+      "Carol: Wow, that sounds amazing!",
+      "Carol: I haven't traveled by helicopter before, but I do love a road trip."
+    ],
+    [
+      "Katherine: Of course, it is like a live sociology class too.",
+      "Evelyn: Absolutely!! The subjects are already prepped with truth serum",
+      "Katherine: I definitely agree! Good perspective."
+    ],
+    [
+      "Ryan: I hear ya on that one.",
+      "Ryan: It has its pros and cons to it.",
+      "Ryan: Would you be interested in coming with us to the mountains for a vacation?"
+    ],
+    [
+      "Jack: Oh I've seen them on YouTube! they are great!",
+      "Jack: I guess I don't really think about the pain too much, the flare ups don't usually last too long.",
+      "Jack: It's just something to occupy the mind.",
+      "Mark: That is good. Yeah they are great."
+    ],
+    [
+      "Paul: How is school going?",
+      "Paul: Have you played in any games lately?"
+    ],
+    [
+      "Carol: Well, I won't ask you to come along since I don't think you'd like it, LOL:)",
+      "Melissa: Be sure to let me see your travel pictures when you get back though!",
+      "Melissa: Are you travelling with friends or alone?"
+    ],
+    [
+      "Angela: Oh that's so nice.",
+      "Angela: Based on what you've told me about her it sounds like she'll love it.",
+      "Angela: And yeah i think the party will make things so much more special.",
+      "Angela: I forgot to ask earlier where you're planning on having the party?"
+    ],
+    [
+      "Katherine: Hopefully just a year more!",
+      "Katherine: How long would your master's take?"
+    ],
+    [
+      "Kathleen: I just came in from walking alfred."
+    ],
+    [
+      "Thomas: I want to be a football player.",
+      "Joseph: I love it! There'sn'thing better than listening to country music with my clown bros",
+      "Thomas: Oh. I'm scared of clowns.",
+      "Thomas: Do you like music?"
+    ],
+    [
+      "Angela: Oh that's a good one.",
+      "Angela: I wish I had spent a little more time thinking and came up with something like that or your plan.",
+      "Angela: Exciting about kids though!",
+      "Angela: And I'm sure it will, you guys sound like a really good match!"
+    ],
+    [
+      "Evelyn: How do you like working at the bar? Any crazy customers?",
+      "Katherine: Yeah, definitely! I'll look into clubs around here."
+    ],
+    [
+      "Carol: I am in the midst of planning my next big trip and I'm so excited!"
+    ],
+    [
+      "Katherine: I haven't thought through where I will stay yet.",
+      "Katherine: I figure I should wait until I can discuss it with her.",
+      "Katherine: How did you propose to your wife?"
+    ],
+    [
+      "Melissa: I totally understand, I am the same way."
+    ],
+    [
+      "Cynthia: Red wine is my favorite especially.",
+      "Helen: Do you like to cook? Mom taught me.",
+      "Cynthia: I do, meatloaf is my favorite, what is yours?"
+    ],
+    [
+      "Joseph: Anything cool happen at school this week?",
+      "Thomas: School play! It's going to be so much fun."
+    ],
+    [
+      "Paul: I am pregnant right now though so maybe later!",
+      "Henry: Oh yes, don't do anything to endanger the baby!",
+      "Paul: Yeah it is my first.",
+      "Paul: I am very excited for the baby to get here!"
+    ],
+    [
+      "Thomas: That sounds good! Have you been out surfing lately?",
+      "Joseph: I'm going this weekend!",
+      "Joseph: I'm not sure if you would be allowed, but you are more than welcome to come!",
+      "Thomas: I have always wanted to try to surf!"
+    ],
+    [
+      "Scott: That does sound nice I love sesame chicken",
+      "Kathleen: That sounds nice. Do you make your own?"
+    ],
+    [
+      "Jack: I am going back to see family in Virginia during the holidays.",
+      "Mark: Which of your family members live in Virginia?",
+      "Jack: My parents as well as much of my Mum's family so aunts and uncles and some cousins.",
+      "Jack: How come you are moving to Tennessee?"
+    ],
+    [
+      "Joseph: That's awesome! Did you play any football this week?",
+      "Thomas: No, but some practice games this coming weekend. How are you?",
+      "Joseph: I'm good, I went surfing this weekend!",
+      "Joseph: Are you excited for your practice game?"
+    ],
+    [
+      "Joseph: Not for a few more weeks.",
+      "Joseph: Are you still grounded?",
+      "Thomas: I am still grounded but I won't be this weekend so I can play in my football game.",
+      "Joseph: I'm glad to hear that!"
+    ],
+    [
+      "Mark: I love virginia. I'm diabetic but love sweets. You?",
+      "Jack: I suffer from fibromyalgia.",
+      "Jack: It is going to be a bit tougher here due to the cold.",
+      "Mark: Oh I am sorry to hear that. Feel better."
+    ],
+    [
+      "Joseph: Maybe you can come with me this weekend."
+    ],
+    [
+      "Evelyn: What is the focus of your studies?",
+      "Katherine: Are you in school too?",
+      "Evelyn: No. I finished in 1995.",
+      "Evelyn: What year are in?"
+    ],
+    [
+      "Thomas: My brother and I were playing inside and I knocked over a glass.",
+      "Thomas: I felt bad about it.",
+      "Joseph: That's horrible. I don't have glasses in my house, only mugs for my coffee.",
+      "Joseph: How long are you grounded for?"
+    ],
+    [
+      "Angela: That's perfect then. Do a one knee simple proposal. She'll love it.",
+      "Angela: Will you two try to get married quickly or will there be a long planning period?"
+    ],
+    [
+      "Jack: What is your favorite podcast?",
+      "Jack: I want to get into listening to them but I would need some recommendations as there are just so many to choose from.",
+      "Mark: I really like comedian Marc Maron's podcast, which is called the \"WTF? Podcast\".",
+      "Mark: He interviews A-list celebrities and has an informal, casual interviewing style."
+    ],
+    [
+      "Angela: Goood, been sober for over a year now. You?",
+      "Katherine: Congratulations on the sobriety! I'm good."
+    ],
+    [
+      "Katherine: Makes sense. Guess it's all about making the time and effort, right?",
+      "Katherine: I should try it sometime.",
+      "Angela: You should but focus on how you will propose to your partner.",
+      "Angela: Maybe during a drive in horry flic and have it stop and focus on you two."
+    ],
+    [
+      "Joseph: I'm going to this new Italian restaurant, they have the best spaghetti.",
+      "Joseph: They serve coffee too which is a must for me!",
+      "Thomas: I would love to, spaghetti is one of my favorite meals!",
+      "Thomas: I have never had coffee before, my parents won't let me try it."
+    ],
+    [
+      "Jack: Maybe. I think I've just got that old farmer mentality of grit your teeth and bare it from my folks."
+    ],
+    [
+      "Thomas: Surfing sounds good cool.",
+      "Thomas: I wish I can do that.",
+      "Thomas: Yes I am very excited!",
+      "Thomas: It's going to be fun."
+    ],
+    [
+      "Katherine: Yes, a few times.",
+      "Katherine: We both definitely want some.",
+      "Katherine: I really hope my marriage goes well.",
+      "Katherine: My parents were high school sweethearts and so were my grandparents on my father's side."
+    ],
+    [
+      "Angela: You would know her better than anyone else.",
+      "Angela: Some people like big grand proposals and some like quiet intimate ones.",
+      "Angela: It sounds like it'll be super fun though."
+    ],
+    [
+      "Katherine: What is your job?",
+      "Angela: I own mark's mechanic and more, ever heard of it?",
+      "Katherine: No, I haven't. I'm a beach lifeguard, so I don't know about mechanics.",
+      "Angela: I inherited the shop from my dad who was a big drinker too.."
+    ],
+    [
+      "Evelyn: That completely makes sense, it must be pretty stressful.",
+      "Evelyn: Are you in any clubs, maybe a band or choir?",
+      "Katherine: Oh, I wish, that sounds like a lot of fun.",
+      "Katherine: I'm a little shy and only recently moved to town for school, so I'm not involved in any activities at the moment."
+    ],
+    [
+      "Joseph: What position do you play on the football team?",
+      "Thomas: I am the quarterback.",
+      "Thomas: I was just moved to started as the other quarterback was hurt last week.",
+      "Joseph: How Long have you been playing football?"
+    ],
+    [
+      "Evelyn: Aw, hopefully. That will be a nice break.",
+      "Evelyn: What do you like to do when you have free time?"
+    ],
+    [
+      "Angela: No I just fix them and sometimes give them paint jobs."
+    ],
+    [
+      "Katherine: You'll know the gender soon enough.",
+      "Katherine: Are you hoping to have a particular gender, or will either one be equally fine for you?",
+      "Katherine: What about your wife?",
+      "Katherine: Does she have a preference?"
+    ],
+    [
+      "Katherine: A lot of people want to study together, but I'm not actually into that.",
+      "Katherine: I need to be able to focus if I have any hope of remembering anything!",
+      "Katherine: I take it you like studying in groups?"
+    ],
+    [
+      "Angela: Is anyone else in on the proposal or are you doing the whole thing by yourself?",
+      "Katherine: It is actually going to be a mob proposal.",
+      "Katherine: I have all my fellow lifeguards in on the proposal.",
+      "Katherine: At my cue, we are all going to go down on one knee, and then I'll present her with the ring."
+    ],
+    [
+      "Melissa: Where are you planning to go?",
+      "Carol: I have always wanted to go to Machu Picchu and the Galapagos Islands!",
+      "Carol: I found this trip where you can go to both over a period of 10 days.",
+      "Carol: I am so excited!!"
+    ],
+    [
+      "Thomas: I've been playing since I was like 4.",
+      "Thomas: I know that isn't that long.",
+      "Thomas: But it seems like forever being only 7.",
+      "Thomas: I hope to get in the NFL some day."
+    ],
+    [
+      "Angela: Oh I certainly do as good a job as you will.",
+      "Angela: We had just finished high school and it was a big kegger actually.",
+      "Angela: I'm surprised she said yes.",
+      "Angela: I never hear the end of it haha"
+    ],
+    [
+      "Henry: Great news! I'm still in high school so I'm not thinking about kids at all and as of now I'm not that interested.",
+      "Henry: What if your new son wants a dog one day?",
+      "Paul: I don't have dogs but maybe I will get one one day.",
+      "Paul: First things first though, gotta prepare for the kids!"
+    ],
+    [
+      "Katherine: That's good. I wish I could say that same about nursing, my experience working at the bar hasn't helped my studies at all, hahaha.",
+      "Evelyn: Are you sure, taking care of patients and customers! lol",
+      "Katherine: I guess you can say that, though if my nursing patients end up being like my bar customers I think I might be getting into the wrong field!",
+      "Evelyn: How much longer until you finish nursing school?"
+    ],
+    [
+      "Thomas: Hi. I do not know.",
+      "Thomas: I am only 7.",
+      "Thomas: I like spaghetti and meatballs.",
+      "Joseph: Only 7!? How cool!"
+    ],
+    [
+      "Joseph: The NFL would be amazing!",
+      "Joseph: You can do it!",
+      "Joseph: Are you excited about being moved to starter?"
+    ],
+    [
+      "Thomas: Do you have more shows coming up?"
+    ],
+    [
+      "Ryan: Fishing and camping are my hobbies.",
+      "Ryan: I am happiest in the mountains.",
+      "Patrick: Interesting. I like to read and garden.",
+      "Ryan: My three kids and I like to garden also."
+    ],
+    [
+      "Katherine: Are you feeling any second thoughts or regrets about deciding to have a baby at this point in your life?",
+      "Angela: No, I'm excited. I know babies and kids in general are tough but we've wanted this for a while now and I'm a year sober so I feel more confident about being able to maintain sobriety with a new baby.",
+      "Katherine: I wish you the best success possible with continuing to be sober, for your sake, as well as the sake of your family.",
+      "Katherine: I'm sure you can continue your sobriety."
+    ],
+    [
+      "Katherine: It will be at her place, because what better place to be surprised than at your own home.",
+      "Katherine: She doesn't like attention, but this is somewhat expected attention she would have got anyways on her birthday.",
+      "Katherine: This is the first surprise birthday party I will have been too.",
+      "Katherine: Have you ever been to one"
+    ],
+    [
+      "Evelyn: Hello I love music.",
+      "Evelyn: Are you familiar with tom petty?",
+      "Katherine: Hi! I do but I rarely have time to listen in between school and work."
+    ],
+    [
+      "Angela: I'm getting so impatient waiting to find out what the sex is.lol"
+    ],
+    [
+      "Evelyn: That makes sense. It could be a good way to meet new people!",
+      "Evelyn: Since they'd share at least one of your interests.",
+      "Evelyn: But I get that time management is super hard on top of a job."
+    ],
+    [
+      "Patrick: I don't think they would all fit ina sedan."
+    ],
+    [
+      "Thomas: He is doing well.",
+      "Thomas: He just had his 5th birthday and has decide he wants to start playing tennis like our mom."
+    ],
+    [
+      "Thomas: Is the new restaurant nearby?",
+      "Joseph: Yes it is close.",
+      "Joseph: We won't be out too long, and you can order something besides the coffee to drink haha"
+    ],
+    [
+      "Katherine: What kind of movies do you like?",
+      "Katherine: I love horror movies.",
+      "Angela: Anything involving speed cars is my thing.",
+      "Katherine: Do you race cars?"
+    ],
+    [
+      "Katherine: I don't want to rush it.",
+      "Katherine: We've only been together 3 years still, and I figure there is still a lot we are learning about each other.",
+      "Katherine: I think an engagement would be a good test of our relationship, and might even bring us even closer together planning a wedding!",
+      "Katherine: I am confident that she will say yes."
+    ],
+    [
+      "Ryan: nice! my family do not enjoy it at all. it's a peaceful getaway for me.",
+      "Patrick: Have you gotten your kids into gardening yet?",
+      "Ryan: Yes I have started with them, they seem to find it enjoyable from what I can tell.",
+      "Patrick: It can be hard to get kids out in nature when there are so many technology devices they prefer to be entertained by."
+    ],
+    [
+      "Katherine: I am really excited, I think I came up with the perfect way to propose to my girlfriend!",
+      "Angela: Oh my god! This is so exciting, well done! What's the plan???",
+      "Katherine: I arranged for everyone to sing a birthday song to her about halfway through the party, and after the end of the song, I will drop to one knee and say, \"And will you marry me now?",
+      "Katherine: I foresee this having a great effect."
+    ],
+    [
+      "Angela: That's the route you should go.",
+      "Angela: Great that she is getting something simple.",
+      "Angela: When will you propose?"
+    ],
+    [
+      "Joseph: I know you don't like clowns, but I got to dress up as one this weekend and it was really fun!",
+      "Thomas: Yeah clowns scare me but I am glad you had fun."
+    ],
+    [
+      "Evelyn: I'd like to get a masters in mechanical engineering.",
+      "Evelyn: I have all my basic classes completed already."
+    ],
+    [
+      "Evelyn: Probably about two years.",
+      "Evelyn: That's still something in the future for me.",
+      "Evelyn: I'm trying to sort out what to do right now.",
+      "Evelyn: How are you liking school?"
+    ],
+    [
+      "Patrick: Yes if I can make the time and get my medications bottled up.",
+      "Patrick: I haven't been that far south for a while.",
+      "Ryan: Sounds great. Yes its quite a distance but worth it.",
+      "Ryan: You can bring your pitbull too and we can let our dogs roam free."
+    ],
+    [
+      "Evelyn: I think that'd be a good idea.",
+      "Evelyn: Half and half, if I can.",
+      "Evelyn: I guess it really depends on class schedules and what jobs I can find.",
+      "Evelyn: Do you have friends to study with?"
+    ],
+    [
+      "Katherine: Yeah, I know with her, to never over-do things.",
+      "Katherine: She doesn't like too much attention, or hype.",
+      "Katherine: She's a simple girl who likes the simple things in life, and that's what I love about her.",
+      "Katherine: She never makes it too hard for me!"
+    ],
+    [
+      "Thomas: Just this coming up."
+    ],
+    [
+      "Ryan: Hey! I'm doing fine, how about yourself?",
+      "Patrick: I am well. Where are you from?",
+      "Ryan: I live right outside jacksonville florida. How about you?",
+      "Patrick: I am from allentown, pennsylvania."
+    ],
+    [
+      "Paul: They can always use more country vets out here.",
+      "Henry: We are too, I use one field to practice field hockey and soccer.",
+      "Paul: You use one of what?",
+      "Henry: A field... Where are you station."
+    ],
+    [
+      "Mark: I just have a very advanced form of it and I have issues keeping my sugar right if I give into cravings",
+      "Jack: Do you cook or bake with any sorts of special ingredients to manage your diabetes?",
+      "Jack: I have experimented with coconut and almond flour in the past for \"healthier\" baking.",
+      "Mark: I am trying to follow a keto diet to eliminate sugar and keep my carbs low."
+    ],
+    [
+      "Carol: Well that is pretty impressive.",
+      "Carol: More than I have ever done."
+    ],
+    [
+      "Katherine: Wow, that's wild. Is your wife the first girlfriend you had?",
+      "Katherine: My wife is the second girlfriend I had.",
+      "Katherine: She went to a different high school than I went to.",
+      "Angela: Not my first girlfriend, but certainly the only serious one."
+    ],
+    [
+      "Jack: Growing up on a farm has perks, like no traffic!"
+    ],
+    [
+      "Ryan: yeah and the kids and dogs keep me pretty busy as well.",
+      "Patrick: I will bring my pitbull next time I visit so the dogs can all play together!",
+      "Ryan: that would be nice. my dogs are very sociabl.",
+      "Patrick: Good thing you have an SUV to drive them around in!"
+    ],
+    [
+      "Mark: Do you have to take medication for that?",
+      "Jack: It is thankfully. Yep I have to medication and have to go to the doctor's a lot for checkups.",
+      "Jack: It does take careful monitoring but thankfully I seem on top of it for the moment.",
+      "Jack: Do you have to self administer insulin for your diabetes?"
+    ],
+    [
+      "Mark: How are you feeling?",
+      "Mark: Do you need anything?",
+      "Mark: I know that is not the best thing to happen.",
+      "Mark: I would hate to go through that."
+    ],
+    [
+      "Henry: How has it been moving from base to base?",
+      "Henry: Or do you like the adventure?",
+      "Paul: Hectic! I'm just starting to get used to Ft.",
+      "Paul: Carson but we may move again soon!"
+    ],
+    [
+      "Mark: I only know about diabetes.",
+      "Mark: I know if my blood sugar gets too far off and I have to go to the hospital, it can last days to get it right again sometimes.",
+      "Mark: So I wasn't sure about how it works with you",
+      "Jack: My grandmother had diabetes."
+    ],
+    [
+      "Kathleen: Very well, just about ready to sit down and play the piano.",
+      "Scott: Nice do you play often?",
+      "Kathleen: Almost nightly. It is a nice change from baseball.",
+      "Scott: What is wrong with baseball?"
+    ],
+    [
+      "Evelyn: I have no idea when we'll be able to return to the site."
+    ],
+    [
+      "Katherine: I'm sure that is very nerve racking!",
+      "Katherine: I love the names you have picked out."
+    ],
+    [
+      "Patrick: I'm glad it works for you.",
+      "Patrick: It really refreshes the mind and body."
+    ],
+    [
+      "Katherine: The party is exactly one week from today.",
+      "Katherine: You'd think I'd be nervous about popping the question, but believe me, I'm not.",
+      "Katherine: That's because I know she'll say yes.",
+      "Katherine: I'm sure of it."
+    ],
+    [
+      "Katherine: Dang, that sounds really serious.",
+      "Katherine: Are you still getting paid?"
+    ],
+    [
+      "Henry: I do not want kids, weird I know.",
+      "Henry: I only want dogs.",
+      "Paul: Dogs are good too!",
+      "Paul: I don't have them because we move around way to much"
+    ],
+    [
+      "Scott: I do I have to do all the cooking",
+      "Kathleen: I do not cook that much.",
+      "Scott: I have to since my husband passed"
+    ],
+    [
+      "Melissa: Keep your friends close and your enemies closer.",
+      "Melissa: That's the advice I have, and don't hesitate to cut the ties if it will benefit you in the long run",
+      "Carol: While I was packing for my trip something exciting happened that I have to tell you about!",
+      "Melissa: Oh, please do tell me!"
+    ],
+    [
+      "Joseph: That's what I'm like before my morning coffee... Ll",
+      "Thomas: I can give you lots of coffee to make you happy.",
+      "Joseph: You are too young to drink coffee! Haha",
+      "Thomas: I know. Its for you silly clown."
+    ],
+    [
+      "Angela: Yeah that's definitely a good plan, it will be so nice to have that memory in your home too.",
+      "Angela: Do you plan on staying where you are when you get married?",
+      "Angela: And yes, I've actually been to a few.",
+      "Angela: I've always been a bit nervous ahead of them but they all worked out really nicely!"
+    ],
+    [
+      "Katherine: How could she say \"no\" to that?"
+    ],
+    [
+      "Melissa: That sounds amazing. Will you be hiking to Machu Picchu?",
+      "Carol: Yes, I will be backpacking for that portion of the trip and camping along the way.",
+      "Carol: It will definitely be an adventure.",
+      "Carol: Have you ever been there?"
+    ],
+    [
+      "Joseph: Have you ever been to the circus?"
+    ],
+    [
+      "Paul: Ft carson co. I live just outside co springs",
+      "Henry: We live in cali, on a cattle ranch.",
+      "Henry: I love to surf."
+    ],
+    [
+      "Evelyn: So it turns out that my company is under investigation for unsafe working conditions, as of tonight.",
+      "Katherine: Uh oh, so what happens to the mine while it's being investigated?",
+      "Katherine: Do you still need to go in to work?",
+      "Evelyn: Operations are shut down pending an internal investigation."
+    ],
+    [
+      "Katherine: Aside from nursing, I work at a bar to pay for school.",
+      "Evelyn: Bar work can be fun.",
+      "Evelyn: You learn so much about human nature.",
+      "Evelyn: Thank you for caring about others"
+    ],
+    [
+      "Jack: No I'll manage, that's sweet of you though.",
+      "Jack: Just makes threading my beads kind of a pain but that's what Ibuprofen is for."
+    ],
+    [
+      "Carol: Oh nice? Been anywhere good lately?",
+      "Melissa: No, but found the cure for the common cold"
+    ],
+    [
+      "Cynthia: Do you like wine?",
+      "Cynthia: We could go on a wine tour sometime.",
+      "Helen: I serve wine at the restaurant I started!",
+      "Helen: It was 3 years ago."
+    ],
+    [
+      "Patrick: What are your hobbies?"
+    ],
+    [
+      "Thomas: It is just boring to me."
+    ],
+    [
+      "Angela: We've been together since we were fourteen!",
+      "Angela: I love my wife obviously but I feel like the fact you've lived different lives for a while is probably a good thing.",
+      "Angela: Have you guys talked about kids?"
+    ],
+    [
+      "Angela: Does she have any idea?",
+      "Katherine: Of course not! I have been trying my very hardest to keep it a secret.",
+      "Katherine: I need it to be a surprise for her.",
+      "Katherine: I have been saving up for a ring for quite some time now, but I'm not sure what to get yet."
+    ],
+    [
+      "Joseph: Wow! Your mom been playing Tennis long?",
+      "Joseph: Do you play tennis at all?",
+      "Joseph: I love surfing very much and spend lots of time on it.",
+      "Thomas: From what she told us she started playing tennis when in elementary school just for fun and just kept playing."
+    ],
+    [
+      "Katherine: I'm thinking of proposing to my girlfriend soon but I want to plan a surprise and make it a real big event!",
+      "Angela: Wow, congrats. You should throw in your experience as being a life gaurad somewhere into your proposal.",
+      "Angela: Maybe stage something and make it epic.",
+      "Katherine: Good idea. I could incorporate karate into it somehow? Lol."
+    ],
+    [
+      "Helen: Great. Just left my restaurant I started. How about you?",
+      "Cynthia: Just got back from a museum visit, it is my favorite thing to do.",
+      "Helen: What is your favorite kind of museum?",
+      "Cynthia: I enjoy art museums, myself and my two sons go often."
+    ],
+    [
+      "Mark: Florida but it is too hot for me.",
+      "Mark: I'm moving to tn. In spring",
+      "Jack: Oh yeah. You told me that. My apologies. I'm from virginia.",
+      "Jack: I now live in pennsylvania."
+    ],
+    [
+      "Mark: I usually watch Rhett and Link.",
+      "Mark: Especially when they eat random stuff.",
+      "Mark: Of course that makes me want things I am not supposed to eat haha.",
+      "Mark: Does it help you to listen to stuff to take your mind off the pain?"
+    ],
+    [
+      "Mark: So I've been using both those flours and stevia as a sweetener because I LOVE sweets.",
+      "Jack: Have you heard of monkfruit?",
+      "Mark: I have heard it but I haven't tried it yet.",
+      "Jack: Ok. I was wondering if it's healthier than stevia or not."
+    ],
+    [
+      "Katherine: Did you do any car work today?",
+      "Angela: Been a slow day but was able to change out the A/C compressor on my Nissan Pathfinder.",
+      "Angela: Glad to have cold air again with the summer.",
+      "Angela: How long have you been practicing karate?"
+    ]
+  ],
+  "decoded_slots": [
+    [
+      "Louisville is cool, but it's not as bad as it looks. It's not as bad as it looks.",
+      "Paul: Yeah I'd like to explore but it's hard to prepare for my baby.",
+      "HENRY: I understand. Where does your family live?",
+      "Henry: Are they going to make it for the birth?"
+    ],
+    [
+      "Jack: Great. You? Are you from town or country?",
+      "Mark: I'm from Florida.",
+      "Mark: I hate the traffic here.",
+      "I bet. I'm from country."
+    ],
+    [
+      "Katherine: I was working on a phone call with my teacher and she was calling and she was waiting for me to talk to her."
+    ],
+    [
+      "Katherine: That's not a good idea.",
+      "Katherine: I think she might like some simple, but best friend, I think she's better than me!",
+      "Katherine: I don't make much money sailing, but it's not really a problem for me."
+    ],
+    [
+      "I thought it up while singing in the shower",
+      "Oh? Oh a musician too, huh?",
+      "Melissa: Yeah, I did know so it was my red hair lol"
+    ],
+    [
+      "Evelyn: Everyone is mostly okay.",
+      "Well they had few days off but no dead bodies but no bones but yes no harm.",
+      "Evelyn: I'll probably try to get off a job this time, it's just that kind of stuff happens"
+    ],
+    [
+      "Brenda: Brighten up a girl and give it a name."
+    ],
+    [
+      "Scott: I'm fine, how are you?",
+      "Other"
+    ],
+    [
+      "Henry: That would be difficult."
+    ],
+    [
+      "Evelyn: It seems like the subject.",
+      "Evelyn: I think some classes are better than others, but I'm better than others.",
+      "Evelyn: Do you have any more work outside of school or work right now?"
+    ],
+    [
+      "Katherine: Hey. I just went to my old school and I went to my new school.",
+      "Evelyn: It's good to have friends."
+    ],
+    [
+      "Patrick: They're wonderful, thanks for asking.",
+      "Patrick: They are very supportive and help me very well.",
+      "Ryan: Do they like gardening too?",
+      "Patrick: Yes! They did! I taught them all I know!"
+    ],
+    [
+      "Angela: Wow! That is extremely exciting."
+    ],
+    [
+      "Katherine: You certainly looked a lot of pleasure! Lucky lol!",
+      "Yeah. I wish for her father to be a lucky one too.",
+      "Katherine: I'm going to start shopping for the ring next week."
+    ],
+    [
+      "Katherine: Do you think about eating and sleeping? Just.",
+      "Katherine: Nothing more than everything feels like more work!",
+      "Katherine: I'm not really doing house very well at the moment.",
+      "Katherine: Hopefully we'll have time to clean up after the semester."
+    ],
+    [
+      "Hey! It's going well.",
+      "Melissa: not much of a plot to plot about lol? Wow."
+    ],
+    [
+      "Carol: My hobbit is like a walk in the sun and it's like a walk in the sun and it's like a walk in the sun and it's like a walk in the sun and it's like a walk in the sun and it's like a walk in the sun and"
+    ],
+    [
+      "Melissa: It's hopefully be fun when we can take a tour where we learn about the place.",
+      "Melissa: I do know that students are always studying the Galapagos.",
+      "Carol: Maybe you see stories of the world as a good way to start your plan.",
+      "Carol: I think that the kinds of galaxies that are fascinating to Hawaiians are what I can find out! Wouldn't it be interesting to know!"
+    ],
+    [
+      "Patrick: I can if I drive.",
+      "Patrick: I'd probably want my sisters to watch and to go on."
+    ],
+    [
+      "Patrick: No. I live with my siblings and they help me care for them.",
+      "Ryan: That's nice. What do you do for fun?",
+      "Patrick: I like to watch movies and clean my house.",
+      "Ryan: Traveling for the van and packing at the town is fun for me."
+    ],
+    [
+      "Kathleen: No. I do; it sometimes grows old.",
+      "Kathleen: I would rather read.",
+      "Scott: What do you like to read?",
+      "Kathleen: Actually I am interested in Chinese history."
+    ],
+    [
+      "Jack: That sounds fun! I'll try it."
+    ],
+    [
+      "Carol: It's sweet you know, but I don't like doing hiking, but I would really like to go hiking and I would like to go with you on a hike!",
+      "Carol: Are you sure you're up to it?",
+      "Melissa: Do I need to get exercise or training before I go?",
+      "Carol: That's probably best, that caring would help me to walk faster!"
+    ],
+    [
+      "Ryan: Yes that's right. How are your sisters?"
+    ],
+    [
+      "Mark: Yeah, I was looking at a one-off in which I had on one of the madman's podcasts while I was working and I thought I'd like to hear it.",
+      "Jack: That's a very interesting new media!",
+      "Jack: I like having the long conversations they do.",
+      "Daniel: I like at most the Freedome mini-series that have no more than three hours and they have no more than a few minutes."
+    ],
+    [
+      "Carol: I am. I am going to a traveling party but I do not know anyone!",
+      "Carol: I think it would be a nice way to get to know people.",
+      "Yeah. Yeah that sounds like a good way to meet people.",
+      "Melissa: Have you ever done a traveling party like that before?"
+    ],
+    [
+      "Hey! Hey! I'm an army wife.",
+      "Paul: What do you do for a living?",
+      "Henry: Hey, I'd like to be a veterinary schoolmaster when I finish high school.",
+      "Paul: I live in the country."
+    ],
+    [
+      "Patrick: I've been doing lots of gardening and reading.",
+      "Ryan: It's great! I haven't been able to go to the garden most of the time so I wouldn't mind.",
+      "Jack: I've been seeing a lot of the rain in Jacksonville, so I know you'll be able to get to the park."
+    ],
+    [
+      "Katherine: I'm sorry to hear that, but I'm glad that they're all well.",
+      "Katherine: Have you thought about going back to school?",
+      "Katherine: It's hard to work at school but I hope it's helpful."
+    ],
+    [
+      "Katherine: What are your hobbies? I do karate.",
+      "Angela: I do eat books for kids as they have one in the oven.",
+      "Katherine: Glad. I'm in a relationship but no children yet.",
+      "Angela: Okay, I'm happy, but I'm more stressed because I can't let go of the stress!"
+    ],
+    [
+      "Henry: Have you written the child yet?",
+      "Paul: We found out the sex of the baby!",
+      "Henry: That's great! Are you going to tell me?",
+      "Paul: Yes, it's going to be a boy."
+    ],
+    [
+      "Carol: But as calm as hiking makes me feel.",
+      "Carol: Where else have you wanted to travel?",
+      "Carol: Of course, I am going to be the Carolinas!",
+      "I've seen Galapagos is not the closest thing to Earth anywhere."
+    ],
+    [
+      "Mark: I can only imagine how you feel.",
+      "Mark: Yes, I did an injection and take it, and to do that I needed to do it a lot and it took a lot of time to do it.",
+      "Mark: My gypsies has been making it up to me today.",
+      "Mark: Oh no, that is awful."
+    ],
+    [
+      "Yeah: Yeah, that's the hard part.",
+      "Angela: Maybe some simple for that too?"
+    ],
+    [
+      "Katherine: That sounds like a good idea, but I was already considering a career path, you'd be better off.",
+      "Katherine: I don't have much time off work with my school, but it's okay. I'm happy.",
+      "Katherine: It's boring I don't have much time to do anything I want to do."
+    ],
+    [
+      "Katherine: A few years now.",
+      "Katherine: It's sounds like a lot but I'm already a beginner!",
+      "Katherine: I wish I had some know about cars.",
+      "Katherine: It'd be really handy."
+    ],
+    [
+      "Ryan: Do you have pets?"
+    ],
+    [
+      "Evelyn: Yeah, it's just been so long that I didn't think it would be for me.",
+      "Evelyn: I'll surely think about it.",
+      "Evelyn: Well, I might find I can do some better work as well, but not in the field.",
+      "Evelyn: How's school going for you?"
+    ],
+    [
+      "Paul: already? I have all I have to pack to the hospital!",
+      "Paul: I'm really excited but I'm ready to meet my son."
+    ],
+    [
+      "Thomas: That's really cool.",
+      "Thomas: Have you seen lions?",
+      "Joseph: They're many. They're my favorite animal.",
+      "Thomas: Nice? Do you like your job?"
+    ],
+    [
+      "Jack: Yeah, I'd like to, but I need to get a little something for myself but I don't need to be allergic to prescription drugs.",
+      "I've seen a lot of horror stories.",
+      "Mark: Oh, yeah. That is true.",
+      "Mark: Maybe you can make it a little bit faster when you do it a little bit faster and it's just a little bit faster and it's a little bit faster and it's a little bit faster and it's a little bit faster and it's a little bit faster and it'"
+    ],
+    [
+      "Henry: I've been playing the last game, but it was a close game.",
+      "Henry: I don't feel good, I had fun.",
+      "Henry: How do you as soon as the child is due?"
+    ],
+    [
+      "Joseph: I'm not that scary.",
+      "Joseph: I love country music!",
+      "Keith: Keith: Keith: Keith: Keith: Keith: Keith: Keith: Keith: Keith:",
+      "Thomas: I do know it. It makes me afraid."
+    ],
+    [
+      "Katherine: How much longer is your wife going to give birth?",
+      "Katherine: Have you the nursery ready?",
+      "She's due one day soon.",
+      "She isn't quite ready yet but it's gonna be okay as she's having a baby with the crib for a couple of months."
+    ],
+    [
+      "Katherine: I guess you've got to just get yourself off to that and get back on track."
+    ],
+    [
+      "Mark: It's good that it's under control."
+    ],
+    [
+      "Mark: Wow, you have a pretty big family up there.",
+      "Mark: I bet it'd be nice to visit the place you grew up, you know.",
+      "Mark: I have a friend in our own home and we live in an apartment in New York.",
+      "Jack: It's always nice to come to visit. It's nice!"
+    ],
+    [
+      "Carol: My friend is getting me an appointment to take me to see a carnival on the way to the moon in the middle of the day!",
+      "Carol: I'm loving you guys traveling, so you're my friend. Would you like to go with me?",
+      "Yeah. \"Mawka\" is a Pistol ride for a walk.",
+      "Melissa: Do you think I could do it?"
+    ],
+    [
+      "Carol: No, I am not first!",
+      "Carol: So I have some in-person meetings that I usually go to with just a few people.",
+      "Carol: It's definitely not in my comfort zone!",
+      "Carol: Do you have any advice?"
+    ],
+    [
+      "Helen: Excellent. I wish my mother was alive.",
+      "Cynthia: My husband is old, he is older than me.",
+      "Helen: Wow. I am not married.",
+      "Helen: She was only with my mother before I died."
+    ],
+    [
+      "Jack: What kind of sweets do you like?",
+      "Jack: Are you having to be sensitive to sugar when you are diabetic?",
+      "Clark: I like sweet cakes, chocolates, crumpled chips, chocolate biscuits, sweet tea, and really sweet cake.",
+      "Mark: So I'm going to be able to eat my food, and I'm going to be able to eat my food and I'm going to be able to eat my food and I'm going to be able to eat my food and I'm going to be able to eat my food"
+    ],
+    [
+      "Katherine: Wow, that sounds a pretty lucrative place to go in.",
+      "Katherine: Does your work at the mine help with it?",
+      "Evelyn: Yes, it certainly will.",
+      "Evelyn: Well, just to understand the specifics of the machinery and where they work."
+    ],
+    [
+      "Patrick: I have a dog. Do you have one?",
+      "Ryan: I love! I have two tigers and a labyrinth!",
+      "Patrick: Awesome. I have a pitbull.",
+      "Ryan: Do you have any children?"
+    ],
+    [
+      "Jack: Yeah. Where are you from?"
+    ],
+    [
+      "Joseph: Wow, awesome. What's your favorite song of all time?",
+      "Thomas: Not in the week, I've been on maternity!",
+      "Joseph: Oh no! Did you give away?"
+    ],
+    [
+      "Katherine: Have you got any names for the baby yet?"
+    ],
+    [
+      "Angela: No one for us either.",
+      "Angela: We just want a healthy baby.",
+      "Angela: When's your girlfriend's birthday party?",
+      "Angela: Are you nervous about the question?"
+    ],
+    [
+      "Joseph: Hello hello? Do you like to surf?",
+      "Joseph: Sure I do know!"
+    ],
+    [
+      "Evelyn: Not my job, I would have to get for unemployment.",
+      "Evelyn: I'm going to take the time to see in school too.",
+      "Katherine: Oh. Oh. I guess you're figuring it out for you to get a job.",
+      "Katherine: Any ideas you want to study?"
+    ],
+    [
+      "Jack: It's easy to get married to someone else instead of to a stranger."
+    ],
+    [
+      "Patrick: It's a hookup hobby we all share."
+    ],
+    [
+      "Angela: I had it easy.",
+      "Angela: My wife actually told me what to pick.",
+      "Angela: Maybe you could ask her friend who she said it at?"
+    ],
+    [
+      "Thomas: I tried out a tennis course once in the offseason but it didn't like it.",
+      "Joseph: That's cool your mom is playing for long time.",
+      "Joseph: I'm not much of a tennis player myself.",
+      "Yeah. They were in tournaments and won."
+    ],
+    [
+      "Katherine: Yeah. It's not really a busy place to work in but it's not a busy place to work in.",
+      "Katherine: Yeah. Really can't wait to get off at the booth and get to my cabin.",
+      "Evelyn: Yeah. I was a salesman, but I was a regular, and I had a lot of friends.",
+      "Katherine: Yeah. You can just be a whole day's worth of work and a whole day's worth of work and a whole day's worth of work and a whole day's worth of work and a whole day's worth of work and a whole day's worth of work."
+    ],
+    [
+      "Mark: Great. I love listening to podcasts; you?",
+      "Jack: Reading is also my love!",
+      "Jack: I also do my own designs and also make pearls",
+      "Mark: That sounds great! Sounds like fun and relaxing."
+    ],
+    [
+      "Katherine: I'd like it better if I didn't have to work too.",
+      "Katherine: I would rather go on studying for the school. What about you?",
+      "Katherine: Are you going to work while you take classes?"
+    ],
+    [
+      "Derek: I have a DECL and it's keeping up with what I need."
+    ],
+    [
+      "Katherine: Why don't you like mining?",
+      "Evelyn: Easily a day rolled over in my crew.",
+      "Evelyn: It's the trouble that I am not interested in the field.",
+      "Katherine: Wow! Whoa! I've never had any of this in my bar, is there any?"
+    ],
+    [
+      "It's seemingly a real haggle with his punching fingers.",
+      "She had a crush on me at my kid's party which was a terrible feeling.",
+      "Mark: Oh I bet that was.",
+      "Mark: I don't have to punch my finger."
+    ],
+    [
+      "Angela: The learning of things is the first thing you do.",
+      "Angela: Like a rubber cycle, change of tire, change of bike, change of oil.",
+      "Angela: It's just enough to make you feel confident to grow."
+    ],
+    [
+      "Carol: Haha Just planning my next adventure.",
+      "Melissa: Awesome! What kind of adventures are you into?",
+      "Carol: Any adventure that brings me away from my family's house.",
+      "Carol: I am living for travel."
+    ],
+    [
+      "Thomas: Yeah. I'm sorry the little one got hurt.",
+      "Thomas: He lost his leg on riding a bike.",
+      "Thomas: I'm glad he didn't get hurt on the field that would be bad.",
+      "Joseph: How's your brother doing?"
+    ],
+    [
+      "Evelyn: I hope you're taking care of each other that's really important",
+      "Katherine: Yeah. Really? What do you do for a living?",
+      "Evelyn: I'm in mining but I hate it.",
+      "Evelyn: What is your field of interest"
+    ],
+    [
+      "How's the hunt for apartment going?",
+      "Mark: I'm not quite going to be looking for my own yet. I just haven't been able to get to the place to see if I'm going to be able to be with anyone as far as I'm going to be able to see if I'm going to be with anyone",
+      "Mark: I can go on the tour when we see her.",
+      "Mark: Is there anything other than a hydrogen to help you?"
+    ],
+    [
+      "Thomas: Is it difficult to catch?"
+    ],
+    [
+      "Thomas: I'll be free for the weekend!",
+      "Joseph: I! I performed in two circus shows on the weekend!",
+      "Thomas: Awesome! How did they go?",
+      "Joseph: It went very well."
+    ],
+    [
+      "Melissa: I'd like to learn the story of Mexico City too.",
+      "Carol: Wow! That is so interesting!",
+      "Carol: I too would love to learn the sights of those countries.",
+      "Carol: I'm sure you're a very expert, so I'm pretty sure you're more into it than me."
+    ],
+    [
+      "Katherine: Isn't you is romantic!?",
+      "Katherine: You have lots of ideas.",
+      "Katherine: You should be making a hiring proposal. haha.",
+      "Angela: Yeah. Oh, my she's already watched my spouse's show and list of other movies. Any festivals."
+    ],
+    [
+      "Paul: I'd love to try that!"
+    ],
+    [
+      "Oh! No! Hasn't that happened before?",
+      "Jack: It's delicious sweets, they're so hard to make you miss out on them.",
+      "Mark: It hasn't been for many years, fortunately.",
+      "Mark: Is your fibromyalgia in check?"
+    ],
+    [
+      "Paul: In the country like me.",
+      "Paul: Yes, they'll be there.",
+      "Paul: I like the country.",
+      "- What's in the state? Kansas, Tennessee?"
+    ],
+    [
+      "Thomas: My favorite is one direction."
+    ],
+    [
+      "Katherine: I'm happy all that you agreed to go."
+    ],
+    [
+      "Katherine: We're having a little party and they're planning to have a few friendships with our family.",
+      "Katherine: I think it would be a good time to do it now, but I'm not sure I'll do it."
+    ],
+    [
+      "Thomas: No my mom isn't around much.",
+      "Thomas: She plays tennis for money.",
+      "Joseph: The same with my mother.",
+      "Joseph: With her study, but she taught me to go to the circus."
+    ],
+    [
+      "Melissa: I don't ever go to, but I don't like hiking so much it's very long.",
+      "Melissa: I very much like to take a car or a helicopter.",
+      "Carol: Wow, that sounds awesome!",
+      "Carol: I haven't ever driven a helicopter, but I do like to travel by car."
+    ],
+    [
+      "Katherine: Yeah, it's actually a space therapy class as well.",
+      "Evelyn: Absolutely! They are already having the serum of truth",
+      "Katherine: I certainly agree! Good point!"
+    ],
+    [
+      "Ryan: I hear you on that one.",
+      "Ryan: It has its pros and cons.",
+      "Ryan: Are you going to be happy to go with you to the mountains for a holiday?"
+    ],
+    [
+      "Jack: Oh! I've seen them on YouTube, they're great!",
+      "Jack: I guess I don't really think about the pain as much, the longs are not very down.",
+      "Jack: It's just something to occupy mind.",
+      "Mark: Yeah. That's good. They are great."
+    ],
+    [
+      "Paul: How's the school going?",
+      "Paul: Have you played any games in recent times?"
+    ],
+    [
+      "Carol: Well, I'll not get to go by you if I don't think you'd like that. LOL:)",
+      "Melissa: I'll surely let you see your travel pictures when you come!",
+      "Melissa: Are you traveling with friends or alone?"
+    ],
+    [
+      "Oh. Oh that's so nice.",
+      "Angela: It seems like she likes it.",
+      "Yeah. Yeah I think that party will make it much more special.",
+      "Angela: I wanted to ask you where you plan to go to the party?"
+    ],
+    [
+      "Katherine: Hopefully just one more year!",
+      "Katherine: How long will your master's be?"
+    ],
+    [
+      "I've just come off of walking Alfred."
+    ],
+    [
+      "Thomas: I want to be a football player.",
+      "It's nice to hear no music for playing with my clown brothers",
+      "Thomas: I'm scared of clowns.",
+      "Thomas: Do you like music?"
+    ],
+    [
+      "Oh, that's a good one.",
+      "Angela: I wish I had tried a little more time and thought of something like that for you.",
+      "Angela: It's exciting about kids though!",
+      "Angela: I'm sure you're like, it's gonna be a really good pair!"
+    ],
+    [
+      "Evelyn: Do you like working at the bar? Have any bad guys?",
+      "Katherine: Sure. Sure. I'll look for some clubs in the neighborhood."
+    ],
+    [
+      "Carol: I'm planning on my next trip and I'm very excited!"
+    ],
+    [
+      "Katherine: I haven't figured out where I'm going to live yet.",
+      "Katherine: I think I'll wait to talk it over with her.",
+      "Katherine: How did you propose to your wife?"
+    ],
+    [
+      "Melissa: I understand, I also am the same."
+    ],
+    [
+      "Cynthia: Red wine is my favorite especially.",
+      "Helen: Do you like cooking? Mom: I teach.",
+      "Cynthia: Yeah, steak is my favorite thing. What's yours?"
+    ],
+    [
+      "Joseph: Any cool stuff at school this week?",
+      "Thomas: Playhouse! It's going to be very fun!"
+    ],
+    [
+      "Paul: I'm pregnant yet but maybe later!",
+      "Henry: Oh, yes! No, please don't make it to child's bed!",
+      "Yeah. Yeah it's my first.",
+      "Paul: I'm very excited about the baby to come!"
+    ],
+    [
+      "Thomas: Sounds great! Have you been surfing recently?",
+      "Joseph: I'm going for the weekend!",
+      "Joseph: I'm not sure you are, but you are welcome!",
+      "Thomas: I have always wanted to try surfing!"
+    ],
+    [
+      "That sounds nice. I like my sausage chicken",
+      "Kathleen: Sounds nice. Do you make yours?"
+    ],
+    [
+      "George: I'm going to visit my family in Virginia for the holidays.",
+      "Mark: What part of your relatives do you live in Virginia?",
+      "Jack: I'm like my mother's and my father's and my mother's and my father's and my mother's and my father's and my mother's and my father's and my mother's and my father's and my mother's and my father",
+      "How do you move to Tennessee?"
+    ],
+    [
+      "Joseph: That's awesome! Have you played any football this week?",
+      "(man speaking) Uh, no but some game shows for the week. How's it going this weekend?",
+      "Joseph: I'm good, I went surfing this weekend!",
+      "Joseph: Are you excited about your training game?"
+    ],
+    [
+      "Joseph: Not for a few more weeks.",
+      "Joseph: Are you still grounded?",
+      "Thomas: I'm not on for the weekend but I can't play the game.",
+      "Joseph: I'm glad to hear that!"
+    ],
+    [
+      "I'm a Virginia. I'm in love with candy but I love sweets. You?",
+      "Jack: I am suffering from fibromyalgia.",
+      "Jack: It's gonna be a little rough at the time because of the cold.",
+      "Mark: Oh I'm sorry to hear that. Get better."
+    ],
+    [
+      "Joseph: Maybe you can come with me on the weekend."
+    ],
+    [
+      "Evelyn: What are your studies on?",
+      "Katherine: Are you in school too?",
+      "Evelyn: No. I finished in 2015.",
+      "Evelyn: What's the year you're in?"
+    ],
+    [
+      "Thomas: I was my boy playing in my house and I knocked over a glass.",
+      "Thomas: I felt bad about it.",
+      "Joseph: It's horrible. I don't have any cups at home but I have coffee cups.",
+      "Joseph: How long are you grounded?"
+    ],
+    [
+      "Excellent make. One off tuck proposal for her. That I like.",
+      "Angela: Are you going to try to marry long and then plan for a long time?"
+    ],
+    [
+      "Jack: What's your favorite podcast?",
+      "Jack: I'd like to be able to ask for them but I do have to have some references because there are many to choose from.",
+      "Mark: I actually like the fanbook Marrow Cup, it's titled Patchwork.",
+      "He's doing single-authority cameras and an unusual casual talk."
+    ],
+    [
+      "-I'm rich I've been sober for a while now. You?",
+      "Katherine: Thank you for the sobriety! I'm good!"
+    ],
+    [
+      "Katherine: It's obvious. It's like taking the time for effort, right?",
+      "Katherine: I should try it sometime.",
+      "Angela: You're going to just think about how you propose to your partner.",
+      "Maybe when we get on a Horry truck and I'm gonna have him and I'm gonna have him and I'm gonna have him and I'm gonna have him and I'm gonna have him and I'm gonna have him and I'm gonna have him and I'm gonna"
+    ],
+    [
+      "Joseph: I'm going to a new Italian restaurant, they have great spaghetti.",
+      "Joseph: You drink coffee too, it's me for sure!",
+      "Thomas: I would love, it's spaghetti; it's my favourite dish.",
+      "Thomas: I've never had my coffee, but my parents don't like it."
+    ],
+    [
+      "Jack: I guess I'm just having this old mastery of pigs knocking off their heads and letting them off my back."
+    ],
+    [
+      "Thomas: Surfing sounds cool.",
+      "Thomas: I wish I could do that.",
+      "Thomas: Yes, I am very excited!",
+      "Thomas: It's going to be fun."
+    ],
+    [
+      "Katherine: Yes, several times.",
+      "Katherine: We definitely both want some.",
+      "Katherine: I really hope my marriage goes well.",
+      "Katherine: My parents were in high school and my parents were in high school."
+    ],
+    [
+      "Angela: You could see her better than anyone.",
+      "Angela: Well, some great singles and a little quiet singles.",
+      "Angela: It sounds like it's going to be super fun though."
+    ],
+    [
+      "Katherine: What is your job?",
+      "Angela: I have an archetype of mecca, do you ever know it?",
+      "Katherine: No. I'm not a boatman in the ocean, so I don't know about the equipment.",
+      "Angela: I bought my friend from the father as well as a big drinker."
+    ],
+    [
+      "Evelyn: That sounds quite, it must be quite stressful.",
+      "Evelyn: Are you in any clubs, are you in a band or a choir?",
+      "Katherine: Oh, I wish, that sounds like a lot of fun.",
+      "Katherine: I'm not happy, because I'm just recently moved into a school and haven't been in the country, so I'm going to school somewhere."
+    ],
+    [
+      "Joseph: What's a position you play on the football team?",
+      "Thomas: I'm the quarterback.",
+      "Thomas: I was just excited about it because the second baseman was bad last week.",
+      "Joseph: How long have you been playing football?"
+    ],
+    [
+      "Evelyn: Oh, I hope it will be a nice break.",
+      "Evelyn: What do you like to do when you have free time?"
+    ],
+    [
+      "Angela: Yeah. I just clean them, and sometimes make them paint some clothes."
+    ],
+    [
+      "Katherine: You'll know the sex soon enough.",
+      "Katherine: Are you hoping for any particular pair or is it just going to be the same for you?",
+      "Katherine: How about your wife?",
+      "Katherine: Does she have a preference?"
+    ],
+    [
+      "Katherine: They like to do a lot of studying but I'm not really into that.",
+      "Katherine: I'm going to have to be able to focus if I want to know anything!",
+      "Katherine: I guess you like you study in groups?"
+    ],
+    [
+      "Angela is you having any decisions for yourself or are you doing it all yourself?",
+      "Katherine: It's actually going to be a fellowship bid.",
+      "Katherine: I've got my own crew of survivors up on the offer.",
+      "Katherine: We'll get on each other's back I'll put down on each other's knees and I'll give it to you."
+    ],
+    [
+      "Melissa: Where are you planning to go?",
+      "Carol: I've always wanted to go to Machu Picchu and Cape Town!",
+      "Carol: I've found a trip we can go on for two days at a time.",
+      "Carol: I am very excited!!"
+    ],
+    [
+      "Thomas: I've been playing since I was about 5 years.",
+      "Thomas: I know it's not that long.",
+      "Thomas: Well it seems as though it's always be one year.",
+      "Thomas: I hope to get into NFL one day."
+    ],
+    [
+      "Angela: Oh. Yeah I'm quite a job you will do as well.",
+      "Angela: We just went to high school and it was really a big party.",
+      "Angela: I'm glad that she said yes.",
+      "Angela: I don't hear the end of it haha"
+    ],
+    [
+      "Henry: Excellent! I'm just at university and I don't think about kids yet so I'm not really interested in it.",
+      "Henry: What if your boy wants a dog one day?",
+      "Paul: I don't have dogs but I might get one someday.",
+      "OP but first things to do to get ready for the kids!"
+    ],
+    [
+      "Katherine: Yeah. Wouldn't mind if I did the same for the bakery my experience in the schools isn't working for me at all.",
+      "Evelyn: Are you sure you are taking care of doctors and customers! lol!!",
+      "Katherine: Yeah, I guess you do, but I guess if my friends are going to be in the pet shops I'll be in the better place!",
+      "Evelyn: How soon are you going to finish nursing school?"
+    ],
+    [
+      "Thomas: Hey. No. I don't know.",
+      "Thomas: I am only 7.",
+      "Thomas: I like spaghetti and meatballs.",
+      "Joseph: Just 7! How cool!"
+    ],
+    [
+      "Joseph: NFL would be awesome!",
+      "Joseph: You can do it!",
+      "Joseph: Are you excited about being launched?"
+    ],
+    [
+      "Thomas: Do you have any more shows coming up?"
+    ],
+    [
+      "Ryan: Swimming and hobbies are my hobbies.",
+      "Ryan: I'm the best in the mountains.",
+      "Patrick: Interesting. I like to study and garden.",
+      "Ryan: My kids and I also like to garden."
+    ],
+    [
+      "Katherine: Are you having any doubts about feeling that you're thinking about having a baby at this time in your life?",
+      "Angela: Oh. I'm sorry. Children are pretty excited, but we're a little tired. But I'm confident that I'll be able to have a little rest and get used to it.",
+      "Katherine: I want you to make the most of it to be sober and for yourself and for your family.",
+      "Katherine: I'm sure you'll be all right with your sobriety."
+    ],
+    [
+      "Katherine: It's a place to be, it's the one you'd be happy for the place to be.",
+      "Katherine: She doesn't like attention but it does feel like a taste of it though her birthday would be on it.",
+      "Katherine: It's a same happy birthday party I was going to be too.",
+      "Katherine: Have you ever been at a"
+    ],
+    [
+      "Evelyn: Hello. I love is music.",
+      "Are you familiar with Tommy?",
+      "Katherine: Yes. I do but I rarely get to listen during time off from work at school."
+    ],
+    [
+      "Andrea: I'm getting so anxious to wait to know the sex is lol"
+    ],
+    [
+      "Evelyn: That's right; it would be a good way to get to know some new people!",
+      "Evelyn: They're probably with some of your own interests.",
+      "Evelyn: I do understand but making time is very difficult for the job."
+    ],
+    [
+      "DR: I don't think they'd all fit in a sedan."
+    ],
+    [
+      "Thomas: He's doing well.",
+      "Thomas: He's just had his first day and he wants to play tennis and play football."
+    ],
+    [
+      "Thomas: Is the new restaurant nearby?",
+      "Joseph: Yes, it is close.",
+      "Joseph: We're not going to get much else, you can't buy coffee haha"
+    ],
+    [
+      "Katherine: What kind of movies do you like?",
+      "Katherine: I love horror films.",
+      "Angela: Any cars with cars is what I like.",
+      "Katherine: Do you drive car races?"
+    ],
+    [
+      "Katherine: I don't want to rush it.",
+      "Katherine: I've only been in the same room for about two years now and I think we've all learned a lot about each other.",
+      "Katherine:! I think our kissing would be a good matchup for us, and it would be better to arrange for a wedding!",
+      "Katherine: I'm confident she will say yes."
+    ],
+    [
+      "Ryan: It's nice. My family doesn't enjoy it but it's a peaceful one.",
+      "Patrick: Have you got your kids up to gardening yet?",
+      "Ryan: Yeah, I've been doing them, I seem to enjoy them as it's interesting to them.",
+      "Patrick: It's like they like to be out in the wilds where they have lots of stuff to do."
+    ],
+    [
+      "Katherine: I'm great, I really think I've come up with a great idea for to propose my girlfriend!",
+      "Angela: Oh! you're so exciting! what a plan! what do you do?",
+      "Katherine: I'm going to shoot you a couple of songs at the birthday party and by the time I'm done, and you're going to swear off me and I'm going to kiss you and I'm going to kiss you and I'm going to kiss you and I'm",
+      "Katherine: I think it's showing great."
+    ],
+    [
+      "Angela: That's the way you should go.",
+      "Angela: It's nice that she's getting something simple.",
+      "Angela: When will you propose?"
+    ],
+    [
+      "Joseph: I don't like having crows, but I thought they'd make a costume for me this weekend so it's fun for me!",
+      "Thomas: Yeah, clowns I admire but I'm glad I got to have fun."
+    ],
+    [
+      "Evelyn: I'd like to get a masters in mechanical engineering.",
+      "Evelyn: I've got all my basic classes already."
+    ],
+    [
+      "Evelyn: Probably about two years.",
+      "Evelyn: It's still something for the future in me.",
+      "Evelyn: I'm trying to figure out what to do right now.",
+      "Evelyn: How do you like school?"
+    ],
+    [
+      "Patrick: Yes, I will if I can get my time and have my medications off.",
+      "Patrick: I've not been out of the south for a long time.",
+      "Ryan: Yeah. It sounds great. It's a bit long but it's worth it.",
+      "Ryan: You can also take our doggy and we can let him walk free."
+    ],
+    [
+      "Evelyn: I think that would be a good idea.",
+      "Evelyn: Two ems as well, if I may.",
+      "Evelyn: It's obvious I think up the classes and what job I get.",
+      "Evelyn: Do you have any friends to study with?"
+    ],
+    [
+      "Yeah, I know she's with me never to do anything overtime.",
+      "Katherine: She doesn't like much attention and hype.",
+      "Katherine: She's a simple thing that likes simple things and that's what I like.",
+      "Katherine: She doesn't always make it too hard for me!"
+    ],
+    [
+      "Thomas: Just the one coming."
+    ],
+    [
+      "Ryan: I'm doing fine; how about you?",
+      "Patrick: I'm fine. Where are you from?",
+      "I'm living out of Jacksonville in Florida. What about you?",
+      "Patrick: I'm from Atlantic City."
+    ],
+    [
+      "He's got to have more of the animal farmers here.",
+      "Henry: I'm in. I also use my time to play hockey and hockey.",
+      "Paul: You use one for what?",
+      "Henry: playground. Where are you station?"
+    ],
+    [
+      "Mark: I'm just having a very effective one as I have quite a taste for sugar I can get off of it",
+      "Jack: Do you cook any foods to cook up any sugars in relation to your diet?",
+      "Jack: I've been trying on walnut cakes with wheat for dinner to make me feel better.",
+      "Mark: I'm trying to go on a ketogenic diet to keep away from fat."
+    ],
+    [
+      "Carol: Well, that is quite impressive.",
+      "Carol: It's all I ever did."
+    ],
+    [
+      "Katherine: Oh, that's awesome. Is your wife your first girlfriend?",
+      "Katherine: My wife is my one girlfriend.",
+      "Katherine: She went to a different high school than I did.",
+      "Angela: Not my own girlfriend but not my own definite one."
+    ],
+    [
+      "Jack: You have living in the farm with, as there is no problems with roads!",
+      "2"
+    ],
+    [
+      "Ryan: Yeah. Kids and my dogs have me too busy.",
+      "Patrick: I'll take my bunny with me the next time and I'll let everyone play dogs!",
+      "Ryan: That'd be good. My dogs are very sociable",
+      "Walter: It's good that you have a van to drive them around!"
+    ],
+    [
+      "Mark: Do you have to take drugs for that?",
+      "Yeah. Yeah. I have to take medication and go to the doctors a lot.",
+      "Jack: It's helpful to be careful but I'm actually seeing it by now.",
+      "Jack: Do you have to give yourself insulin for your diabetes?"
+    ],
+    [
+      "Mark: How are you feeling?",
+      "Mark: Do you have anything?",
+      "Mark: I know that isn't what's best happen.",
+      "Mark: I'd hate to go through that."
+    ],
+    [
+      "Henry: How's it been going on around the branch?",
+      "Henry: Do you like the adventure?",
+      "I'm quick! I'm just starting to get used to the Heath.",
+      "Aaron: Carson: But we will move again soon!"
+    ],
+    [
+      "Mark: I only know about diabetes.",
+      "Mark: I know that my hunger is sometimes too much to bear, so I can get to the hospital and go to the hospital and go to the hospital and go to the hospital and go to the hospital and go to the hospital and go to the hospital and go to the hospital and go to the hospital and",
+      "Mark: I'm not sure how it worked with you",
+      "Jack: My grandmother had diabetes."
+    ],
+    [
+      "Kathleen: Well, perfectly well, I'm just about to start to play to the piano.",
+      "Scott: Nice do you play often?",
+      "Kathleen: Well, quite a lot, it's pretty much the same as the baseball.",
+      "Scott: What is bad baseball?"
+    ],
+    [
+      "Evelyn: I don't know when we'll be able to get to the station."
+    ],
+    [
+      "Katherine: I bet that is very nervous!",
+      "Katherine: I like the names you have chosen."
+    ],
+    [
+      "Patrick: I'm happy that it works for you.",
+      "Patrick: It really warms up mind and body."
+    ],
+    [
+      "Katherine: The party is exactly one week from now.",
+      "Katherine: I think I'd be afraid to make a fuss about it, but I think I would.",
+      "Katherine: I know that I think she will let it.",
+      "Katherine: I am sure of it."
+    ],
+    [
+      "Katherine: Oh, that sounds really serious.",
+      "Katherine: Are you still getting paid?"
+    ],
+    [
+      "Henry: I don't want kids, weird I know.",
+      "Henry: I just want dogs.",
+      "Paul: Dogs are good too!",
+      "Paul: I don't have them but we move around a lot"
+    ],
+    [
+      "Scott: I do I have to cook everything",
+      "Kathleen: I don't cook much at all.",
+      "Scott: I have to after my husband's"
+    ],
+    [
+      "Melissa: Keep your friends close and your enemies closer.",
+      "Melissa: It's no benefit to me, you do promise to take it easy on yourself for the rest of your life",
+      "Carol: So I had to make a trip and I was doing something interesting!",
+      "Melissa: Oh, please do tell me!"
+    ],
+    [
+      "Joseph: ♪ I'm like that for my morning coffee ♪",
+      "Thomas: I'll get you a lot of coffee to make you happy.",
+      "Joseph: You're not too old for coffee!",
+      "I hear it. It's for the stupid clown."
+    ],
+    [
+      "Angela: Yeah that's really a good idea, it's sure to have that dream home with you.",
+      "Angela: Do you plan to stay on as you do when you marry?",
+      "Angela: Yes, yes, I have been to a few.",
+      "Angela: I've always been nervous about them but they really turned out well!"
+    ],
+    [
+      "Katherine: How could you say no to that?"
+    ],
+    [
+      "Melissa: That sounds great. Are you going to go to the Machu Picchu?",
+      "Carol: Yeah, I'll make up a trip and camping along, and traveling along the way.",
+      "Carol: It will definitely be an adventure.",
+      "Carol: Have you ever been there?"
+    ],
+    [
+      "Joseph: Have you ever been to the circus?"
+    ],
+    [
+      "I'm in carville i live near brooklyn",
+      "Henry: I live in california, in a cattle ranch.",
+      "Henry: I love to surf."
+    ],
+    [
+      "(SIGHS) I guess she's on the job.",
+      "Uh? How's that at the mine when it's investigating?",
+      "Katherine: Do you still need to go to work?",
+      "Evelyn: We're running out of time in front of an internal investigation."
+    ],
+    [
+      "Katherine: I'm not in baking but I work at a coffee shop and pay for school.",
+      "Evelyn: Work in a bar can be fun.",
+      "Evelyn: You learn a lot about human nature.",
+      "Evelyn: Thank you for caring about people"
+    ],
+    [
+      "Jack: I can't do it, though thankfully you.",
+      "Jack: It's trying to do a little bit of bleeding for the needles but that's for me to do."
+    ],
+    [
+      "Cool. Have you been any good lately?",
+      "Melissa: No, but we did find a cure for the cold"
+    ],
+    [
+      "Cynthia: Do you like wine?",
+      "Cynthia: We could go on a wine tour sometime.",
+      "Helen: I serve wine at the restaurant I am!",
+      "Helen: It was 3 years ago."
+    ],
+    [
+      "Patrick: What are your hobbies?"
+    ],
+    [
+      "Thomas: It's just boring to me."
+    ],
+    [
+      "Angela: We've been with since I was 5 years old!",
+      "Angela I believe you love, but I do think that having a different life is actually a good thing.",
+      "Angela: Have you talked about kids?"
+    ],
+    [
+      "Angela: Does she have any idea?",
+      "Katherine: Yes! I really can't help but be careful about it.",
+      "Katherine: It's gonna be a surprise for her.",
+      "Katherine: I've been trying to buy a knit for quite a while, but I don't know if I have any yet."
+    ],
+    [
+      "Wow! Your mom has been playing tennis long?",
+      "Joseph: Do you play tennis at all?",
+      "Joseph: I love surfing a lot and I spend a lot of time on it.",
+      "Thomas: You know? I think I'm just trying to get to know you."
+    ],
+    [
+      "Heather: I'm going to try to propose my girlfriend but I seriously plan on making a big surprise!",
+      "Gladly.You may give your experience in a life venture on your own behalf once in the making.",
+      "Angela: Maybe you can make an event and make it a monster.",
+      "Carter: Cool. Can I get you a karate in it somehow?"
+    ],
+    [
+      "Helen: Excellent. Just finished my restaurant. What about you?",
+      "Cynthia: Just going to the exhibition, it's my favorite thing.",
+      "Helen: What's your favorite museum type?",
+      "Cynthia: I like going to art shows, and my boys go to mine a lot."
+    ],
+    [
+      "Mary: It's Florida but it's too hot for me.",
+      "Mark: I'm going in to Tennessee in spring",
+      "Yeah. you know what? i'm sorry. i'm sorry. i'm sorry. i'm sorry. i'm sorry. i'm sorry. i'm sorry. i'm sorry. i'm sorry. i'm sorry. i'm sorry. i'",
+      "Jack: I'm living in Pennsylvania."
+    ],
+    [
+      "Mark: I usually watch Rett and Mark.",
+      "Mark: Just like they eat random stuff.",
+      "Mark: Yeah, I mean I want to eat things that I don't have to eat haha.",
+      "Mark: Do you like listening to stuff to get rid of your pain?"
+    ],
+    [
+      "MC: I've been making from soya beans as sweeteners, so I like sweets.",
+      "John: Have you ever heard of \"Jackfruit\"?",
+      "Mark: I've heard it but I haven't tried it yet.",
+      "John: I'm sure, am I thinking it's healthier than stevia, isn't it?"
+    ],
+    [
+      "Katherine: Did you do any work on the car today?",
+      "Nancy: It was easy, but I've been able to do a slow ride on my Nissan-Autome paddler.",
+      "I'm glad to have cold air with the summer again.",
+      "Brenda: How long have you been practicing karate?"
+    ]
+  ],
+  "metrics": {
+    "id": "valid_D3_full_chrono",
+    "split": "valid",
+    "depth": 3,
+    "variant": "full_chrono",
+    "chunk": "dp",
+    "tree": "chrono",
+    "trees": 100,
+    "leaves": 800,
+    "pool": 4228,
+    "sentences_mean": 24.479999542236328,
+    "texts": 200,
+    "centered_slot_cos": 0.7801517248153687,
+    "raw_sonar_cos": 0.8255861401557922,
+    "norm_mse": 0.42153990268707275,
+    "all_slot_mse": 0.33393579721450806,
+    "pool_top1_acc": 1.0,
+    "pool_top5_acc": 1.0,
+    "slot_count_acc": 0.9824999570846558,
+    "slot_count_mae": 0.017500000074505806,
+    "sonar_rougeL": 0.6228028370143589,
+    "sonar_bleu4": 36.85729516914789,
+    "number_recall": 0.14285714285714285,
+    "number_total": 14,
+    "number_hits": 2,
+    "entity_recall": 0.8256410256410256,
+    "entity_total": 390,
+    "entity_hits": 322,
+    "tau": 0.25,
+    "eta": 0.08,
+    "steps": 20
+  }
+}

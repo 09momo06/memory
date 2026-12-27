@@ -1,0 +1,8 @@
+{
+  "fused_five_depth_loss": true,
+  "gradient_all_levels": true,
+  "parameter_parity": true,
+  "blind_signature": true,
+  "determinism": true,
+  "root_descent": true
+}

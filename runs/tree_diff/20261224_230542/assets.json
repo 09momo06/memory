@@ -1,0 +1,12 @@
+{
+  "sonar_norm_stats.npz": "f30db2f0e8329d6443d117452818fef7081ed2042325a9908863cc550a00efb5",
+  "empty.npy": "f5a7b6cd90e4e02a616499dea96fff1a79be54994bda15febd8768c72e67c8bf",
+  "step0_sonar_check.json": "7a51e67d5ce4e1d699d4585ce4d53b6469b92751270381d354144c35a1862ef5",
+  "chunk_stats.json": "a4ff164288bf65a7edca3a4569072e1a426d09dc20ebc9f201089d5cc4a80e01",
+  "train_dp.npz": "7da96c7d3baeeb876ec4ce553a6e8f2ff8697af02b31469e546974e9c00c210a",
+  "train_fixed.npz": "1ea7e45be966dd1a855e98edaffeef595348180654623b963f3e380198fcedd5",
+  "valid_dp.npz": "a23e22320757b4bfef8b33e173d82ff9454cdb789b0a5e6fb172cd2aa65999b2",
+  "valid_fixed.npz": "8e2441d275dd2f248b943eaf4aed73e035ddd3229e3989854a8253d8c854bafc",
+  "test_dp.npz": "36a96f243c4f54b924c6e8684df784ebfe5d9061512345eb4be0b1cc4d72faae",
+  "test_fixed.npz": "e791d393fe88a8b5647716f636ab202b85dcf2b8ddb6601c9f00cb100cfb1a07"
+}
