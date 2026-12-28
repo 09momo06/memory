@@ -1,0 +1,17 @@
+{
+  "paths": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "splits": 8,
+  "calls": [
+    1,
+    1,
+    1,
+    1
+  ],
+  "topologies": 297,
+  "blind": true,
+  "training_loss": 2.5892364978790283
+}

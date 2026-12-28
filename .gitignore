@@ -72,3 +72,4 @@ __pycache__/
 .mypy_cache/
 .ipynb_checkpoints/
 .DS_Store
+runs/**/per_query_predictions.jsonl

@@ -1,0 +1,30 @@
+Sun Dec 27 20:21:51 2026 tests test_contracts.py cuda
+Sun Dec 27 20:50:33 2026 router train_router.py router
+Sun Dec 27 22:21:44 2026 sonar train_router.py sonar
+Sun Dec 27 23:52:59 2026 dev evaluate_retrieval.py dev
+Traceback (most recent call last):
+  File "/mnt/disk2/wentr/wtr/dmem/improvements/tree_retrieval_v1/run.py", line 29, in <module>
+    if __name__=='__main__': main()
+  File "/mnt/disk2/wentr/wtr/dmem/improvements/tree_retrieval_v1/run.py", line 24, in main
+    if not ready('locked.json'): checked('dev','evaluate_retrieval.py dev')
+  File "/mnt/disk2/wentr/wtr/dmem/improvements/tree_retrieval_v1/run.py", line 8, in checked
+    subprocess.run([sys.executable,'-Bu',*cmd.split()],stdout=out,stderr=subprocess.STDOUT,check=True)
+  File "/home/wentr/wtr/dmem/.conda/envs/dmem_dlm/lib/python3.10/subprocess.py", line 526, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/home/wentr/wtr/dmem/.conda/envs/dmem_dlm/bin/python', '-Bu', 'evaluate_retrieval.py', 'dev']' returned non-zero exit status 1.
+Sun Dec 27 23:53:55 2026 dev evaluate_retrieval.py dev
+Mon Dec 28 00:10:10 2026 retrieval evaluate_retrieval.py eval
+Traceback (most recent call last):
+  File "/mnt/disk2/wentr/wtr/dmem/improvements/tree_retrieval_v1/run.py", line 29, in <module>
+    if __name__=='__main__': main()
+  File "/mnt/disk2/wentr/wtr/dmem/improvements/tree_retrieval_v1/run.py", line 25, in main
+    if not ready('retrieval_done.json'): checked('retrieval','evaluate_retrieval.py eval')
+  File "/mnt/disk2/wentr/wtr/dmem/improvements/tree_retrieval_v1/run.py", line 8, in checked
+    subprocess.run([sys.executable,'-Bu',*cmd.split()],stdout=out,stderr=subprocess.STDOUT,check=True)
+  File "/home/wentr/wtr/dmem/.conda/envs/dmem_dlm/lib/python3.10/subprocess.py", line 526, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/home/wentr/wtr/dmem/.conda/envs/dmem_dlm/bin/python', '-Bu', 'evaluate_retrieval.py', 'eval']' returned non-zero exit status 1.
+Mon Dec 28 00:10:44 2026 retrieval evaluate_retrieval.py eval
+Mon Dec 28 03:06:23 2026 qa evaluate_qa.py
+Mon Dec 28 03:54:51 2026 report report.py
+verified {'run': '20261227_190712', 'rows': 59220, 'curves': 106596, 'cases': 12, 'figures': 3}

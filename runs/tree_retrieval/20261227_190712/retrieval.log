@@ -1,0 +1,404 @@
+Traceback (most recent call last):
+  File "/mnt/disk2/wentr/wtr/dmem/improvements/tree_retrieval_v1/evaluate_retrieval.py", line 270, in <module>
+    data=Evaluator(dev)
+  File "/mnt/disk2/wentr/wtr/dmem/improvements/tree_retrieval_v1/protocol.py", line 29, in __init__
+    self.questions=questions(dev)
+  File "/mnt/disk2/wentr/wtr/dmem/improvements/tree_retrieval_v1/protocol.py", line 21, in questions
+    assert sum(q['category']==5 and bool(q['sent_ids']) for q in out)==446
+AssertionError
+Mon Dec 28 00:11:06 2026 (0, 2, 'semantic') 84
+Mon Dec 28 00:11:06 2026 (0, 2, 'chrono') 84
+Mon Dec 28 00:11:06 2026 (0, 2, 'random') 84
+Mon Dec 28 00:11:07 2026 (0, 3, 'semantic') 42
+Mon Dec 28 00:11:07 2026 (0, 3, 'chrono') 42
+Mon Dec 28 00:11:07 2026 (0, 3, 'random') 42
+Mon Dec 28 00:11:07 2026 (0, 4, 'semantic') 21
+Mon Dec 28 00:11:07 2026 (0, 4, 'chrono') 21
+Mon Dec 28 00:11:07 2026 (0, 4, 'random') 21
+Mon Dec 28 00:11:07 2026 (1, 2, 'semantic') 65
+Mon Dec 28 00:11:07 2026 (1, 2, 'chrono') 65
+Mon Dec 28 00:11:07 2026 (1, 2, 'random') 65
+Mon Dec 28 00:11:07 2026 (1, 3, 'semantic') 33
+Mon Dec 28 00:11:07 2026 (1, 3, 'chrono') 33
+Mon Dec 28 00:11:07 2026 (1, 3, 'random') 33
+Mon Dec 28 00:11:07 2026 (1, 4, 'semantic') 17
+Mon Dec 28 00:11:07 2026 (1, 4, 'chrono') 17
+Mon Dec 28 00:11:07 2026 (1, 4, 'random') 17
+Mon Dec 28 00:11:56 2026 (2, 2, 'semantic') 129
+Mon Dec 28 00:11:56 2026 (2, 2, 'chrono') 129
+Mon Dec 28 00:11:56 2026 (2, 2, 'random') 129
+Mon Dec 28 00:11:57 2026 (2, 3, 'semantic') 65
+Mon Dec 28 00:11:57 2026 (2, 3, 'chrono') 65
+Mon Dec 28 00:11:57 2026 (2, 3, 'random') 65
+Mon Dec 28 00:12:01 2026 (2, 4, 'semantic') 33
+Mon Dec 28 00:12:01 2026 (2, 4, 'chrono') 33
+Mon Dec 28 00:12:01 2026 (2, 4, 'random') 33
+Mon Dec 28 00:12:01 2026 (3, 2, 'semantic') 102
+Mon Dec 28 00:12:01 2026 (3, 2, 'chrono') 102
+Mon Dec 28 00:12:01 2026 (3, 2, 'random') 102
+Mon Dec 28 00:12:01 2026 (3, 3, 'semantic') 51
+Mon Dec 28 00:12:01 2026 (3, 3, 'chrono') 51
+Mon Dec 28 00:12:01 2026 (3, 3, 'random') 51
+Mon Dec 28 00:12:01 2026 (3, 4, 'semantic') 26
+Mon Dec 28 00:12:01 2026 (3, 4, 'chrono') 26
+Mon Dec 28 00:12:01 2026 (3, 4, 'random') 26
+Mon Dec 28 00:12:13 2026 (4, 2, 'semantic') 133
+Mon Dec 28 00:12:13 2026 (4, 2, 'chrono') 133
+Mon Dec 28 00:12:13 2026 (4, 2, 'random') 133
+Mon Dec 28 00:12:24 2026 (4, 3, 'semantic') 67
+Mon Dec 28 00:12:24 2026 (4, 3, 'chrono') 67
+Mon Dec 28 00:12:24 2026 (4, 3, 'random') 67
+Mon Dec 28 00:12:33 2026 (4, 4, 'semantic') 34
+Mon Dec 28 00:12:33 2026 (4, 4, 'chrono') 34
+Mon Dec 28 00:12:33 2026 (4, 4, 'random') 34
+Mon Dec 28 00:12:33 2026 (5, 2, 'semantic') 123
+Mon Dec 28 00:12:33 2026 (5, 2, 'chrono') 123
+Mon Dec 28 00:12:33 2026 (5, 2, 'random') 123
+Mon Dec 28 00:12:33 2026 (5, 3, 'semantic') 62
+Mon Dec 28 00:12:33 2026 (5, 3, 'chrono') 62
+Mon Dec 28 00:12:33 2026 (5, 3, 'random') 62
+Mon Dec 28 00:12:33 2026 (5, 4, 'semantic') 31
+Mon Dec 28 00:12:33 2026 (5, 4, 'chrono') 31
+Mon Dec 28 00:12:33 2026 (5, 4, 'random') 31
+Mon Dec 28 00:12:33 2026 (6, 2, 'semantic') 125
+Mon Dec 28 00:12:33 2026 (6, 2, 'chrono') 125
+Mon Dec 28 00:12:33 2026 (6, 2, 'random') 125
+Mon Dec 28 00:12:55 2026 (6, 3, 'semantic') 63
+Mon Dec 28 00:12:55 2026 (6, 3, 'chrono') 63
+Mon Dec 28 00:12:55 2026 (6, 3, 'random') 63
+Mon Dec 28 00:12:56 2026 (6, 4, 'semantic') 32
+Mon Dec 28 00:12:56 2026 (6, 4, 'chrono') 32
+Mon Dec 28 00:12:56 2026 (6, 4, 'random') 32
+Mon Dec 28 00:12:56 2026 (7, 2, 'semantic') 109
+Mon Dec 28 00:12:56 2026 (7, 2, 'chrono') 109
+Mon Dec 28 00:12:56 2026 (7, 2, 'random') 109
+Mon Dec 28 00:12:56 2026 (7, 3, 'semantic') 55
+Mon Dec 28 00:12:56 2026 (7, 3, 'chrono') 55
+Mon Dec 28 00:12:56 2026 (7, 3, 'random') 55
+Mon Dec 28 00:12:56 2026 (7, 4, 'semantic') 28
+Mon Dec 28 00:12:56 2026 (7, 4, 'chrono') 28
+Mon Dec 28 00:12:56 2026 (7, 4, 'random') 28
+Mon Dec 28 00:12:56 2026 (8, 2, 'semantic') 91
+Mon Dec 28 00:12:56 2026 (8, 2, 'chrono') 91
+Mon Dec 28 00:12:56 2026 (8, 2, 'random') 91
+Mon Dec 28 00:12:56 2026 (8, 3, 'semantic') 46
+Mon Dec 28 00:12:56 2026 (8, 3, 'chrono') 46
+Mon Dec 28 00:12:56 2026 (8, 3, 'random') 46
+Mon Dec 28 00:12:56 2026 (8, 4, 'semantic') 23
+Mon Dec 28 00:12:56 2026 (8, 4, 'chrono') 23
+Mon Dec 28 00:12:56 2026 (8, 4, 'random') 23
+Mon Dec 28 00:13:17 2026 (9, 2, 'semantic') 116
+Mon Dec 28 00:13:17 2026 (9, 2, 'chrono') 116
+Mon Dec 28 00:13:17 2026 (9, 2, 'random') 116
+Mon Dec 28 00:13:23 2026 (9, 3, 'semantic') 58
+Mon Dec 28 00:13:23 2026 (9, 3, 'chrono') 58
+Mon Dec 28 00:13:23 2026 (9, 3, 'random') 58
+Mon Dec 28 00:13:23 2026 (9, 4, 'semantic') 29
+Mon Dec 28 00:13:23 2026 (9, 4, 'chrono') 29
+Mon Dec 28 00:13:23 2026 (9, 4, 'random') 29
+retrieval 0 81068
+Mon Dec 28 00:13:25 2026 0 987
+/mnt/disk2/wentr/wtr/dmem/runs/tree_diff/20261224_230542/checkpoints/best_haar_tree.pt 22500
+/mnt/disk2/wentr/wtr/dmem/runs/tree_diff/20261226_221603/checkpoints/flow12.pt 20000
+/mnt/disk2/wentr/wtr/dmem/runs/tree_diff/20261224_230542/checkpoints/det12.pt 20000
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  4.01it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  5.93it/s]
+Mon Dec 28 00:13:48 2026 (0, 2, 'semantic') linear 196 0 0.0
+Mon Dec 28 00:14:01 2026 (0, 2, 'semantic') base 196 0 0.0
+Mon Dec 28 00:14:12 2026 (0, 2, 'semantic') det 196 0 0.06
+Mon Dec 28 00:14:27 2026 (0, 2, 'semantic') flow 196 980 2.21
+Mon Dec 28 00:15:12 2026 (0, 2, 'semantic') steiner 196 980 10.02
+Mon Dec 28 00:15:27 2026 (0, 3, 'semantic') linear 196 0 0.0
+Mon Dec 28 00:15:40 2026 (0, 3, 'semantic') base 196 0 0.0
+Mon Dec 28 00:15:54 2026 (0, 3, 'semantic') det 196 0 0.05
+Mon Dec 28 00:16:10 2026 (0, 3, 'semantic') flow 196 980 2.21
+Mon Dec 28 00:17:10 2026 (0, 3, 'semantic') steiner 196 980 13.17
+Mon Dec 28 00:17:44 2026 (0, 3, 'semantic') parent 196 980 6.55
+Mon Dec 28 00:18:34 2026 (0, 3, 'semantic') oracle 196 4912 35.23
+Mon Dec 28 00:19:25 2026 (0, 3, 'semantic') native 196 980 12.89
+Mon Dec 28 00:20:14 2026 (0, 3, 'semantic') sonar 196 980 13.3
+Mon Dec 28 00:21:13 2026 (0, 3, 'semantic') centroid 196 980 13.0
+Mon Dec 28 00:21:51 2026 (0, 3, 'semantic') k3 196 588 9.05
+Mon Dec 28 00:23:25 2026 (0, 3, 'semantic') k8 196 1568 18.36
+Mon Dec 28 00:24:22 2026 (0, 3, 'chrono') chrono 196 980 13.95
+Mon Dec 28 00:25:08 2026 (0, 3, 'random') random 196 980 15.37
+Mon Dec 28 00:25:23 2026 (0, 4, 'semantic') linear 196 0 0.0
+Mon Dec 28 00:25:36 2026 (0, 4, 'semantic') base 196 0 0.0
+Mon Dec 28 00:25:49 2026 (0, 4, 'semantic') det 196 0 0.05
+Mon Dec 28 00:26:05 2026 (0, 4, 'semantic') flow 196 980 2.21
+Mon Dec 28 00:27:11 2026 (0, 4, 'semantic') steiner 196 980 15.95
+Mon Dec 28 00:27:51 2026 (0, 4, 'semantic') parent 196 980 6.53
+Mon Dec 28 00:29:12 2026 (0, 4, 'semantic') oracle 196 8624 65.74
+Mon Dec 28 00:30:18 2026 (0, 4, 'chrono') chrono 196 980 17.12
+Mon Dec 28 00:31:17 2026 (0, 4, 'random') random 196 980 19.11
+Mon Dec 28 00:31:25 2026 (1, 2, 'semantic') linear 105 0 0.0
+Mon Dec 28 00:31:33 2026 (1, 2, 'semantic') base 105 0 0.0
+Mon Dec 28 00:31:38 2026 (1, 2, 'semantic') det 105 0 0.03
+Mon Dec 28 00:31:45 2026 (1, 2, 'semantic') flow 105 525 1.14
+Mon Dec 28 00:32:06 2026 (1, 2, 'semantic') steiner 105 525 5.51
+Mon Dec 28 00:32:15 2026 (1, 3, 'semantic') linear 105 0 0.0
+Mon Dec 28 00:32:23 2026 (1, 3, 'semantic') base 105 0 0.0
+Mon Dec 28 00:32:29 2026 (1, 3, 'semantic') det 105 0 0.03
+Mon Dec 28 00:32:36 2026 (1, 3, 'semantic') flow 105 525 1.14
+Mon Dec 28 00:32:59 2026 (1, 3, 'semantic') steiner 105 525 7.3
+Mon Dec 28 00:33:18 2026 (1, 3, 'semantic') parent 105 525 3.47
+Mon Dec 28 00:33:44 2026 (1, 3, 'semantic') oracle 105 2792 19.87
+Mon Dec 28 00:34:09 2026 (1, 3, 'semantic') native 105 525 6.54
+Mon Dec 28 00:34:32 2026 (1, 3, 'semantic') sonar 105 525 7.06
+Mon Dec 28 00:34:54 2026 (1, 3, 'semantic') centroid 105 525 7.35
+Mon Dec 28 00:35:08 2026 (1, 3, 'semantic') k3 105 315 4.97
+Mon Dec 28 00:35:44 2026 (1, 3, 'semantic') k8 105 840 9.9
+Mon Dec 28 00:36:08 2026 (1, 3, 'chrono') chrono 105 525 7.88
+Mon Dec 28 00:36:32 2026 (1, 3, 'random') random 105 525 8.13
+Mon Dec 28 00:36:41 2026 (1, 4, 'semantic') linear 105 0 0.0
+Mon Dec 28 00:36:49 2026 (1, 4, 'semantic') base 105 0 0.0
+Mon Dec 28 00:36:57 2026 (1, 4, 'semantic') det 105 0 0.03
+Mon Dec 28 00:37:06 2026 (1, 4, 'semantic') flow 105 525 1.14
+Mon Dec 28 00:37:35 2026 (1, 4, 'semantic') steiner 105 525 8.86
+Mon Dec 28 00:37:55 2026 (1, 4, 'semantic') parent 105 525 3.48
+Mon Dec 28 00:38:38 2026 (1, 4, 'semantic') oracle 105 4752 35.77
+Mon Dec 28 00:39:12 2026 (1, 4, 'chrono') chrono 105 525 9.77
+Mon Dec 28 00:39:42 2026 (1, 4, 'random') random 105 525 9.86
+Mon Dec 28 00:39:52 2026 (2, 2, 'semantic') linear 193 0 0.0
+Mon Dec 28 00:40:01 2026 (2, 2, 'semantic') base 193 0 0.0
+Mon Dec 28 00:40:09 2026 (2, 2, 'semantic') det 193 0 0.05
+Mon Dec 28 00:40:23 2026 (2, 2, 'semantic') flow 193 965 2.21
+Mon Dec 28 00:41:06 2026 (2, 2, 'semantic') steiner 193 965 10.6
+Mon Dec 28 00:41:19 2026 (2, 3, 'semantic') linear 193 0 0.0
+Mon Dec 28 00:41:30 2026 (2, 3, 'semantic') base 193 0 0.0
+Mon Dec 28 00:41:38 2026 (2, 3, 'semantic') det 193 0 0.05
+Mon Dec 28 00:41:48 2026 (2, 3, 'semantic') flow 193 965 2.21
+Mon Dec 28 00:42:36 2026 (2, 3, 'semantic') steiner 193 965 13.73
+Mon Dec 28 00:43:05 2026 (2, 3, 'semantic') parent 193 965 6.61
+Mon Dec 28 00:43:54 2026 (2, 3, 'semantic') oracle 193 5136 36.5
+Mon Dec 28 00:44:50 2026 (2, 3, 'semantic') native 193 965 12.63
+Mon Dec 28 00:45:38 2026 (2, 3, 'semantic') sonar 193 965 13.94
+Mon Dec 28 00:46:27 2026 (2, 3, 'semantic') centroid 193 965 13.8
+Mon Dec 28 00:46:52 2026 (2, 3, 'semantic') k3 193 579 9.54
+Mon Dec 28 00:48:08 2026 (2, 3, 'semantic') k8 193 1544 18.8
+Mon Dec 28 00:48:55 2026 (2, 3, 'chrono') chrono 193 965 15.01
+Mon Dec 28 00:49:38 2026 (2, 3, 'random') random 193 965 15.31
+Mon Dec 28 00:49:49 2026 (2, 4, 'semantic') linear 193 0 0.0
+Mon Dec 28 00:50:00 2026 (2, 4, 'semantic') base 193 0 0.0
+Mon Dec 28 00:50:09 2026 (2, 4, 'semantic') det 193 0 0.06
+Mon Dec 28 00:50:22 2026 (2, 4, 'semantic') flow 193 965 2.21
+Mon Dec 28 00:51:15 2026 (2, 4, 'semantic') steiner 193 965 16.69
+Mon Dec 28 00:51:43 2026 (2, 4, 'semantic') parent 193 965 6.58
+Mon Dec 28 00:52:59 2026 (2, 4, 'semantic') oracle 193 9024 67.93
+Mon Dec 28 00:53:55 2026 (2, 4, 'chrono') chrono 193 965 18.52
+Mon Dec 28 00:54:36 2026 (2, 4, 'random') random 193 965 19.29
+Mon Dec 28 00:54:50 2026 (3, 2, 'semantic') linear 260 0 0.0
+Mon Dec 28 00:55:04 2026 (3, 2, 'semantic') base 260 0 0.0
+Mon Dec 28 00:55:18 2026 (3, 2, 'semantic') det 260 0 0.07
+Mon Dec 28 00:55:36 2026 (3, 2, 'semantic') flow 260 1300 2.89
+Mon Dec 28 00:56:30 2026 (3, 2, 'semantic') steiner 260 1300 13.31
+Mon Dec 28 00:56:48 2026 (3, 3, 'semantic') linear 260 0 0.0
+Mon Dec 28 00:57:02 2026 (3, 3, 'semantic') base 260 0 0.0
+Mon Dec 28 00:57:17 2026 (3, 3, 'semantic') det 260 0 0.07
+Mon Dec 28 00:57:36 2026 (3, 3, 'semantic') flow 260 1300 2.89
+Mon Dec 28 00:58:45 2026 (3, 3, 'semantic') steiner 260 1300 17.71
+Mon Dec 28 00:59:33 2026 (3, 3, 'semantic') parent 260 1300 8.64
+Mon Dec 28 01:00:38 2026 (3, 3, 'semantic') oracle 260 6688 47.66
+Mon Dec 28 01:01:51 2026 (3, 3, 'semantic') native 260 1300 17.22
+Mon Dec 28 01:03:04 2026 (3, 3, 'semantic') sonar 260 1300 18.04
+Mon Dec 28 01:04:17 2026 (3, 3, 'semantic') centroid 260 1300 17.79
+Mon Dec 28 01:04:58 2026 (3, 3, 'semantic') k3 260 780 12.02
+Mon Dec 28 01:06:53 2026 (3, 3, 'semantic') k8 260 2080 24.41
+Mon Dec 28 01:07:51 2026 (3, 3, 'chrono') chrono 260 1300 19.85
+Mon Dec 28 01:09:02 2026 (3, 3, 'random') random 260 1300 20.7
+Mon Dec 28 01:09:17 2026 (3, 4, 'semantic') linear 260 0 0.0
+Mon Dec 28 01:09:32 2026 (3, 4, 'semantic') base 260 0 0.0
+Mon Dec 28 01:09:45 2026 (3, 4, 'semantic') det 260 0 0.07
+Mon Dec 28 01:10:03 2026 (3, 4, 'semantic') flow 260 1300 2.89
+Mon Dec 28 01:11:31 2026 (3, 4, 'semantic') steiner 260 1300 21.52
+Mon Dec 28 01:12:17 2026 (3, 4, 'semantic') parent 260 1300 8.66
+Mon Dec 28 01:14:01 2026 (3, 4, 'semantic') oracle 260 11440 85.71
+Mon Dec 28 01:15:21 2026 (3, 4, 'chrono') chrono 260 1300 24.53
+Mon Dec 28 01:16:38 2026 (3, 4, 'random') random 260 1300 25.63
+Mon Dec 28 01:16:53 2026 (4, 2, 'semantic') linear 241 0 0.0
+Mon Dec 28 01:17:06 2026 (4, 2, 'semantic') base 241 0 0.0
+Mon Dec 28 01:17:18 2026 (4, 2, 'semantic') det 241 0 0.06
+Mon Dec 28 01:17:32 2026 (4, 2, 'semantic') flow 241 1205 2.56
+Mon Dec 28 01:18:23 2026 (4, 2, 'semantic') steiner 241 1205 12.05
+Mon Dec 28 01:18:43 2026 (4, 3, 'semantic') linear 241 0 0.0
+Mon Dec 28 01:18:59 2026 (4, 3, 'semantic') base 241 0 0.0
+Mon Dec 28 01:19:14 2026 (4, 3, 'semantic') det 241 0 0.06
+Mon Dec 28 01:19:33 2026 (4, 3, 'semantic') flow 241 1205 2.57
+Mon Dec 28 01:20:37 2026 (4, 3, 'semantic') steiner 241 1205 15.9
+Mon Dec 28 01:21:22 2026 (4, 3, 'semantic') parent 241 1205 7.74
+Mon Dec 28 01:22:26 2026 (4, 3, 'semantic') oracle 241 6112 43.36
+Mon Dec 28 01:23:31 2026 (4, 3, 'semantic') native 241 1205 15.27
+Mon Dec 28 01:24:31 2026 (4, 3, 'semantic') sonar 241 1205 16.5
+Mon Dec 28 01:25:30 2026 (4, 3, 'semantic') centroid 241 1205 15.91
+Mon Dec 28 01:26:10 2026 (4, 3, 'semantic') k3 241 723 10.81
+Mon Dec 28 01:27:57 2026 (4, 3, 'semantic') k8 241 1928 22.68
+Mon Dec 28 01:28:53 2026 (4, 3, 'chrono') chrono 241 1205 17.33
+Mon Dec 28 01:29:48 2026 (4, 3, 'random') random 241 1205 18.81
+Mon Dec 28 01:30:07 2026 (4, 4, 'semantic') linear 241 0 0.0
+Mon Dec 28 01:30:23 2026 (4, 4, 'semantic') base 241 0 0.0
+Mon Dec 28 01:30:38 2026 (4, 4, 'semantic') det 241 0 0.06
+Mon Dec 28 01:30:56 2026 (4, 4, 'semantic') flow 241 1205 2.57
+Mon Dec 28 01:32:15 2026 (4, 4, 'semantic') steiner 241 1205 19.64
+Mon Dec 28 01:33:05 2026 (4, 4, 'semantic') parent 241 1205 7.76
+Mon Dec 28 01:34:41 2026 (4, 4, 'semantic') oracle 241 10672 80.0
+Mon Dec 28 01:36:00 2026 (4, 4, 'chrono') chrono 241 1205 21.24
+Mon Dec 28 01:37:14 2026 (4, 4, 'random') random 241 1205 23.21
+Mon Dec 28 01:37:26 2026 (5, 2, 'semantic') linear 158 0 0.0
+Mon Dec 28 01:37:35 2026 (5, 2, 'semantic') base 158 0 0.0
+Mon Dec 28 01:37:45 2026 (5, 2, 'semantic') det 158 0 0.04
+Mon Dec 28 01:37:59 2026 (5, 2, 'semantic') flow 158 790 1.72
+Mon Dec 28 01:38:34 2026 (5, 2, 'semantic') steiner 158 790 8.39
+Mon Dec 28 01:38:48 2026 (5, 3, 'semantic') linear 158 0 0.0
+Mon Dec 28 01:39:00 2026 (5, 3, 'semantic') base 158 0 0.0
+Mon Dec 28 01:39:09 2026 (5, 3, 'semantic') det 158 0 0.04
+Mon Dec 28 01:39:22 2026 (5, 3, 'semantic') flow 158 790 1.72
+Mon Dec 28 01:40:00 2026 (5, 3, 'semantic') steiner 158 790 11.01
+Mon Dec 28 01:40:29 2026 (5, 3, 'semantic') parent 158 790 5.25
+Mon Dec 28 01:41:10 2026 (5, 3, 'semantic') oracle 158 4288 30.17
+Mon Dec 28 01:41:48 2026 (5, 3, 'semantic') native 158 790 9.91
+Mon Dec 28 01:42:30 2026 (5, 3, 'semantic') sonar 158 790 11.23
+Mon Dec 28 01:43:06 2026 (5, 3, 'semantic') centroid 158 790 11.06
+Mon Dec 28 01:43:31 2026 (5, 3, 'semantic') k3 158 474 7.39
+Mon Dec 28 01:44:33 2026 (5, 3, 'semantic') k8 158 1264 15.21
+Mon Dec 28 01:45:15 2026 (5, 3, 'chrono') chrono 158 790 11.56
+Mon Dec 28 01:45:47 2026 (5, 3, 'random') random 158 790 12.54
+Mon Dec 28 01:45:59 2026 (5, 4, 'semantic') linear 158 0 0.0
+Mon Dec 28 01:46:10 2026 (5, 4, 'semantic') base 158 0 0.0
+Mon Dec 28 01:46:20 2026 (5, 4, 'semantic') det 158 0 0.04
+Mon Dec 28 01:46:32 2026 (5, 4, 'semantic') flow 158 790 1.72
+Mon Dec 28 01:47:19 2026 (5, 4, 'semantic') steiner 158 790 13.68
+Mon Dec 28 01:47:46 2026 (5, 4, 'semantic') parent 158 790 5.27
+Mon Dec 28 01:48:58 2026 (5, 4, 'semantic') oracle 158 7968 60.33
+Mon Dec 28 01:49:45 2026 (5, 4, 'chrono') chrono 158 790 14.62
+Mon Dec 28 01:50:28 2026 (5, 4, 'random') random 158 790 15.48
+Mon Dec 28 01:50:43 2026 (6, 2, 'semantic') linear 188 0 0.0
+Mon Dec 28 01:50:55 2026 (6, 2, 'semantic') base 188 0 0.0
+Mon Dec 28 01:51:06 2026 (6, 2, 'semantic') det 188 0 0.05
+Mon Dec 28 01:51:22 2026 (6, 2, 'semantic') flow 188 940 1.98
+Mon Dec 28 01:52:04 2026 (6, 2, 'semantic') steiner 188 940 9.36
+Mon Dec 28 01:52:21 2026 (6, 3, 'semantic') linear 188 0 0.0
+Mon Dec 28 01:52:35 2026 (6, 3, 'semantic') base 188 0 0.0
+Mon Dec 28 01:52:50 2026 (6, 3, 'semantic') det 188 0 0.05
+Mon Dec 28 01:53:05 2026 (6, 3, 'semantic') flow 188 940 1.98
+Mon Dec 28 01:53:55 2026 (6, 3, 'semantic') steiner 188 940 12.48
+Mon Dec 28 01:54:28 2026 (6, 3, 'semantic') parent 188 940 5.96
+Mon Dec 28 01:55:20 2026 (6, 3, 'semantic') oracle 188 4920 34.71
+Mon Dec 28 01:56:08 2026 (6, 3, 'semantic') native 188 940 12.67
+Mon Dec 28 01:57:00 2026 (6, 3, 'semantic') sonar 188 940 12.54
+Mon Dec 28 01:57:52 2026 (6, 3, 'semantic') centroid 188 940 12.68
+Mon Dec 28 01:58:26 2026 (6, 3, 'semantic') k3 188 564 8.15
+Mon Dec 28 01:59:46 2026 (6, 3, 'semantic') k8 188 1504 17.44
+Mon Dec 28 02:00:36 2026 (6, 3, 'chrono') chrono 188 940 13.46
+Mon Dec 28 02:01:24 2026 (6, 3, 'random') random 188 940 14.17
+Mon Dec 28 02:01:41 2026 (6, 4, 'semantic') linear 188 0 0.0
+Mon Dec 28 02:01:55 2026 (6, 4, 'semantic') base 188 0 0.0
+Mon Dec 28 02:02:07 2026 (6, 4, 'semantic') det 188 0 0.05
+Mon Dec 28 02:02:22 2026 (6, 4, 'semantic') flow 188 940 1.99
+Mon Dec 28 02:03:19 2026 (6, 4, 'semantic') steiner 188 940 15.35
+Mon Dec 28 02:03:57 2026 (6, 4, 'semantic') parent 188 940 6.03
+Mon Dec 28 02:05:18 2026 (6, 4, 'semantic') oracle 188 8880 66.69
+Mon Dec 28 02:06:13 2026 (6, 4, 'chrono') chrono 188 940 17.49
+Mon Dec 28 02:07:09 2026 (6, 4, 'random') random 188 940 17.72
+Mon Dec 28 02:07:21 2026 (7, 2, 'semantic') linear 239 0 0.0
+Mon Dec 28 02:07:35 2026 (7, 2, 'semantic') base 239 0 0.0
+Mon Dec 28 02:07:49 2026 (7, 2, 'semantic') det 239 0 0.06
+Mon Dec 28 02:08:04 2026 (7, 2, 'semantic') flow 239 1195 2.54
+Mon Dec 28 02:08:57 2026 (7, 2, 'semantic') steiner 239 1195 12.05
+Mon Dec 28 02:09:13 2026 (7, 3, 'semantic') linear 239 0 0.0
+Mon Dec 28 02:09:27 2026 (7, 3, 'semantic') base 239 0 0.0
+Mon Dec 28 02:09:40 2026 (7, 3, 'semantic') det 239 0 0.06
+Mon Dec 28 02:09:56 2026 (7, 3, 'semantic') flow 239 1195 2.54
+Mon Dec 28 02:10:59 2026 (7, 3, 'semantic') steiner 239 1195 15.83
+Mon Dec 28 02:11:46 2026 (7, 3, 'semantic') parent 239 1195 7.7
+Mon Dec 28 02:12:44 2026 (7, 3, 'semantic') oracle 239 6016 42.85
+Mon Dec 28 02:13:50 2026 (7, 3, 'semantic') native 239 1195 15.52
+Mon Dec 28 02:14:52 2026 (7, 3, 'semantic') sonar 239 1195 16.35
+Mon Dec 28 02:15:52 2026 (7, 3, 'semantic') centroid 239 1195 15.82
+Mon Dec 28 02:16:31 2026 (7, 3, 'semantic') k3 239 717 10.81
+Mon Dec 28 02:18:08 2026 (7, 3, 'semantic') k8 239 1912 22.38
+Mon Dec 28 02:19:07 2026 (7, 3, 'chrono') chrono 239 1195 17.66
+Mon Dec 28 02:20:03 2026 (7, 3, 'random') random 239 1195 18.3
+Mon Dec 28 02:20:18 2026 (7, 4, 'semantic') linear 239 0 0.0
+Mon Dec 28 02:20:30 2026 (7, 4, 'semantic') base 239 0 0.0
+Mon Dec 28 02:20:41 2026 (7, 4, 'semantic') det 239 0 0.06
+Mon Dec 28 02:20:56 2026 (7, 4, 'semantic') flow 239 1195 2.54
+Mon Dec 28 02:22:11 2026 (7, 4, 'semantic') steiner 239 1195 19.52
+Mon Dec 28 02:22:50 2026 (7, 4, 'semantic') parent 239 1195 7.72
+Mon Dec 28 02:24:29 2026 (7, 4, 'semantic') oracle 239 10976 83.87
+Mon Dec 28 02:25:29 2026 (7, 4, 'chrono') chrono 239 1195 22.05
+Mon Dec 28 02:26:35 2026 (7, 4, 'random') random 239 1195 23.23
+Mon Dec 28 02:26:46 2026 (8, 2, 'semantic') linear 193 0 0.0
+Mon Dec 28 02:26:58 2026 (8, 2, 'semantic') base 193 0 0.0
+Mon Dec 28 02:27:09 2026 (8, 2, 'semantic') det 193 0 0.05
+Mon Dec 28 02:27:24 2026 (8, 2, 'semantic') flow 193 965 2.22
+Mon Dec 28 02:28:02 2026 (8, 2, 'semantic') steiner 193 965 10.61
+Mon Dec 28 02:28:17 2026 (8, 3, 'semantic') linear 193 0 0.0
+Mon Dec 28 02:28:30 2026 (8, 3, 'semantic') base 193 0 0.0
+Mon Dec 28 02:28:42 2026 (8, 3, 'semantic') det 193 0 0.06
+Mon Dec 28 02:28:56 2026 (8, 3, 'semantic') flow 193 965 2.24
+Mon Dec 28 02:29:54 2026 (8, 3, 'semantic') steiner 193 965 14.01
+Mon Dec 28 02:30:34 2026 (8, 3, 'semantic') parent 193 965 6.79
+Mon Dec 28 02:31:25 2026 (8, 3, 'semantic') oracle 193 4936 36.63
+Mon Dec 28 02:32:16 2026 (8, 3, 'semantic') native 193 965 13.3
+Mon Dec 28 02:33:08 2026 (8, 3, 'semantic') sonar 193 965 13.83
+Mon Dec 28 02:34:06 2026 (8, 3, 'semantic') centroid 193 965 13.48
+Mon Dec 28 02:34:39 2026 (8, 3, 'semantic') k3 193 579 9.38
+Mon Dec 28 02:36:05 2026 (8, 3, 'semantic') k8 193 1544 18.81
+Mon Dec 28 02:37:01 2026 (8, 3, 'chrono') chrono 193 965 14.54
+Mon Dec 28 02:37:51 2026 (8, 3, 'random') random 193 965 15.78
+Mon Dec 28 02:38:04 2026 (8, 4, 'semantic') linear 193 0 0.0
+Mon Dec 28 02:38:17 2026 (8, 4, 'semantic') base 193 0 0.0
+Mon Dec 28 02:38:29 2026 (8, 4, 'semantic') det 193 0 0.06
+Mon Dec 28 02:38:44 2026 (8, 4, 'semantic') flow 193 965 2.24
+Mon Dec 28 02:39:54 2026 (8, 4, 'semantic') steiner 193 965 16.72
+Mon Dec 28 02:40:27 2026 (8, 4, 'semantic') parent 193 965 6.75
+Mon Dec 28 02:41:44 2026 (8, 4, 'semantic') oracle 193 8080 64.4
+Mon Dec 28 02:42:47 2026 (8, 4, 'chrono') chrono 193 965 18.21
+Mon Dec 28 02:43:44 2026 (8, 4, 'random') random 193 965 19.07
+Mon Dec 28 02:44:01 2026 (9, 2, 'semantic') linear 201 0 0.0
+Mon Dec 28 02:44:18 2026 (9, 2, 'semantic') base 201 0 0.0
+Mon Dec 28 02:44:31 2026 (9, 2, 'semantic') det 201 0 0.06
+Mon Dec 28 02:44:49 2026 (9, 2, 'semantic') flow 201 1005 2.24
+Mon Dec 28 02:45:35 2026 (9, 2, 'semantic') steiner 201 1005 10.75
+Mon Dec 28 02:45:54 2026 (9, 3, 'semantic') linear 201 0 0.0
+Mon Dec 28 02:46:10 2026 (9, 3, 'semantic') base 201 0 0.0
+Mon Dec 28 02:46:28 2026 (9, 3, 'semantic') det 201 0 0.06
+Mon Dec 28 02:46:47 2026 (9, 3, 'semantic') flow 201 1005 2.25
+Mon Dec 28 02:47:45 2026 (9, 3, 'semantic') steiner 201 1005 14.4
+Mon Dec 28 02:48:29 2026 (9, 3, 'semantic') parent 201 1005 6.83
+Mon Dec 28 02:49:30 2026 (9, 3, 'semantic') oracle 201 5408 39.57
+Mon Dec 28 02:50:35 2026 (9, 3, 'semantic') native 201 1005 13.41
+Mon Dec 28 02:51:35 2026 (9, 3, 'semantic') sonar 201 1005 14.22
+Mon Dec 28 02:52:34 2026 (9, 3, 'semantic') centroid 201 1005 14.06
+Mon Dec 28 02:53:09 2026 (9, 3, 'semantic') k3 201 603 9.6
+Mon Dec 28 02:54:45 2026 (9, 3, 'semantic') k8 201 1608 19.75
+Mon Dec 28 02:55:44 2026 (9, 3, 'chrono') chrono 201 1005 14.65
+Mon Dec 28 02:56:41 2026 (9, 3, 'random') random 201 1005 16.34
+Mon Dec 28 02:56:59 2026 (9, 4, 'semantic') linear 201 0 0.0
+Mon Dec 28 02:57:14 2026 (9, 4, 'semantic') base 201 0 0.0
+Mon Dec 28 02:57:29 2026 (9, 4, 'semantic') det 201 0 0.06
+Mon Dec 28 02:57:48 2026 (9, 4, 'semantic') flow 201 1005 2.27
+Mon Dec 28 02:58:55 2026 (9, 4, 'semantic') steiner 201 1005 17.69
+Mon Dec 28 02:59:38 2026 (9, 4, 'semantic') parent 201 1005 6.68
+Mon Dec 28 03:01:06 2026 (9, 4, 'semantic') oracle 201 9440 71.92
+Mon Dec 28 03:02:15 2026 (9, 4, 'chrono') chrono 201 1005 18.49
+Mon Dec 28 03:03:21 2026 (9, 4, 'random') random 201 1005 19.63
+Mon Dec 28 03:03:23 2026 0 335
+Mon Dec 28 03:03:37 2026 0 flat 392
+Mon Dec 28 03:03:37 2026 0 259
+Mon Dec 28 03:03:48 2026 1 flat 210
+Mon Dec 28 03:03:48 2026 0 513
+Mon Dec 28 03:04:09 2026 2 flat 386
+Mon Dec 28 03:04:09 2026 0 407
+Mon Dec 28 03:04:27 2026 3 flat 520
+Mon Dec 28 03:04:27 2026 0 529
+Mon Dec 28 03:04:47 2026 4 flat 482
+Mon Dec 28 03:04:48 2026 0 490
+Mon Dec 28 03:05:07 2026 5 flat 316
+Mon Dec 28 03:05:07 2026 0 500
+Mon Dec 28 03:05:27 2026 6 flat 376
+Mon Dec 28 03:05:27 2026 0 434
+Mon Dec 28 03:05:45 2026 7 flat 478
+Mon Dec 28 03:05:45 2026 0 364
+Mon Dec 28 03:06:00 2026 8 flat 386
+Mon Dec 28 03:06:01 2026 0 463
+Mon Dec 28 03:06:22 2026 9 flat 402

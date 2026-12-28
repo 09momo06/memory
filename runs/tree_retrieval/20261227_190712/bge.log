@@ -1,0 +1,55 @@
+Sun Dec 27 19:09:04 2026 bge waiting without CUDA 4135 MiB free
+Sun Dec 27 19:10:35 2026 bge waiting without CUDA 4135 MiB free
+Sun Dec 27 19:12:05 2026 bge waiting without CUDA 4135 MiB free
+Sun Dec 27 19:13:35 2026 bge waiting without CUDA 4135 MiB free
+Sun Dec 27 19:15:05 2026 bge waiting without CUDA 4135 MiB free
+Sun Dec 27 19:16:35 2026 bge waiting without CUDA 4135 MiB free
+Sun Dec 27 19:18:05 2026 bge waiting without CUDA 4135 MiB free
+Sun Dec 27 19:19:35 2026 bge waiting without CUDA 4129 MiB free
+Sun Dec 27 19:21:05 2026 bge waiting without CUDA 4129 MiB free
+Sun Dec 27 19:22:36 2026 bge waiting without CUDA 4129 MiB free
+Sun Dec 27 19:24:06 2026 bge waiting without CUDA 4129 MiB free
+Sun Dec 27 19:25:36 2026 bge waiting without CUDA 4129 MiB free
+Sun Dec 27 19:27:06 2026 bge waiting without CUDA 4129 MiB free
+Sun Dec 27 19:28:36 2026 bge waiting without CUDA 4129 MiB free
+Sun Dec 27 19:30:06 2026 bge waiting without CUDA 4129 MiB free
+Sun Dec 27 19:31:36 2026 bge waiting without CUDA 4129 MiB free
+Sun Dec 27 19:33:06 2026 bge waiting without CUDA 4129 MiB free
+Sun Dec 27 19:34:37 2026 bge waiting without CUDA 4129 MiB free
+Sun Dec 27 19:36:07 2026 bge waiting without CUDA 4129 MiB free
+Sun Dec 27 19:37:37 2026 bge waiting without CUDA 4129 MiB free
+Sun Dec 27 19:39:07 2026 bge waiting without CUDA 4129 MiB free
+Sun Dec 27 19:40:37 2026 bge waiting without CUDA 4129 MiB free
+Sun Dec 27 19:42:07 2026 bge waiting without CUDA 4129 MiB free
+Sun Dec 27 19:43:37 2026 bge waiting without CUDA 4129 MiB free
+Sun Dec 27 19:45:07 2026 bge waiting without CUDA 4129 MiB free
+Sun Dec 27 19:46:37 2026 bge waiting without CUDA 4129 MiB free
+Sun Dec 27 19:48:08 2026 bge waiting without CUDA 4129 MiB free
+Sun Dec 27 19:49:38 2026 bge waiting without CUDA 4129 MiB free
+Sun Dec 27 19:51:08 2026 bge waiting without CUDA 4129 MiB free
+Sun Dec 27 19:52:38 2026 bge waiting without CUDA 4129 MiB free
+Sun Dec 27 19:54:08 2026 bge waiting without CUDA 4129 MiB free
+Sun Dec 27 19:55:38 2026 bge waiting without CUDA 4129 MiB free
+Sun Dec 27 19:57:08 2026 bge waiting without CUDA 4129 MiB free
+Sun Dec 27 19:58:38 2026 bge waiting without CUDA 4129 MiB free
+Sun Dec 27 20:00:09 2026 bge waiting without CUDA 4129 MiB free
+Sun Dec 27 20:01:39 2026 bge waiting without CUDA 4129 MiB free
+Sun Dec 27 20:03:09 2026 bge waiting without CUDA 4129 MiB free
+Sun Dec 27 20:04:39 2026 bge waiting without CUDA 4129 MiB free
+Sun Dec 27 20:06:09 2026 bge waiting without CUDA 4129 MiB free
+Sun Dec 27 20:07:39 2026 bge waiting without CUDA 4129 MiB free
+Sun Dec 27 20:09:09 2026 bge waiting without CUDA 4129 MiB free
+Sun Dec 27 20:10:39 2026 bge waiting without CUDA 4129 MiB free
+Sun Dec 27 20:12:09 2026 bge waiting without CUDA 4129 MiB free
+Sun Dec 27 20:13:39 2026 bge waiting without CUDA 4129 MiB free
+Sun Dec 27 20:15:10 2026 bge waiting without CUDA 4129 MiB free
+Sun Dec 27 20:16:40 2026 bge waiting without CUDA 4129 MiB free
+Sun Dec 27 20:18:10 2026 bge waiting without CUDA 4129 MiB free
+Sun Dec 27 20:19:40 2026 bge waiting without CUDA 4129 MiB free
+Sun Dec 27 20:21:10 2026 bge waiting without CUDA 4129 MiB free
+Traceback (most recent call last):
+  File "/mnt/disk2/wentr/wtr/dmem/improvements/tree_retrieval_v1/bge_cache.py", line 28, in <module>
+    encode=Encoder(select_gpu('bge'))
+  File "/mnt/disk2/wentr/wtr/dmem/improvements/tree_retrieval_v1/common.py", line 54, in select_gpu
+    time.sleep(90)
+KeyboardInterrupt

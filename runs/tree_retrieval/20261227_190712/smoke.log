@@ -1,0 +1,8 @@
+/mnt/disk2/wentr/wtr/dmem/runs/tree_diff/20261224_230542/checkpoints/best_haar_tree.pt 22500
+valid <class 'model_haar_tree.HaarTree'> 12723 tensor(1172) tensor(0.9969) tensor(0.9659) 0.18321150541305542
+valid <class 'model_router.CrossSpaceMultiFacetRouter'> 12723 tensor(1172) tensor(0.9864) tensor(0.8524) 0.010453509166836739
+amp loss tensor(2.5919)
+/mnt/disk2/wentr/wtr/dmem/runs/tree_diff/20261226_221603/checkpoints/flow12.pt 20000
+steiner torch.Size([2, 5, 4, 1024]) [5, 5] 1.2630994319915771
+parent torch.Size([2, 5, 4, 1024]) [5, 5] 1.0331119298934937
+oracle torch.Size([2, 5, 4, 1024]) [16, 24] 1.2593580484390259

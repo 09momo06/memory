@@ -1,0 +1,7 @@
+{
+  "model": "/mnt/disk1/hf_models/bge-m3",
+  "device": "cpu",
+  "dtype": "fp16",
+  "train": 454144,
+  "valid": 12896
+}
