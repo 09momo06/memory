@@ -6,13 +6,13 @@
 
 ---
 
-# 当前主线任务导航（2026-12-27 更新）
+# 当前主线任务导航（2026-12-28 更新）
 
-1. **当前唯一主执行规范**：请直接阅读并严格执行根目录下的 `AGENT_STEP2_TREE_RETRIEVAL_执行书.md`（Step 2：基于压缩潜树的自顶向下 Query 路由与局部斯坦纳子树流扩散还原 `Tree-Routed Selective Flow-DiffAE`）。
+1. **当前唯一主执行规范**：请直接阅读并严格执行根目录下的 `AGENT_V2_SPLIT_FLOW_DIFF_执行书.md`（v2.0 治本重训版：彻底废除 Stage 1 小树自编码 + Stage 2 叶子修图的两阶段拼接，实现真正的**单扩散模型正向去噪压缩、逆过程加噪还原 `Single-Model Split-Flow Diffusion Tree`**，同时完成 `D = 8 → 1` 深度专名数字突破检验与 `LoCoMo-10` 压缩树检索问答闭环验证）。
 2. **新代码与新实验输出位置**：
-   - 新增代码统一写在 `improvements/tree_retrieval_v1/`；
-   - 运行产物统一写在新的 `runs/tree_retrieval/<NEW_RUN_ID>/`；
-   - **直接只读复用**已验证完毕的一阶段资产：`runs/tree_diff/20261224_112747/`（切块与归一化统计）、`runs/tree_diff/20261224_230542/`（`pca.pt`、`kl.pt`、`checkpoints/best_haar_tree.pt`、`checkpoints/det12.pt`）、`runs/tree_diff/20261226_221603/`（`flow_residual_scales.json`、`checkpoints/flow12.pt`）以及本地模型 `/home/wentr/wtr/dmem/.cache/models/sonar_hf/`、`/mnt/disk1/hf_models/bge-m3`、`/mnt/disk1/hf_models/Llama-3.1-8B-Instruct`（无需重跑 Stage 1 或 Stage 2 主干！）；
+   - 新增代码统一写在 `improvements/split_flow_v2/`；
+   - 运行产物统一写在新的 `runs/split_flow_v2/<NEW_RUN_ID>/`；
+   - **只读复用基础数据与参照基线**：`data/`、`runs/tree_diff/20261224_112747/`（切块与归一化统计）、`runs/tree_diff/20261224_230542/`（`pca.pt`、`kl.pt`、`trees/`、`linear.json`）、`runs/tree_diff/20261226_221603/`（`v1.2b` 对照基准）、`runs/tree_retrieval/20261227_190712/`（已缓存的 `bge_*.npy` 与 `Step 2` 旧版对照基准），以及本地模型 `/home/wentr/wtr/dmem/.cache/models/sonar_hf/`、`/mnt/disk1/hf_models/bge-m3`、`/mnt/disk1/hf_models/Llama-3.1-8B-Instruct`；
    - Python 环境统一使用 `/home/wentr/wtr/dmem/.conda/envs/dmem_dlm/bin/python`。
 3. **历史归档与前序阶段保护**：
-   - `data/`、`archive_20261215/`、`improvements/dlm_tree_v1/`、`improvements/tree_diff_v1/`、`improvements/tree_diff_v1_1/`、`improvements/tree_diff_v1_2/`、`improvements/tree_diff_v1_2b/` 及所有既有 `runs/` 子目录（含 `20261224_230542` 与 `20261226_221603`）均为只读保护资产，**不要修改、覆盖或删除其中的文件**。
+   - `data/`、`archive_20261215/`、`improvements/dlm_tree_v1/`、`improvements/tree_diff_v1*`、`improvements/tree_retrieval_v1/` 及所有既有 `runs/` 子目录均为只读保护资产，**不要修改、覆盖或删除其中的文件**。
