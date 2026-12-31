@@ -1,0 +1,11 @@
+{
+  "seed": 20261228,
+  "convs": 1200,
+  "sentences": 64000,
+  "leaves": 20889,
+  "pool": 3769,
+  "used": 2400,
+  "train_overlap": 0,
+  "source": "MSC train",
+  "ast": true
+}

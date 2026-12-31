@@ -1,0 +1,6 @@
+{
+  "rows": 106596,
+  "unique_prompts": 106039,
+  "identical_reference_prompts": 21632,
+  "reader": "/mnt/disk1/hf_models/Llama-3.1-8B-Instruct"
+}

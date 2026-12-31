@@ -1,0 +1,39 @@
+{
+  "split": "MSC valid",
+  "query_count": 12723,
+  "roots": 624,
+  "parameters": 40655872,
+  "random": 0.012182660400867462,
+  "history": [
+    {
+      "step": 2000,
+      "pooled_recall5": 0.8255128264427185
+    },
+    {
+      "step": 4000,
+      "pooled_recall5": 0.8734574913978577
+    },
+    {
+      "step": 6000,
+      "pooled_recall5": 0.8788021206855774
+    },
+    {
+      "step": 8000,
+      "pooled_recall5": 0.8777803778648376
+    },
+    {
+      "step": 10000,
+      "pooled_recall5": 0.8748722672462463
+    },
+    {
+      "step": 12000,
+      "pooled_recall5": 0.8696061968803406
+    }
+  ],
+  "best": 0.8788021206855774,
+  "best_row": {
+    "step": 6000,
+    "pooled_recall5": 0.8788021206855774
+  },
+  "pass": true
+}

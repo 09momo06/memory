@@ -1,0 +1,32 @@
+{
+  "baseline": {
+    "step": 7001,
+    "aug": 0,
+    "loss": 0.2989809811115265,
+    "grad_norm": 0.10795950144529343,
+    "seconds": 44.41768743598368
+  },
+  "candidate": {
+    "step": 7001,
+    "aug": 0,
+    "loss": 0.2989809811115265,
+    "grad_norm": 0.10795950144529343,
+    "seconds": 40.07744709099643
+  },
+  "plan": [
+    0,
+    0,
+    4,
+    4
+  ],
+  "matching_gradients": 88,
+  "exact": [
+    "forward",
+    "grad",
+    "weights",
+    "ema",
+    "adam",
+    "state"
+  ],
+  "max_abs_diff": 0.0
+}

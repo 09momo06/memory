@@ -1,0 +1,273 @@
+Wed Dec 30 11:57:54 2026 (0, 2, 'semantic') 84
+Wed Dec 30 11:57:54 2026 (0, 2, 'chrono') 84
+Wed Dec 30 11:57:54 2026 (0, 2, 'random') 84
+Wed Dec 30 11:57:55 2026 (0, 3, 'semantic') 42
+Wed Dec 30 11:57:55 2026 (0, 3, 'chrono') 42
+Wed Dec 30 11:57:55 2026 (0, 3, 'random') 42
+Wed Dec 30 11:57:55 2026 (0, 4, 'semantic') 21
+Wed Dec 30 11:57:55 2026 (0, 4, 'chrono') 21
+Wed Dec 30 11:57:55 2026 (0, 4, 'random') 21
+Wed Dec 30 11:57:55 2026 (1, 2, 'semantic') 65
+Wed Dec 30 11:57:55 2026 (1, 2, 'chrono') 65
+Wed Dec 30 11:57:55 2026 (1, 2, 'random') 65
+Wed Dec 30 11:57:55 2026 (1, 3, 'semantic') 33
+Wed Dec 30 11:57:55 2026 (1, 3, 'chrono') 33
+Wed Dec 30 11:57:55 2026 (1, 3, 'random') 33
+Wed Dec 30 11:57:55 2026 (1, 4, 'semantic') 17
+Wed Dec 30 11:57:55 2026 (1, 4, 'chrono') 17
+Wed Dec 30 11:57:55 2026 (1, 4, 'random') 17
+Wed Dec 30 11:58:43 2026 (2, 2, 'semantic') 129
+Wed Dec 30 11:58:43 2026 (2, 2, 'chrono') 129
+Wed Dec 30 11:58:43 2026 (2, 2, 'random') 129
+Wed Dec 30 11:58:46 2026 (2, 3, 'semantic') 65
+Wed Dec 30 11:58:46 2026 (2, 3, 'chrono') 65
+Wed Dec 30 11:58:46 2026 (2, 3, 'random') 65
+Wed Dec 30 11:58:49 2026 (2, 4, 'semantic') 33
+Wed Dec 30 11:58:49 2026 (2, 4, 'chrono') 33
+Wed Dec 30 11:58:49 2026 (2, 4, 'random') 33
+Wed Dec 30 11:58:49 2026 (3, 2, 'semantic') 102
+Wed Dec 30 11:58:49 2026 (3, 2, 'chrono') 102
+Wed Dec 30 11:58:49 2026 (3, 2, 'random') 102
+Wed Dec 30 11:58:49 2026 (3, 3, 'semantic') 51
+Wed Dec 30 11:58:49 2026 (3, 3, 'chrono') 51
+Wed Dec 30 11:58:49 2026 (3, 3, 'random') 51
+Wed Dec 30 11:58:49 2026 (3, 4, 'semantic') 26
+Wed Dec 30 11:58:49 2026 (3, 4, 'chrono') 26
+Wed Dec 30 11:58:49 2026 (3, 4, 'random') 26
+Wed Dec 30 11:59:02 2026 (4, 2, 'semantic') 133
+Wed Dec 30 11:59:02 2026 (4, 2, 'chrono') 133
+Wed Dec 30 11:59:02 2026 (4, 2, 'random') 133
+Wed Dec 30 11:59:14 2026 (4, 3, 'semantic') 67
+Wed Dec 30 11:59:14 2026 (4, 3, 'chrono') 67
+Wed Dec 30 11:59:14 2026 (4, 3, 'random') 67
+Wed Dec 30 11:59:17 2026 (4, 4, 'semantic') 34
+Wed Dec 30 11:59:17 2026 (4, 4, 'chrono') 34
+Wed Dec 30 11:59:17 2026 (4, 4, 'random') 34
+Wed Dec 30 11:59:17 2026 (5, 2, 'semantic') 123
+Wed Dec 30 11:59:17 2026 (5, 2, 'chrono') 123
+Wed Dec 30 11:59:17 2026 (5, 2, 'random') 123
+Wed Dec 30 11:59:17 2026 (5, 3, 'semantic') 62
+Wed Dec 30 11:59:17 2026 (5, 3, 'chrono') 62
+Wed Dec 30 11:59:17 2026 (5, 3, 'random') 62
+Wed Dec 30 11:59:17 2026 (5, 4, 'semantic') 31
+Wed Dec 30 11:59:17 2026 (5, 4, 'chrono') 31
+Wed Dec 30 11:59:17 2026 (5, 4, 'random') 31
+Wed Dec 30 11:59:17 2026 (6, 2, 'semantic') 125
+Wed Dec 30 11:59:17 2026 (6, 2, 'chrono') 125
+Wed Dec 30 11:59:17 2026 (6, 2, 'random') 125
+Wed Dec 30 11:59:41 2026 (6, 3, 'semantic') 63
+Wed Dec 30 11:59:41 2026 (6, 3, 'chrono') 63
+Wed Dec 30 11:59:41 2026 (6, 3, 'random') 63
+Wed Dec 30 11:59:47 2026 (6, 4, 'semantic') 32
+Wed Dec 30 11:59:47 2026 (6, 4, 'chrono') 32
+Wed Dec 30 11:59:47 2026 (6, 4, 'random') 32
+Wed Dec 30 11:59:47 2026 (7, 2, 'semantic') 109
+Wed Dec 30 11:59:47 2026 (7, 2, 'chrono') 109
+Wed Dec 30 11:59:47 2026 (7, 2, 'random') 109
+Wed Dec 30 11:59:47 2026 (7, 3, 'semantic') 55
+Wed Dec 30 11:59:47 2026 (7, 3, 'chrono') 55
+Wed Dec 30 11:59:47 2026 (7, 3, 'random') 55
+Wed Dec 30 11:59:47 2026 (7, 4, 'semantic') 28
+Wed Dec 30 11:59:47 2026 (7, 4, 'chrono') 28
+Wed Dec 30 11:59:47 2026 (7, 4, 'random') 28
+Wed Dec 30 11:59:47 2026 (8, 2, 'semantic') 91
+Wed Dec 30 11:59:47 2026 (8, 2, 'chrono') 91
+Wed Dec 30 11:59:47 2026 (8, 2, 'random') 91
+Wed Dec 30 11:59:47 2026 (8, 3, 'semantic') 46
+Wed Dec 30 11:59:47 2026 (8, 3, 'chrono') 46
+Wed Dec 30 11:59:47 2026 (8, 3, 'random') 46
+Wed Dec 30 11:59:47 2026 (8, 4, 'semantic') 23
+Wed Dec 30 11:59:47 2026 (8, 4, 'chrono') 23
+Wed Dec 30 11:59:47 2026 (8, 4, 'random') 23
+Wed Dec 30 12:00:04 2026 (9, 2, 'semantic') 116
+Wed Dec 30 12:00:04 2026 (9, 2, 'chrono') 116
+Wed Dec 30 12:00:04 2026 (9, 2, 'random') 116
+Wed Dec 30 12:00:05 2026 (9, 3, 'semantic') 58
+Wed Dec 30 12:00:05 2026 (9, 3, 'chrono') 58
+Wed Dec 30 12:00:05 2026 (9, 3, 'random') 58
+Wed Dec 30 12:00:12 2026 (9, 4, 'semantic') 29
+Wed Dec 30 12:00:12 2026 (9, 4, 'chrono') 29
+Wed Dec 30 12:00:12 2026 (9, 4, 'random') 29
+retrieval 0 81068
+/mnt/disk2/wentr/wtr/dmem/runs/split_flow_v2/20261228_225251/checkpoints/best_router_v2.pt 6000 0.8788021206855774
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  4.67it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  6.71it/s]
+Wed Dec 30 12:00:35 2026 (0, 2, 'semantic') v2 5 196
+Wed Dec 30 12:00:47 2026 (0, 2, 'semantic') v2 8 196
+Wed Dec 30 12:01:01 2026 (0, 2, 'chrono') v2 5 196
+Wed Dec 30 12:01:14 2026 (0, 2, 'chrono') v2 8 196
+Wed Dec 30 12:01:26 2026 (0, 2, 'random') v2 5 196
+Wed Dec 30 12:01:39 2026 (0, 2, 'random') v2 8 196
+Wed Dec 30 12:01:54 2026 (0, 3, 'semantic') v2 5 196
+Wed Dec 30 12:02:10 2026 (0, 3, 'semantic') v2 8 196
+Wed Dec 30 12:02:24 2026 (0, 3, 'chrono') v2 5 196
+Wed Dec 30 12:02:39 2026 (0, 3, 'chrono') v2 8 196
+Wed Dec 30 12:02:53 2026 (0, 3, 'random') v2 5 196
+Wed Dec 30 12:03:07 2026 (0, 3, 'random') v2 8 196
+Wed Dec 30 12:03:22 2026 (0, 4, 'semantic') v2 5 196
+Wed Dec 30 12:03:37 2026 (0, 4, 'semantic') v2 8 196
+Wed Dec 30 12:03:52 2026 (0, 4, 'chrono') v2 5 196
+Wed Dec 30 12:04:08 2026 (0, 4, 'chrono') v2 8 196
+Wed Dec 30 12:04:23 2026 (0, 4, 'random') v2 5 196
+Wed Dec 30 12:04:38 2026 (0, 4, 'random') v2 8 196
+Wed Dec 30 12:04:47 2026 (1, 2, 'semantic') v2 5 105
+Wed Dec 30 12:04:56 2026 (1, 2, 'semantic') v2 8 105
+Wed Dec 30 12:05:02 2026 (1, 2, 'chrono') v2 5 105
+Wed Dec 30 12:05:09 2026 (1, 2, 'chrono') v2 8 105
+Wed Dec 30 12:05:15 2026 (1, 2, 'random') v2 5 105
+Wed Dec 30 12:05:22 2026 (1, 2, 'random') v2 8 105
+Wed Dec 30 12:05:30 2026 (1, 3, 'semantic') v2 5 105
+Wed Dec 30 12:05:37 2026 (1, 3, 'semantic') v2 8 105
+Wed Dec 30 12:05:46 2026 (1, 3, 'chrono') v2 5 105
+Wed Dec 30 12:05:55 2026 (1, 3, 'chrono') v2 8 105
+Wed Dec 30 12:06:03 2026 (1, 3, 'random') v2 5 105
+Wed Dec 30 12:06:12 2026 (1, 3, 'random') v2 8 105
+Wed Dec 30 12:06:22 2026 (1, 4, 'semantic') v2 5 105
+Wed Dec 30 12:06:32 2026 (1, 4, 'semantic') v2 8 105
+Wed Dec 30 12:06:41 2026 (1, 4, 'chrono') v2 5 105
+Wed Dec 30 12:06:49 2026 (1, 4, 'chrono') v2 8 105
+Wed Dec 30 12:06:58 2026 (1, 4, 'random') v2 5 105
+Wed Dec 30 12:07:07 2026 (1, 4, 'random') v2 8 105
+Wed Dec 30 12:07:21 2026 (2, 2, 'semantic') v2 5 193
+Wed Dec 30 12:07:35 2026 (2, 2, 'semantic') v2 8 193
+Wed Dec 30 12:07:47 2026 (2, 2, 'chrono') v2 5 193
+Wed Dec 30 12:07:59 2026 (2, 2, 'chrono') v2 8 193
+Wed Dec 30 12:08:10 2026 (2, 2, 'random') v2 5 193
+Wed Dec 30 12:08:22 2026 (2, 2, 'random') v2 8 193
+Wed Dec 30 12:08:35 2026 (2, 3, 'semantic') v2 5 193
+Wed Dec 30 12:08:48 2026 (2, 3, 'semantic') v2 8 193
+Wed Dec 30 12:09:02 2026 (2, 3, 'chrono') v2 5 193
+Wed Dec 30 12:09:16 2026 (2, 3, 'chrono') v2 8 193
+Wed Dec 30 12:09:28 2026 (2, 3, 'random') v2 5 193
+Wed Dec 30 12:09:40 2026 (2, 3, 'random') v2 8 193
+Wed Dec 30 12:09:54 2026 (2, 4, 'semantic') v2 5 193
+Wed Dec 30 12:10:09 2026 (2, 4, 'semantic') v2 8 193
+Wed Dec 30 12:10:23 2026 (2, 4, 'chrono') v2 5 193
+Wed Dec 30 12:10:36 2026 (2, 4, 'chrono') v2 8 193
+Wed Dec 30 12:10:48 2026 (2, 4, 'random') v2 5 193
+Wed Dec 30 12:10:59 2026 (2, 4, 'random') v2 8 193
+Wed Dec 30 12:11:14 2026 (3, 2, 'semantic') v2 5 260
+Wed Dec 30 12:11:29 2026 (3, 2, 'semantic') v2 8 260
+Wed Dec 30 12:11:44 2026 (3, 2, 'chrono') v2 5 260
+Wed Dec 30 12:11:59 2026 (3, 2, 'chrono') v2 8 260
+Wed Dec 30 12:12:15 2026 (3, 2, 'random') v2 5 260
+Wed Dec 30 12:12:31 2026 (3, 2, 'random') v2 8 260
+Wed Dec 30 12:12:49 2026 (3, 3, 'semantic') v2 5 260
+Wed Dec 30 12:13:07 2026 (3, 3, 'semantic') v2 8 260
+Wed Dec 30 12:13:23 2026 (3, 3, 'chrono') v2 5 260
+Wed Dec 30 12:13:41 2026 (3, 3, 'chrono') v2 8 260
+Wed Dec 30 12:13:55 2026 (3, 3, 'random') v2 5 260
+Wed Dec 30 12:14:10 2026 (3, 3, 'random') v2 8 260
+Wed Dec 30 12:14:29 2026 (3, 4, 'semantic') v2 5 260
+Wed Dec 30 12:14:47 2026 (3, 4, 'semantic') v2 8 260
+Wed Dec 30 12:15:04 2026 (3, 4, 'chrono') v2 5 260
+Wed Dec 30 12:15:21 2026 (3, 4, 'chrono') v2 8 260
+Wed Dec 30 12:15:37 2026 (3, 4, 'random') v2 5 260
+Wed Dec 30 12:15:53 2026 (3, 4, 'random') v2 8 260
+Wed Dec 30 12:16:07 2026 (4, 2, 'semantic') v2 5 241
+Wed Dec 30 12:16:22 2026 (4, 2, 'semantic') v2 8 241
+Wed Dec 30 12:16:37 2026 (4, 2, 'chrono') v2 5 241
+Wed Dec 30 12:16:55 2026 (4, 2, 'chrono') v2 8 241
+Wed Dec 30 12:17:11 2026 (4, 2, 'random') v2 5 241
+Wed Dec 30 12:17:30 2026 (4, 2, 'random') v2 8 241
+Wed Dec 30 12:17:50 2026 (4, 3, 'semantic') v2 5 241
+Wed Dec 30 12:18:11 2026 (4, 3, 'semantic') v2 8 241
+Wed Dec 30 12:18:28 2026 (4, 3, 'chrono') v2 5 241
+Wed Dec 30 12:18:46 2026 (4, 3, 'chrono') v2 8 241
+Wed Dec 30 12:19:03 2026 (4, 3, 'random') v2 5 241
+Wed Dec 30 12:19:23 2026 (4, 3, 'random') v2 8 241
+Wed Dec 30 12:19:42 2026 (4, 4, 'semantic') v2 5 241
+Wed Dec 30 12:20:01 2026 (4, 4, 'semantic') v2 8 241
+Wed Dec 30 12:20:18 2026 (4, 4, 'chrono') v2 5 241
+Wed Dec 30 12:20:39 2026 (4, 4, 'chrono') v2 8 241
+Wed Dec 30 12:20:57 2026 (4, 4, 'random') v2 5 241
+Wed Dec 30 12:21:16 2026 (4, 4, 'random') v2 8 241
+Wed Dec 30 12:21:28 2026 (5, 2, 'semantic') v2 5 158
+Wed Dec 30 12:21:41 2026 (5, 2, 'semantic') v2 8 158
+Wed Dec 30 12:21:53 2026 (5, 2, 'chrono') v2 5 158
+Wed Dec 30 12:22:06 2026 (5, 2, 'chrono') v2 8 158
+Wed Dec 30 12:22:17 2026 (5, 2, 'random') v2 5 158
+Wed Dec 30 12:22:28 2026 (5, 2, 'random') v2 8 158
+Wed Dec 30 12:22:42 2026 (5, 3, 'semantic') v2 5 158
+Wed Dec 30 12:22:57 2026 (5, 3, 'semantic') v2 8 158
+Wed Dec 30 12:23:11 2026 (5, 3, 'chrono') v2 5 158
+Wed Dec 30 12:23:27 2026 (5, 3, 'chrono') v2 8 158
+Wed Dec 30 12:23:40 2026 (5, 3, 'random') v2 5 158
+Wed Dec 30 12:23:55 2026 (5, 3, 'random') v2 8 158
+Wed Dec 30 12:24:09 2026 (5, 4, 'semantic') v2 5 158
+Wed Dec 30 12:24:24 2026 (5, 4, 'semantic') v2 8 158
+Wed Dec 30 12:24:38 2026 (5, 4, 'chrono') v2 5 158
+Wed Dec 30 12:24:53 2026 (5, 4, 'chrono') v2 8 158
+Wed Dec 30 12:25:06 2026 (5, 4, 'random') v2 5 158
+Wed Dec 30 12:25:20 2026 (5, 4, 'random') v2 8 158
+Wed Dec 30 12:25:32 2026 (6, 2, 'semantic') v2 5 188
+Wed Dec 30 12:25:45 2026 (6, 2, 'semantic') v2 8 188
+Wed Dec 30 12:25:59 2026 (6, 2, 'chrono') v2 5 188
+Wed Dec 30 12:26:17 2026 (6, 2, 'chrono') v2 8 188
+Wed Dec 30 12:26:29 2026 (6, 2, 'random') v2 5 188
+Wed Dec 30 12:26:42 2026 (6, 2, 'random') v2 8 188
+Wed Dec 30 12:26:58 2026 (6, 3, 'semantic') v2 5 188
+Wed Dec 30 12:27:18 2026 (6, 3, 'semantic') v2 8 188
+Wed Dec 30 12:27:34 2026 (6, 3, 'chrono') v2 5 188
+Wed Dec 30 12:27:52 2026 (6, 3, 'chrono') v2 8 188
+Wed Dec 30 12:28:06 2026 (6, 3, 'random') v2 5 188
+Wed Dec 30 12:28:20 2026 (6, 3, 'random') v2 8 188
+Wed Dec 30 12:28:38 2026 (6, 4, 'semantic') v2 5 188
+Wed Dec 30 12:28:57 2026 (6, 4, 'semantic') v2 8 188
+Wed Dec 30 12:29:13 2026 (6, 4, 'chrono') v2 5 188
+Wed Dec 30 12:29:31 2026 (6, 4, 'chrono') v2 8 188
+Wed Dec 30 12:29:47 2026 (6, 4, 'random') v2 5 188
+Wed Dec 30 12:30:02 2026 (6, 4, 'random') v2 8 188
+Wed Dec 30 12:30:17 2026 (7, 2, 'semantic') v2 5 239
+Wed Dec 30 12:30:34 2026 (7, 2, 'semantic') v2 8 239
+Wed Dec 30 12:30:50 2026 (7, 2, 'chrono') v2 5 239
+Wed Dec 30 12:31:08 2026 (7, 2, 'chrono') v2 8 239
+Wed Dec 30 12:31:24 2026 (7, 2, 'random') v2 5 239
+Wed Dec 30 12:31:39 2026 (7, 2, 'random') v2 8 239
+Wed Dec 30 12:31:56 2026 (7, 3, 'semantic') v2 5 239
+Wed Dec 30 12:32:14 2026 (7, 3, 'semantic') v2 8 239
+Wed Dec 30 12:32:31 2026 (7, 3, 'chrono') v2 5 239
+Wed Dec 30 12:32:49 2026 (7, 3, 'chrono') v2 8 239
+Wed Dec 30 12:33:04 2026 (7, 3, 'random') v2 5 239
+Wed Dec 30 12:33:19 2026 (7, 3, 'random') v2 8 239
+Wed Dec 30 12:33:36 2026 (7, 4, 'semantic') v2 5 239
+Wed Dec 30 12:33:54 2026 (7, 4, 'semantic') v2 8 239
+Wed Dec 30 12:34:10 2026 (7, 4, 'chrono') v2 5 239
+Wed Dec 30 12:34:27 2026 (7, 4, 'chrono') v2 8 239
+Wed Dec 30 12:34:41 2026 (7, 4, 'random') v2 5 239
+Wed Dec 30 12:34:56 2026 (7, 4, 'random') v2 8 239
+Wed Dec 30 12:35:10 2026 (8, 2, 'semantic') v2 5 193
+Wed Dec 30 12:35:23 2026 (8, 2, 'semantic') v2 8 193
+Wed Dec 30 12:35:37 2026 (8, 2, 'chrono') v2 5 193
+Wed Dec 30 12:35:53 2026 (8, 2, 'chrono') v2 8 193
+Wed Dec 30 12:36:06 2026 (8, 2, 'random') v2 5 193
+Wed Dec 30 12:36:19 2026 (8, 2, 'random') v2 8 193
+Wed Dec 30 12:36:34 2026 (8, 3, 'semantic') v2 5 193
+Wed Dec 30 12:36:50 2026 (8, 3, 'semantic') v2 8 193
+Wed Dec 30 12:37:05 2026 (8, 3, 'chrono') v2 5 193
+Wed Dec 30 12:37:20 2026 (8, 3, 'chrono') v2 8 193
+Wed Dec 30 12:37:35 2026 (8, 3, 'random') v2 5 193
+Wed Dec 30 12:37:50 2026 (8, 3, 'random') v2 8 193
+Wed Dec 30 12:38:05 2026 (8, 4, 'semantic') v2 5 193
+Wed Dec 30 12:38:21 2026 (8, 4, 'semantic') v2 8 193
+Wed Dec 30 12:38:36 2026 (8, 4, 'chrono') v2 5 193
+Wed Dec 30 12:38:52 2026 (8, 4, 'chrono') v2 8 193
+Wed Dec 30 12:39:08 2026 (8, 4, 'random') v2 5 193
+Wed Dec 30 12:39:24 2026 (8, 4, 'random') v2 8 193
+Wed Dec 30 12:39:39 2026 (9, 2, 'semantic') v2 5 201
+Wed Dec 30 12:39:55 2026 (9, 2, 'semantic') v2 8 201
+Wed Dec 30 12:40:07 2026 (9, 2, 'chrono') v2 5 201
+Wed Dec 30 12:40:21 2026 (9, 2, 'chrono') v2 8 201
+Wed Dec 30 12:40:34 2026 (9, 2, 'random') v2 5 201
+Wed Dec 30 12:40:49 2026 (9, 2, 'random') v2 8 201
+Wed Dec 30 12:41:08 2026 (9, 3, 'semantic') v2 5 201
+Wed Dec 30 12:41:26 2026 (9, 3, 'semantic') v2 8 201
+Wed Dec 30 12:41:45 2026 (9, 3, 'chrono') v2 5 201
+Wed Dec 30 12:42:04 2026 (9, 3, 'chrono') v2 8 201
+Wed Dec 30 12:42:21 2026 (9, 3, 'random') v2 5 201
+Wed Dec 30 12:42:40 2026 (9, 3, 'random') v2 8 201
+Wed Dec 30 12:43:18 2026 (9, 4, 'semantic') v2 5 201
+Wed Dec 30 12:44:02 2026 (9, 4, 'semantic') v2 8 201
+Wed Dec 30 12:44:56 2026 (9, 4, 'chrono') v2 5 201
+Wed Dec 30 12:45:57 2026 (9, 4, 'chrono') v2 8 201
+Wed Dec 30 12:46:47 2026 (9, 4, 'random') v2 5 201
+Wed Dec 30 12:47:41 2026 (9, 4, 'random') v2 8 201

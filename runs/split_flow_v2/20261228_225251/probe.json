@@ -1,0 +1,10 @@
+{
+  "n": 32,
+  "ce": 0.40061020851135254,
+  "grad": 7.017457962036133,
+  "finite": true,
+  "frozen": true,
+  "reduction": "mean of sentence-normalized weighted CE",
+  "prefix": "base surprisal",
+  "sample": "valid[:32]"
+}

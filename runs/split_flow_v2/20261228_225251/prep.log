@@ -1,0 +1,3 @@
+probe 0 44492
+MSC augmented W torch.Size([64001, 1024])
+(1306, 16)

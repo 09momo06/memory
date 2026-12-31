@@ -1,0 +1,45 @@
+calibration 0 59691
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  5.04it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  7.06it/s]
+Wed Dec 30 07:53:11 2026 valid_D3_grid 1.0 0.8259 0.70877
+Wed Dec 30 07:55:48 2026 valid_D3_grid 1.0 0.82664 0.70914
+Wed Dec 30 07:58:29 2026 valid_D3_grid 1.0 0.82681 0.70612
+Wed Dec 30 08:01:04 2026 valid_D3_grid 1.0 0.82484 0.70016
+Wed Dec 30 08:03:45 2026 valid_D3_grid 1.0 0.82647 0.7089
+Wed Dec 30 08:06:20 2026 valid_D3_grid 1.0 0.82675 0.709
+Wed Dec 30 08:08:59 2026 valid_D3_grid 1.0 0.82674 0.70719
+Wed Dec 30 08:11:34 2026 valid_D3_grid 1.0 0.82563 0.70372
+Wed Dec 30 08:14:13 2026 valid_D3_grid 1.0 0.82668 0.7073
+Wed Dec 30 08:16:47 2026 valid_D3_grid 1.0 0.82278 0.69543
+Wed Dec 30 08:19:32 2026 valid_D3_grid 1.0 0.82582 0.70171
+Wed Dec 30 08:22:08 2026 valid_D3_grid 1.0 0.82263 0.70189
+Wed Dec 30 08:24:46 2026 valid_D3_grid 1.0 0.82342 0.7057
+Wed Dec 30 08:27:25 2026 valid_D3_grid 1.0 0.82358 0.70366
+Wed Dec 30 08:30:03 2026 valid_D3_grid 1.0 0.82164 0.70259
+Wed Dec 30 08:32:45 2026 valid_D3_grid 1.0 0.82326 0.70422
+Wed Dec 30 08:35:18 2026 valid_D3_grid 1.0 0.80702 0.70081
+Wed Dec 30 08:38:01 2026 valid_D3_grid 1.0 0.80799 0.70022
+Wed Dec 30 08:40:42 2026 valid_D3_grid 1.0 0.8081 0.69773
+Wed Dec 30 08:43:21 2026 valid_D3_grid 1.0 0.80632 0.69515
+Wed Dec 30 08:46:00 2026 valid_D3_grid 1.0 0.80792 0.69869
+Wed Dec 30 08:51:15 2026 valid_D4_grid 1.0 0.7657 0.59747
+Wed Dec 30 08:56:45 2026 valid_D4_grid 1.0 0.76588 0.59523
+Wed Dec 30 09:02:19 2026 valid_D4_grid 1.0 0.76607 0.59273
+Wed Dec 30 09:08:00 2026 valid_D4_grid 1.0 0.7638 0.58774
+Wed Dec 30 09:13:51 2026 valid_D4_grid 1.0 0.76561 0.59568
+Wed Dec 30 09:19:06 2026 valid_D4_grid 1.0 0.76609 0.59543
+Wed Dec 30 09:24:44 2026 valid_D4_grid 1.0 0.76608 0.59451
+Wed Dec 30 09:30:11 2026 valid_D4_grid 1.0 0.76475 0.59268
+Wed Dec 30 09:35:42 2026 valid_D4_grid 1.0 0.76584 0.59693
+Wed Dec 30 09:41:41 2026 valid_D4_grid 1.0 0.7617 0.58619
+Wed Dec 30 09:47:14 2026 valid_D4_grid 1.0 0.76493 0.59447
+Wed Dec 30 09:52:38 2026 valid_D4_grid 1.0 0.76244 0.59524
+Wed Dec 30 09:58:05 2026 valid_D4_grid 1.0 0.76264 0.59587
+Wed Dec 30 10:03:39 2026 valid_D4_grid 1.0 0.76282 0.5929
+Wed Dec 30 10:07:21 2026 valid_D4_grid 1.0 0.76076 0.58651
+Wed Dec 30 10:09:33 2026 valid_D4_grid 1.0 0.76239 0.59308
+Wed Dec 30 10:11:34 2026 valid_D4_grid 1.0 0.74649 0.59401
+Wed Dec 30 10:12:25 2026 valid_D4_grid 1.0 0.74683 0.59736
+Wed Dec 30 10:12:44 2026 valid_D4_grid 1.0 0.74694 0.5948
+Wed Dec 30 10:13:01 2026 valid_D4_grid 1.0 0.74517 0.58747
+Wed Dec 30 10:13:19 2026 valid_D4_grid 1.0 0.74666 0.59482
+MSC locked {'tau': 0.0, 'eta': 0.0, 'M': 0, 'score': 0.775511038164383}

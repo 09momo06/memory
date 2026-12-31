@@ -1,0 +1,8 @@
+Wed Dec 30 11:28:47 2026 (0, 3, 'semantic') 42
+Wed Dec 30 11:28:47 2026 (1, 3, 'semantic') 33
+Wed Dec 30 11:29:37 2026 (2, 3, 'semantic') 65
+Wed Dec 30 11:29:37 2026 (3, 3, 'semantic') 51
+Wed Dec 30 11:29:44 2026 (4, 3, 'semantic') 67
+dev 0 81068
+/mnt/disk2/wentr/wtr/dmem/runs/split_flow_v2/20261228_225251/checkpoints/best_router_v2.pt 6000 0.8788021206855774
+{'split': 'conv 0..4', 'eligible': 995, 'grid': {'0.0': 0.32090199293926774, '0.5': 0.3472366641747589, '0.7': 0.3548154310248825, '1.0': 0.35460101928863746}, 'lam': 0.7, 'time': 'Wed Dec 30 11:30:17 2026'}

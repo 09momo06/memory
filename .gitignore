@@ -73,3 +73,7 @@ __pycache__/
 .ipynb_checkpoints/
 .DS_Store
 runs/**/per_query_predictions.jsonl
+runs/**/evaluation/*.jsonl
+runs/**/samples/
+runs/**/aug_sents.json
+runs/split_flow_v2/**/answers.jsonl

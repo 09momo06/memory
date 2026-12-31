@@ -1,0 +1,9 @@
+Wed Dec 30 07:48:42 2026 evaluate_depth.py calibration
+Wed Dec 30 10:13:20 2026 train_router.py
+Wed Dec 30 11:28:25 2026 evaluate_retrieval.py dev
+Wed Dec 30 11:30:17 2026 evaluate_depth.py depth
+Wed Dec 30 11:57:33 2026 evaluate_retrieval.py eval
+Wed Dec 30 12:47:42 2026 legacy_reference.py
+Thu Dec 31 09:33:36 2026 evaluate_qa.py
+Thu Dec 31 11:02:22 2026 report.py
+{'run': '20261228_225251', 'files': ['report.md', 'reconstructed_samples.md', 'retrieved_qa_samples.md', 'depth_curve.csv', 'qa_results.csv', 'metrics.json', 'checkpoints/best_split_flow.pt', 'checkpoints/best_router_v2.pt'], 'figures': 4, 'depth': 144, 'qa_rows': 108, 'qa_predictions': 106596, 'steps': 24000, 'router_steps': 12000}

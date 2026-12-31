@@ -1,0 +1,37 @@
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  2.42it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  3.00it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  2.89it/s]
+corpus CE 0.4265967309474945 sentence mean 0.38243553042411804
+corpus CE 0.5323842763900757 sentence mean 0.46605992317199707
+corpus CE 0.47460082173347473 sentence mean 0.4122581481933594
+corpus CE 0.46589764952659607 sentence mean 0.40194177627563477
+0 Katherine: Hello, how are you doing? 0.13585595786571503 ▁doing ▁doing 0.26002874970436096
+1 Angela: Goood, been sober for over a year now. You? 1.8597326278686523 ▁Angela ▁Go 13.65319538116455
+2 Katherine: Congratulations on the sobriety! I'm good. 1.1274330615997314 ▁Katherine ▁Cong 8.349896430969238
+3 Katherine: What is your job? 0.13609248399734497 ▁job ▁job 0.42466291785240173
+4 Angela: I own mark's mechanic and more, ever heard of it? 1.101651906967163 ▁mark ▁Mark 6.472817420959473
+5 Katherine: No, I haven't. I'm a beach lifeguard, so I don't  0.340213805437088 ▁about ▁anything 2.2995104789733887
+6 Angela: I inherited the shop from my dad who was a big drink 0.19888192415237427 ▁shop ▁store 0.9562867283821106
+7 Katherine: What are your hobbies? I do karate. 0.10318326205015182 ▁Katherine ▁Katherine 0.1559867560863495
+8 Angela: I read baby books because we got one in the oven. 0.2843672037124634 ▁got ▁have 2.810133457183838
+9 Katherine: Congratulations! I'm in a relationship, but no ki 0.26046913862228394 ▁kids ▁children 1.8624283075332642
+10 Angela: Lucky, I feel more stressed since I can't drink away 0.1340787708759308 ▁away ▁away 0.5473249554634094
+11 Katherine: What kind of movies do you like? 0.17728747427463531 ▁movies ▁movies 0.673613965511322
+12 Katherine: I love horror movies. 0.38434669375419617 ▁movies ▁films 2.0214767456054688
+13 Angela: Anything involving speed cars is my thing. 0.5554234385490417 ▁Angela ▁Anything 2.506251335144043
+14 Katherine: That sounds like fun. 0.11463859677314758 ▁That ▁That 0.28571051359176636
+15 Katherine: Do you race cars? 0.1351994425058365 ▁cars ▁cars 0.2539588510990143
+16 Angela: No I just fix them and sometimes give them paint job 0.6596789360046387 ▁Angela ▁No 3.488520860671997
+17 Katherine: I'm thinking of proposing to my girlfriend soon b 0.23187844455242157 ▁real ▁real 0.871829628944397
+18 Angela: Wow, congrats. You should throw in your experience a 1.3535897731781006 ▁gaur ▁gur 8.125926971435547
+19 Angela: Maybe stage something and make it epic. 0.29329678416252136 ▁stage ▁set 0.9197086691856384
+20 Katherine: Good idea. I could incorporate karate into it som 0.9555562734603882 ▁Katherine ▁Carrie 4.958532333374023
+21 Katherine: Did you do any car work today? 0.13920915126800537 ▁Katherine ▁Katherine 0.29353389143943787
+22 Angela: Been a slow day but was able to change out the A/C c 0.8111900091171265 ▁out ▁the 8.86347770690918
+23 Angela: Glad to have cold air again with the summer. 0.3884836733341217 ▁Angela ▁Glad 1.838757038116455
+24 Angela: How long have you been practicing karate? 0.24884168803691864 ▁Angela ▁Angela 0.9018433094024658
+25 Katherine: A few years now. 0.12158600986003876 ▁A ▁A 0.4555504620075226
+26 Katherine: Which seems like a long time but I'm still only a 0.15497532486915588 ' ▁am 1.0711710453033447
+27 Katherine: I sure wish I knew a thing or two about cars. 0.18282155692577362 ▁sure ▁sure 1.0782350301742554
+28 Katherine: Would be real handy. 1.0602484941482544 ▁real ▁really 3.3055670261383057
+29 Angela: Learning the basics with anything is your starting p 0.09358170628547668 ▁Learning ▁Learning 0.19875892996788025
+30 Angela: Like air filter changes, rotae/change a tire or oil  0.7584784626960754 ▁rota ▁rot 5.509335517883301
+31 Angela: They are simple enough to get your confidence built  0.41164523363113403 ▁get ▁build 3.5031206607818604

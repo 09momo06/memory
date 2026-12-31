@@ -1,0 +1,12 @@
+probe 0 44538
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.69it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  2.27it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  2.15it/s]
+{'n': 32, 'ce': 0.5299239754676819, 'grad': 9.81508731842041, 'finite': True, 'frozen': True}
+Traceback (most recent call last):
+  File "/mnt/disk2/wentr/wtr/dmem/improvements/split_flow_v2/sonar_loss.py", line 56, in <module>
+    if __name__=='__main__':probe()
+  File "/mnt/disk2/wentr/wtr/dmem/improvements/split_flow_v2/sonar_loss.py", line 55, in probe
+    assert l<.45 and g.norm()>0 and stats['finite'] and stats['frozen']
+AssertionError
+probe 0 44504
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.75it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  2.40it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  2.27it/s]
+{'n': 32, 'ce': 0.40061020851135254, 'grad': 7.017457962036133, 'finite': True, 'frozen': True}
